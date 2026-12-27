@@ -1,36 +1,7 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-27T16:34:25Z",
+  "fetchedAt": "2026-12-27T16:40:02Z",
   "apps": [
-    {
-      "repo": "airscope",
-      "branch": "main",
-      "htmlUrl": "https://github.com/its-ash/airscope",
-      "stars": 0,
-      "manifest": {
-        "id": "airscope",
-        "name": "Airscope",
-        "package": "com.itsash.airscope",
-        "tagline": "Wi-Fi analyzer: nearby networks, channel graphs, live signal and a dead-zone walk test.",
-        "description": "Airscope shows every Wi-Fi network around you with band, channel, signal strength, security and Wi-Fi standard. See how crowded each channel is, get a best-channel recommendation for your router, watch your connection live, and walk through your home to find weak spots. Everything runs on your phone, with no ads and no tracking.",
-        "category": "Tools",
-        "icon": "assets/icon/logo-1024.png",
-        "homepage": "https://airscope.itsash.in/",
-        "screenshots": [],
-        "listed": true
-      },
-      "release": {
-        "tag": "v1.0.4",
-        "notes": "**Full Changelog**: https://github.com/its-ash/airscope/compare/v1.0.3...v1.0.4",
-        "publishedAt": "2026-12-13T10:45:58Z",
-        "htmlUrl": "https://github.com/its-ash/airscope/releases/tag/v1.0.4",
-        "apkName": "airscope.apk",
-        "apkUrl": "https://github.com/its-ash/airscope/releases/download/v1.0.4/airscope.apk",
-        "apkSize": 19293635,
-        "apkSha256": "53d58921e635460c7909bc9ffcd3b44addcf7bf9913bee554a89f77cef137701",
-        "sha256Url": "https://github.com/its-ash/airscope/releases/download/v1.0.4/airscope.apk.sha256"
-      }
-    },
     {
       "repo": "almanac",
       "branch": "main",
@@ -670,35 +641,6 @@
       }
     },
     {
-      "repo": "netlook",
-      "branch": "main",
-      "htmlUrl": "https://github.com/its-ash/netlook",
-      "stars": 0,
-      "manifest": {
-        "id": "netlook",
-        "name": "Netlook",
-        "package": "com.itsash.netlook",
-        "tagline": "See who is on your Wi-Fi.",
-        "description": "Netlook scans your Wi-Fi and lists every device that answers, with names from reverse DNS, NetBIOS, mDNS and UPnP, open ports and a guessed type such as printer, TV or camera. Name your devices, mark the ones you know, test their latency, and get an alert when a new one joins. Everything runs on your phone, with no account and no tracking.",
-        "category": "Tools",
-        "icon": "assets/icon/logo-1024.png",
-        "homepage": "https://netlook.itsash.in/",
-        "screenshots": [],
-        "listed": true
-      },
-      "release": {
-        "tag": "v1.0.5",
-        "notes": "**Full Changelog**: https://github.com/its-ash/netlook/compare/v1.0.4...v1.0.5",
-        "publishedAt": "2026-12-13T11:04:22Z",
-        "htmlUrl": "https://github.com/its-ash/netlook/releases/tag/v1.0.5",
-        "apkName": "netlook.apk",
-        "apkUrl": "https://github.com/its-ash/netlook/releases/download/v1.0.5/netlook.apk",
-        "apkSize": 19609041,
-        "apkSha256": "d50e47f8021e20de72d7177706d8b6dd192ff6f56b7c4dcca8f3b4ac513fe15c",
-        "sha256Url": "https://github.com/its-ash/netlook/releases/download/v1.0.5/netlook.apk.sha256"
-      }
-    },
-    {
       "repo": "netshield",
       "branch": "main",
       "htmlUrl": "https://github.com/its-ash/netshield",
@@ -812,6 +754,35 @@
         "apkSize": 19751487,
         "apkSha256": "cd057d39617b51c3db3813377c328a90ea2afde663aa812679e46f1396229a0c",
         "sha256Url": "https://github.com/its-ash/quietly/releases/download/v1.0.6/quietly.apk.sha256"
+      }
+    },
+    {
+      "repo": "radar",
+      "branch": "main",
+      "htmlUrl": "https://github.com/its-ash/radar",
+      "stars": 0,
+      "manifest": {
+        "id": "radar",
+        "name": "Radar",
+        "package": "com.itsash.airscope",
+        "tagline": "Wi-Fi analyzer, channel congestion graphs, signal walk test, LAN device scanner and intruder alerts.",
+        "description": "Radar shows everything happening on your Wi-Fi: nearby networks across 2.4/5/6 GHz, channel overlap graphs with best-channel advice, live RSSI gauge and room-by-room dead-zone walk test, plus a fast LAN device & port scanner with mDNS/SSDP/NetBIOS discovery, Wake-on-LAN, network topology map and background new-device alerts.",
+        "category": "Tools",
+        "icon": "assets/icon/logo-1024.png",
+        "homepage": "https://radar.itsash.in/",
+        "screenshots": [],
+        "listed": true
+      },
+      "release": {
+        "tag": "v1.0.5",
+        "notes": "**Full Changelog**: https://github.com/its-ash/radar/compare/v1.0.4...v1.0.5",
+        "publishedAt": "2026-12-27T16:39:44Z",
+        "htmlUrl": "https://github.com/its-ash/radar/releases/tag/v1.0.5",
+        "apkName": "radar.apk",
+        "apkUrl": "https://github.com/its-ash/radar/releases/download/v1.0.5/radar.apk",
+        "apkSize": 19833333,
+        "apkSha256": "ab3258bd3ee28006a5ceb8163061d5d47c02da341f7c625bbeb3e81ef35a35d7",
+        "sha256Url": "https://github.com/its-ash/radar/releases/download/v1.0.5/radar.apk.sha256"
       }
     },
     {
