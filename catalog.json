@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-27T17:06:14Z",
+  "fetchedAt": "2026-12-27T17:07:54Z",
   "apps": [
     {
       "repo": "almanac",
@@ -380,6 +380,35 @@
       }
     },
     {
+      "repo": "ledger",
+      "branch": "main",
+      "htmlUrl": "https://github.com/its-ash/ledger",
+      "stars": 0,
+      "manifest": {
+        "id": "ledger",
+        "name": "Ledger",
+        "package": "com.itsash.udhaar",
+        "tagline": "Keep track of who owes you and whom you owe. Send a polite UPI reminder in one tap.",
+        "description": "Ledger is a simple lending ledger for money you give to or get from friends, family and colleagues. Add people, note what you gave or got with an amount, a note and a date, and see each person's balance and your totals at a glance. Set a due date to get a notification on the day. Send a polite reminder through WhatsApp or any app, with a UPI payment link that has your own UPI ID and the amount. When you owe someone whose UPI ID you saved, pay them with one tap. Settle up clears a balance, and you can export everything as a CSV file. It works fully offline and everything stays on your phone.",
+        "category": "Finance",
+        "icon": "assets/icon/logo-1024.png",
+        "homepage": "https://ledger.itsash.in/",
+        "screenshots": [],
+        "listed": true
+      },
+      "release": {
+        "tag": "v1.0.4",
+        "notes": "**Full Changelog**: https://github.com/its-ash/ledger/compare/v1.0.3...v1.0.4",
+        "publishedAt": "2026-12-27T17:07:35Z",
+        "htmlUrl": "https://github.com/its-ash/ledger/releases/tag/v1.0.4",
+        "apkName": "ledger.apk",
+        "apkUrl": "https://github.com/its-ash/ledger/releases/download/v1.0.4/ledger.apk",
+        "apkSize": 20137422,
+        "apkSha256": "c2dc556c9cfb2b68345cda4f76f2abdbba26b22a37f3347f01e3ad471876985e",
+        "sha256Url": "https://github.com/its-ash/ledger/releases/download/v1.0.4/ledger.apk.sha256"
+      }
+    },
+    {
       "repo": "levelr",
       "branch": "main",
       "htmlUrl": "https://github.com/its-ash/levelr",
@@ -551,35 +580,6 @@
         "apkSize": 23461884,
         "apkSha256": "15db9a00820b575e3c06a56b02ed99c4ab7ed55c496fb0aed8ab210d1e675399",
         "sha256Url": "https://github.com/its-ash/palmistry/releases/download/v1.0.8/palmistry.apk.sha256"
-      }
-    },
-    {
-      "repo": "pitch",
-      "branch": "main",
-      "htmlUrl": "https://github.com/its-ash/pitch",
-      "stars": 1,
-      "manifest": {
-        "id": "pitch",
-        "name": "Pitch",
-        "package": "com.itsash.sruti",
-        "tagline": "Guitar and Indian classical tuner with a tanpura drone. Works offline.",
-        "description": "Pitch is an instrument tuner and sruti box. Tune a guitar, bass or ukulele in many tunings, read any note in chromatic mode, or sing and play against your own Sa and see the swara (Sa Re Ga Ma Pa Dha Ni, komal and tivra, mandra and taar) with the deviation in cents. A synthesized tanpura drone plays Pa, Ma or Ni with Sa, or a steady sruti, tuned to your Sa. Everything runs on your phone, with no ads and no tracking.",
-        "category": "Tools",
-        "icon": "assets/icon/logo-1024.png",
-        "homepage": "https://pitch.itsash.in/",
-        "screenshots": [],
-        "listed": true
-      },
-      "release": {
-        "tag": "v1.0.5",
-        "notes": "**Full Changelog**: https://github.com/its-ash/pitch/compare/v1.0.4...v1.0.5",
-        "publishedAt": "2026-12-27T17:05:41Z",
-        "htmlUrl": "https://github.com/its-ash/pitch/releases/tag/v1.0.5",
-        "apkName": "pitch.apk",
-        "apkUrl": "https://github.com/its-ash/pitch/releases/download/v1.0.5/pitch.apk",
-        "apkSize": 18646343,
-        "apkSha256": "b1460134b07d84146dbd784c809182fa9430919abced491d643c274fbc7a40a8",
-        "sha256Url": "https://github.com/its-ash/pitch/releases/download/v1.0.5/pitch.apk.sha256"
       }
     },
     {
@@ -902,6 +902,35 @@
       }
     },
     {
+      "repo": "pitch",
+      "branch": "main",
+      "htmlUrl": "https://github.com/its-ash/pitch",
+      "stars": 1,
+      "manifest": {
+        "id": "sruti",
+        "name": "Sruti",
+        "package": "com.itsash.sruti",
+        "tagline": "Guitar and Indian classical tuner with a tanpura drone. Works offline.",
+        "description": "Sruti is an instrument tuner and sruti box. Tune a guitar, bass or ukulele in many tunings, read any note in chromatic mode, or sing and play against your own Sa and see the swara (Sa Re Ga Ma Pa Dha Ni, komal and tivra, mandra and taar) with the deviation in cents. A synthesized tanpura drone plays Pa, Ma or Ni with Sa, or a steady sruti, tuned to your Sa. Everything runs on your phone, with no ads and no tracking.",
+        "category": "Tools",
+        "icon": "assets/icon/logo-1024.png",
+        "homepage": "https://sruti.itsash.in/",
+        "screenshots": [],
+        "listed": true
+      },
+      "release": {
+        "tag": "v1.0.5",
+        "notes": "**Full Changelog**: https://github.com/its-ash/pitch/compare/v1.0.4...v1.0.5",
+        "publishedAt": "2026-12-27T17:05:41Z",
+        "htmlUrl": "https://github.com/its-ash/pitch/releases/tag/v1.0.5",
+        "apkName": "sruti.apk",
+        "apkUrl": "https://github.com/its-ash/pitch/releases/download/v1.0.5/sruti.apk",
+        "apkSize": 18646343,
+        "apkSha256": null,
+        "sha256Url": null
+      }
+    },
+    {
       "repo": "talkie",
       "branch": "main",
       "htmlUrl": "https://github.com/its-ash/talkie",
@@ -1076,38 +1105,9 @@
       }
     },
     {
-      "repo": "ledger",
+      "repo": "awake",
       "branch": "main",
-      "htmlUrl": "https://github.com/its-ash/ledger",
-      "stars": 0,
-      "manifest": {
-        "id": "udhaar",
-        "name": "Udhaar",
-        "package": "com.itsash.udhaar",
-        "tagline": "Keep track of who owes you and whom you owe. Send a polite UPI reminder in one tap.",
-        "description": "Udhaar is a simple lending ledger for money you give to or get from friends, family and colleagues. Add people, note what you gave or got with an amount, a note and a date, and see each person's balance and your totals at a glance. Set a due date to get a notification on the day. Send a polite reminder through WhatsApp or any app, with a UPI payment link that has your own UPI ID and the amount. When you owe someone whose UPI ID you saved, pay them with one tap. Settle up clears a balance, and you can export everything as a CSV file. It works fully offline and everything stays on your phone.",
-        "category": "Finance",
-        "icon": "assets/icon/logo-1024.png",
-        "homepage": "https://udhaar.itsash.in/",
-        "screenshots": [],
-        "listed": true
-      },
-      "release": {
-        "tag": "v1.0.3",
-        "notes": "**Full Changelog**: https://github.com/its-ash/udhaar/compare/v1.0.2...v1.0.3",
-        "publishedAt": "2026-12-13T11:16:24Z",
-        "htmlUrl": "https://github.com/its-ash/ledger/releases/tag/v1.0.3",
-        "apkName": "udhaar.apk",
-        "apkUrl": "https://github.com/its-ash/ledger/releases/download/v1.0.3/udhaar.apk",
-        "apkSize": 20091582,
-        "apkSha256": "67ca3d6009575cb49dc30f1ca3cd2a548f66d133b66d0622a025b5a21f9129f4",
-        "sha256Url": "https://github.com/its-ash/ledger/releases/download/v1.0.3/udhaar.apk.sha256"
-      }
-    },
-    {
-      "repo": "uth",
-      "branch": "main",
-      "htmlUrl": "https://github.com/its-ash/uth",
+      "htmlUrl": "https://github.com/its-ash/awake",
       "stars": 0,
       "manifest": {
         "id": "uth",
@@ -1125,12 +1125,12 @@
         "tag": "v1.0.3",
         "notes": "**Full Changelog**: https://github.com/its-ash/uth/compare/v1.0.2...v1.0.3",
         "publishedAt": "2026-12-13T11:17:20Z",
-        "htmlUrl": "https://github.com/its-ash/uth/releases/tag/v1.0.3",
+        "htmlUrl": "https://github.com/its-ash/awake/releases/tag/v1.0.3",
         "apkName": "uth.apk",
-        "apkUrl": "https://github.com/its-ash/uth/releases/download/v1.0.3/uth.apk",
+        "apkUrl": "https://github.com/its-ash/awake/releases/download/v1.0.3/uth.apk",
         "apkSize": 35460501,
         "apkSha256": "1f24693aec9132b73abdadebf996891d770d3abcb1312b5ea726ece878aeb4fa",
-        "sha256Url": "https://github.com/its-ash/uth/releases/download/v1.0.3/uth.apk.sha256"
+        "sha256Url": "https://github.com/its-ash/awake/releases/download/v1.0.3/uth.apk.sha256"
       }
     },
     {
