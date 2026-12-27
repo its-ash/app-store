@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-27T17:21:31Z",
+  "fetchedAt": "2026-12-27T17:23:54Z",
   "apps": [
     {
       "repo": "almanac",
@@ -119,35 +119,6 @@
       }
     },
     {
-      "repo": "velocity",
-      "branch": "main",
-      "htmlUrl": "https://github.com/its-ash/velocity",
-      "stars": 0,
-      "manifest": {
-        "id": "dash",
-        "name": "Dash",
-        "package": "com.itsash.dash",
-        "tagline": "Offline GPS speedometer with a windshield HUD, speed limit alert and trip log.",
-        "description": "Dash is a GPS speedometer for car, bike, cycling and walking. See your speed as big digits or an analog gauge, switch between km/h, mph and knots, and flip to a mirrored HUD that reflects in the windshield. Set a speed limit and get a beep and vibration when you go over. Record trips with the screen off, see each route and speed chart, export GPX and keep an odometer. Everything runs on your phone, with no maps, ads or tracking.",
-        "category": "Travel",
-        "icon": "assets/icon/logo-1024.png",
-        "homepage": "https://dash.itsash.in/",
-        "screenshots": [],
-        "listed": true
-      },
-      "release": {
-        "tag": "v1.0.5",
-        "notes": "**Full Changelog**: https://github.com/its-ash/dash/compare/v1.0.4...v1.0.5",
-        "publishedAt": "2026-12-13T10:51:09Z",
-        "htmlUrl": "https://github.com/its-ash/velocity/releases/tag/v1.0.5",
-        "apkName": "dash.apk",
-        "apkUrl": "https://github.com/its-ash/velocity/releases/download/v1.0.5/dash.apk",
-        "apkSize": 18591991,
-        "apkSha256": "3f788a4e1657227eb74a3d62a75f123df5c9910d4e28367673b907c0fa9be735",
-        "sha256Url": "https://github.com/its-ash/velocity/releases/download/v1.0.5/dash.apk.sha256"
-      }
-    },
-    {
       "repo": "filedrop",
       "branch": "main",
       "htmlUrl": "https://github.com/its-ash/filedrop",
@@ -177,9 +148,9 @@
       }
     },
     {
-      "repo": "flick",
+      "repo": "gesture",
       "branch": "main",
-      "htmlUrl": "https://github.com/its-ash/flick",
+      "htmlUrl": "https://github.com/its-ash/gesture",
       "stars": 0,
       "manifest": {
         "id": "flick",
@@ -197,12 +168,12 @@
         "tag": "v1.0.10",
         "notes": "**Full Changelog**: https://github.com/its-ash/flick/compare/v1.0.9...v1.0.10",
         "publishedAt": "2026-12-13T10:51:41Z",
-        "htmlUrl": "https://github.com/its-ash/flick/releases/tag/v1.0.10",
+        "htmlUrl": "https://github.com/its-ash/gesture/releases/tag/v1.0.10",
         "apkName": "flick.apk",
-        "apkUrl": "https://github.com/its-ash/flick/releases/download/v1.0.10/flick.apk",
+        "apkUrl": "https://github.com/its-ash/gesture/releases/download/v1.0.10/flick.apk",
         "apkSize": 18455795,
         "apkSha256": "16c8f8a3c282678906e388cd25d1ef88c51e42695157c8de47d607d66491fe36",
-        "sha256Url": "https://github.com/its-ash/flick/releases/download/v1.0.10/flick.apk.sha256"
+        "sha256Url": "https://github.com/its-ash/gesture/releases/download/v1.0.10/flick.apk.sha256"
       }
     },
     {
@@ -1102,6 +1073,35 @@
         "apkSize": 24472490,
         "apkSha256": "8e94775f851367579a44e282bbac4dc733bb501e9c03374ac27c57e07ad00fae",
         "sha256Url": "https://github.com/its-ash/tunnl/releases/download/v1.0.4/tunnl.apk.sha256"
+      }
+    },
+    {
+      "repo": "velocity",
+      "branch": "main",
+      "htmlUrl": "https://github.com/its-ash/velocity",
+      "stars": 0,
+      "manifest": {
+        "id": "velocity",
+        "name": "Velocity",
+        "package": "com.itsash.dash",
+        "tagline": "Offline GPS speedometer with a windshield HUD, speed limit alert and trip log.",
+        "description": "Velocity is a GPS speedometer for car, bike, cycling and walking. See your speed as big digits or an analog gauge, switch between km/h, mph and knots, and flip to a mirrored HUD that reflects in the windshield. Set a speed limit and get a beep and vibration when you go over. Record trips with the screen off, see each route and speed chart, export GPX and keep an odometer. Everything runs on your phone, with no maps, ads or tracking.",
+        "category": "Travel",
+        "icon": "assets/icon/logo-1024.png",
+        "homepage": "https://velocity.itsash.in/",
+        "screenshots": [],
+        "listed": true
+      },
+      "release": {
+        "tag": "v1.0.6",
+        "notes": "**Full Changelog**: https://github.com/its-ash/velocity/compare/v1.0.5...v1.0.6",
+        "publishedAt": "2026-12-27T17:23:28Z",
+        "htmlUrl": "https://github.com/its-ash/velocity/releases/tag/v1.0.6",
+        "apkName": "velocity.apk",
+        "apkUrl": "https://github.com/its-ash/velocity/releases/download/v1.0.6/velocity.apk",
+        "apkSize": 18625779,
+        "apkSha256": "6e4671ac63a065fed43b8c2f3893cf00d64d92f68d12aa6ff8af4f2e72fc3023",
+        "sha256Url": "https://github.com/its-ash/velocity/releases/download/v1.0.6/velocity.apk.sha256"
       }
     },
     {
