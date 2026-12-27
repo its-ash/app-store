@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-27T17:32:22Z",
+  "fetchedAt": "2026-12-27T17:35:01Z",
   "apps": [
     {
       "repo": "almanac",
@@ -148,6 +148,35 @@
       }
     },
     {
+      "repo": "gauge",
+      "branch": "main",
+      "htmlUrl": "https://github.com/its-ash/gauge",
+      "stars": 0,
+      "manifest": {
+        "id": "gauge",
+        "name": "Gauge",
+        "package": "com.itsash.levelr",
+        "tagline": "Bubble level, angle, ruler, sound meter and compass in one app.",
+        "description": "Gauge turns your phone into a measuring toolbox. Check a surface with the bubble level, read an angle with the inclinometer, measure with an on-screen ruler drawn at true scale, estimate loudness with the sound meter, and find your heading with the compass. Everything runs on your phone, with no ads and no tracking.",
+        "category": "Tools",
+        "icon": "assets/icon/logo-1024.png",
+        "homepage": "https://gauge.itsash.in/",
+        "screenshots": [],
+        "listed": true
+      },
+      "release": {
+        "tag": "v1.0.7",
+        "notes": "**Full Changelog**: https://github.com/its-ash/gauge/compare/v1.0.6...v1.0.7",
+        "publishedAt": "2026-12-27T17:34:32Z",
+        "htmlUrl": "https://github.com/its-ash/gauge/releases/tag/v1.0.7",
+        "apkName": "gauge.apk",
+        "apkUrl": "https://github.com/its-ash/gauge/releases/download/v1.0.7/gauge.apk",
+        "apkSize": 18645523,
+        "apkSha256": "b41818035e14d3e3dec9292818cd96d48bd9944463147ac34333e789749d9474",
+        "sha256Url": "https://github.com/its-ash/gauge/releases/download/v1.0.7/gauge.apk.sha256"
+      }
+    },
+    {
       "repo": "gesture",
       "branch": "main",
       "htmlUrl": "https://github.com/its-ash/gesture",
@@ -235,38 +264,9 @@
       }
     },
     {
-      "repo": "gauge",
+      "repo": "fetch",
       "branch": "main",
-      "htmlUrl": "https://github.com/its-ash/gauge",
-      "stars": 0,
-      "manifest": {
-        "id": "levelr",
-        "name": "Levelr",
-        "package": "com.itsash.levelr",
-        "tagline": "Bubble level, angle, ruler, sound meter and compass in one app.",
-        "description": "Levelr turns your phone into a measuring toolbox. Check a surface with the bubble level, read an angle with the inclinometer, measure with an on-screen ruler drawn at true scale, estimate loudness with the sound meter, and find your heading with the compass. Everything runs on your phone, with no ads and no tracking.",
-        "category": "Tools",
-        "icon": "assets/icon/logo-1024.png",
-        "homepage": "https://levelr.itsash.in/",
-        "screenshots": [],
-        "listed": true
-      },
-      "release": {
-        "tag": "v1.0.6",
-        "notes": "**Full Changelog**: https://github.com/its-ash/levelr/compare/v1.0.5...v1.0.6",
-        "publishedAt": "2026-12-13T11:01:04Z",
-        "htmlUrl": "https://github.com/its-ash/gauge/releases/tag/v1.0.6",
-        "apkName": "levelr.apk",
-        "apkUrl": "https://github.com/its-ash/gauge/releases/download/v1.0.6/levelr.apk",
-        "apkSize": 18627283,
-        "apkSha256": "4d2006f01e58849d0d8994a7f8130c5351d90f026d52b8c0725f101fbc8ed8cc",
-        "sha256Url": "https://github.com/its-ash/gauge/releases/download/v1.0.6/levelr.apk.sha256"
-      }
-    },
-    {
-      "repo": "linkdrop",
-      "branch": "main",
-      "htmlUrl": "https://github.com/its-ash/linkdrop",
+      "htmlUrl": "https://github.com/its-ash/fetch",
       "stars": 0,
       "manifest": {
         "id": "linkdrop",
@@ -284,12 +284,12 @@
         "tag": "v1.0.10",
         "notes": "**Full Changelog**: https://github.com/its-ash/linkdrop/compare/v1.0.9...v1.0.10",
         "publishedAt": "2026-12-15T16:17:43Z",
-        "htmlUrl": "https://github.com/its-ash/linkdrop/releases/tag/v1.0.10",
+        "htmlUrl": "https://github.com/its-ash/fetch/releases/tag/v1.0.10",
         "apkName": "linkdrop.apk",
-        "apkUrl": "https://github.com/its-ash/linkdrop/releases/download/v1.0.10/linkdrop.apk",
+        "apkUrl": "https://github.com/its-ash/fetch/releases/download/v1.0.10/linkdrop.apk",
         "apkSize": 21588597,
         "apkSha256": "d5ecdc1e8295ac08c93233e673ef510c0b71c8ddac3b574ddafea414c8f89115",
-        "sha256Url": "https://github.com/its-ash/linkdrop/releases/download/v1.0.10/linkdrop.apk.sha256"
+        "sha256Url": "https://github.com/its-ash/fetch/releases/download/v1.0.10/linkdrop.apk.sha256"
       }
     },
     {
