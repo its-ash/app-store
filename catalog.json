@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-27T17:19:18Z",
+  "fetchedAt": "2026-12-27T17:21:31Z",
   "apps": [
     {
       "repo": "almanac",
@@ -90,64 +90,6 @@
       }
     },
     {
-      "repo": "passcode",
-      "branch": "main",
-      "htmlUrl": "https://github.com/its-ash/passcode",
-      "stars": 0,
-      "manifest": {
-        "id": "clipcode",
-        "name": "Clipcode",
-        "package": "com.itsash.clipotp.clipotp",
-        "tagline": "One-tap copy for OTP codes from SMS and notifications.",
-        "description": "Clipcode spots one-time codes in incoming SMS and notifications and shows a small floating pill so you can copy the code with one tap. Everything happens on your phone: no network calls and no telemetry. Code history is kept for 24 hours only.",
-        "category": "Utilities",
-        "icon": "assets/icon/logo-1024.png",
-        "homepage": "https://clipcode.itsash.in/",
-        "screenshots": [],
-        "listed": true
-      },
-      "release": {
-        "tag": "v1.0.9",
-        "notes": "**Full Changelog**: https://github.com/its-ash/passcode/compare/v1.0.8...v1.0.9",
-        "publishedAt": "2026-12-27T17:18:58Z",
-        "htmlUrl": "https://github.com/its-ash/passcode/releases/tag/v1.0.9",
-        "apkName": "clipcode.apk",
-        "apkUrl": "https://github.com/its-ash/passcode/releases/download/v1.0.9/clipcode.apk",
-        "apkSize": 19198723,
-        "apkSha256": null,
-        "sha256Url": null
-      }
-    },
-    {
-      "repo": "milestone",
-      "branch": "main",
-      "htmlUrl": "https://github.com/its-ash/milestone",
-      "stars": 0,
-      "manifest": {
-        "id": "countdown",
-        "name": "Countdown",
-        "package": "com.itsash.countdown",
-        "tagline": "Count down to birthdays, trips and big days. Days left on your home screen.",
-        "description": "Countdown keeps the dates that matter in one list, sorted by what is coming first. Each event has a title, an emoji, a color, a date and an optional time. Mark it as yearly for birthdays and anniversaries and it rolls over by itself. See the days or hours left in big numbers, a progress bar from the day you added it, and a live days, hours, minutes and seconds clock on the detail page. Dates in the past show how many days have gone by. Get a notification on the day and, if you like, a few days before. Add a small widget for one event or a larger widget with your next events. They refresh at midnight. Everything works offline and stays on your phone.",
-        "category": "Productivity",
-        "icon": "assets/icon/logo-1024.png",
-        "homepage": "https://countdown.itsash.in/",
-        "screenshots": [],
-        "listed": true
-      },
-      "release": {
-        "tag": "v1.0.3",
-        "notes": "**Full Changelog**: https://github.com/its-ash/countdown/compare/v1.0.2...v1.0.3",
-        "publishedAt": "2026-12-13T10:49:07Z",
-        "htmlUrl": "https://github.com/its-ash/milestone/releases/tag/v1.0.3",
-        "apkName": "countdown.apk",
-        "apkUrl": "https://github.com/its-ash/milestone/releases/download/v1.0.3/countdown.apk",
-        "apkSize": 19570775,
-        "apkSha256": "23042b7d09064b62f08e7ddddc3913d5b7d9b8ae9eb428fc6b5b26cf36235a92",
-        "sha256Url": "https://github.com/its-ash/milestone/releases/download/v1.0.3/countdown.apk.sha256"
-      }
-    },
-    {
       "repo": "current",
       "branch": "main",
       "htmlUrl": "https://github.com/its-ash/current",
@@ -177,9 +119,9 @@
       }
     },
     {
-      "repo": "dash",
+      "repo": "velocity",
       "branch": "main",
-      "htmlUrl": "https://github.com/its-ash/dash",
+      "htmlUrl": "https://github.com/its-ash/velocity",
       "stars": 0,
       "manifest": {
         "id": "dash",
@@ -197,12 +139,12 @@
         "tag": "v1.0.5",
         "notes": "**Full Changelog**: https://github.com/its-ash/dash/compare/v1.0.4...v1.0.5",
         "publishedAt": "2026-12-13T10:51:09Z",
-        "htmlUrl": "https://github.com/its-ash/dash/releases/tag/v1.0.5",
+        "htmlUrl": "https://github.com/its-ash/velocity/releases/tag/v1.0.5",
         "apkName": "dash.apk",
-        "apkUrl": "https://github.com/its-ash/dash/releases/download/v1.0.5/dash.apk",
+        "apkUrl": "https://github.com/its-ash/velocity/releases/download/v1.0.5/dash.apk",
         "apkSize": 18591991,
         "apkSha256": "3f788a4e1657227eb74a3d62a75f123df5c9910d4e28367673b907c0fa9be735",
-        "sha256Url": "https://github.com/its-ash/dash/releases/download/v1.0.5/dash.apk.sha256"
+        "sha256Url": "https://github.com/its-ash/velocity/releases/download/v1.0.5/dash.apk.sha256"
       }
     },
     {
@@ -467,6 +409,35 @@
       }
     },
     {
+      "repo": "milestone",
+      "branch": "main",
+      "htmlUrl": "https://github.com/its-ash/milestone",
+      "stars": 0,
+      "manifest": {
+        "id": "milestone",
+        "name": "Milestone",
+        "package": "com.itsash.countdown",
+        "tagline": "Count down to birthdays, trips and big days. Days left on your home screen.",
+        "description": "Milestone keeps the dates that matter in one list, sorted by what is coming first. Each event has a title, an emoji, a color, a date and an optional time. Mark it as yearly for birthdays and anniversaries and it rolls over by itself. See the days or hours left in big numbers, a progress bar from the day you added it, and a live days, hours, minutes and seconds clock on the detail page. Dates in the past show how many days have gone by. Get a notification on the day and, if you like, a few days before. Add a small widget for one event or a larger widget with your next events. They refresh at midnight. Everything works offline and stays on your phone.",
+        "category": "Productivity",
+        "icon": "assets/icon/logo-1024.png",
+        "homepage": "https://milestone.itsash.in/",
+        "screenshots": [],
+        "listed": true
+      },
+      "release": {
+        "tag": "v1.0.4",
+        "notes": "**Full Changelog**: https://github.com/its-ash/milestone/compare/v1.0.3...v1.0.4",
+        "publishedAt": "2026-12-27T17:21:13Z",
+        "htmlUrl": "https://github.com/its-ash/milestone/releases/tag/v1.0.4",
+        "apkName": "milestone.apk",
+        "apkUrl": "https://github.com/its-ash/milestone/releases/download/v1.0.4/milestone.apk",
+        "apkSize": 19578243,
+        "apkSha256": "021440b7c19f419ff1d55a935cdd57015fe6a723a9ffc3799953f88c1b937e5d",
+        "sha256Url": "https://github.com/its-ash/milestone/releases/download/v1.0.4/milestone.apk.sha256"
+      }
+    },
+    {
       "repo": "moon-locator",
       "branch": "main",
       "htmlUrl": "https://github.com/its-ash/moon-locator",
@@ -551,6 +522,35 @@
         "apkSize": 23461884,
         "apkSha256": "15db9a00820b575e3c06a56b02ed99c4ab7ed55c496fb0aed8ab210d1e675399",
         "sha256Url": "https://github.com/its-ash/palmistry/releases/download/v1.0.8/palmistry.apk.sha256"
+      }
+    },
+    {
+      "repo": "passcode",
+      "branch": "main",
+      "htmlUrl": "https://github.com/its-ash/passcode",
+      "stars": 0,
+      "manifest": {
+        "id": "passcode",
+        "name": "Passcode",
+        "package": "com.itsash.clipotp.clipotp",
+        "tagline": "One-tap copy for OTP codes from SMS and notifications.",
+        "description": "Passcode spots one-time codes in incoming SMS and notifications and shows a small floating pill so you can copy the code with one tap. Everything happens on your phone: no network calls and no telemetry. Code history is kept for 24 hours only.",
+        "category": "Utilities",
+        "icon": "assets/icon/logo-1024.png",
+        "homepage": "https://passcode.itsash.in/",
+        "screenshots": [],
+        "listed": true
+      },
+      "release": {
+        "tag": "v1.0.9",
+        "notes": "**Full Changelog**: https://github.com/its-ash/passcode/compare/v1.0.8...v1.0.9",
+        "publishedAt": "2026-12-27T17:18:58Z",
+        "htmlUrl": "https://github.com/its-ash/passcode/releases/tag/v1.0.9",
+        "apkName": "passcode.apk",
+        "apkUrl": "https://github.com/its-ash/passcode/releases/download/v1.0.9/passcode.apk",
+        "apkSize": 19198723,
+        "apkSha256": "164a5cd63084e2273cfbfa7ab7686380da7b6c167c13dc43ad3aa7cc3678eda2",
+        "sha256Url": "https://github.com/its-ash/passcode/releases/download/v1.0.9/passcode.apk.sha256"
       }
     },
     {
