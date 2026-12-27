@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-27T17:16:20Z",
+  "fetchedAt": "2026-12-27T17:19:18Z",
   "apps": [
     {
       "repo": "almanac",
@@ -107,21 +107,21 @@
         "listed": true
       },
       "release": {
-        "tag": "v1.0.8",
-        "notes": "**Full Changelog**: https://github.com/its-ash/clipcode/compare/v1.0.7...v1.0.8",
-        "publishedAt": "2026-12-13T10:48:34Z",
-        "htmlUrl": "https://github.com/its-ash/passcode/releases/tag/v1.0.8",
+        "tag": "v1.0.9",
+        "notes": "**Full Changelog**: https://github.com/its-ash/passcode/compare/v1.0.8...v1.0.9",
+        "publishedAt": "2026-12-27T17:18:58Z",
+        "htmlUrl": "https://github.com/its-ash/passcode/releases/tag/v1.0.9",
         "apkName": "clipcode.apk",
-        "apkUrl": "https://github.com/its-ash/passcode/releases/download/v1.0.8/clipcode.apk",
-        "apkSize": 19729827,
-        "apkSha256": "e12fbf03be3aaa5be6bb18c0207c8801910426c36543423e6e2ce47fc4f9a660",
-        "sha256Url": "https://github.com/its-ash/passcode/releases/download/v1.0.8/clipcode.apk.sha256"
+        "apkUrl": "https://github.com/its-ash/passcode/releases/download/v1.0.9/clipcode.apk",
+        "apkSize": 19198723,
+        "apkSha256": null,
+        "sha256Url": null
       }
     },
     {
-      "repo": "countdown",
+      "repo": "milestone",
       "branch": "main",
-      "htmlUrl": "https://github.com/its-ash/countdown",
+      "htmlUrl": "https://github.com/its-ash/milestone",
       "stars": 0,
       "manifest": {
         "id": "countdown",
@@ -139,12 +139,12 @@
         "tag": "v1.0.3",
         "notes": "**Full Changelog**: https://github.com/its-ash/countdown/compare/v1.0.2...v1.0.3",
         "publishedAt": "2026-12-13T10:49:07Z",
-        "htmlUrl": "https://github.com/its-ash/countdown/releases/tag/v1.0.3",
+        "htmlUrl": "https://github.com/its-ash/milestone/releases/tag/v1.0.3",
         "apkName": "countdown.apk",
-        "apkUrl": "https://github.com/its-ash/countdown/releases/download/v1.0.3/countdown.apk",
+        "apkUrl": "https://github.com/its-ash/milestone/releases/download/v1.0.3/countdown.apk",
         "apkSize": 19570775,
         "apkSha256": "23042b7d09064b62f08e7ddddc3913d5b7d9b8ae9eb428fc6b5b26cf36235a92",
-        "sha256Url": "https://github.com/its-ash/countdown/releases/download/v1.0.3/countdown.apk.sha256"
+        "sha256Url": "https://github.com/its-ash/milestone/releases/download/v1.0.3/countdown.apk.sha256"
       }
     },
     {
