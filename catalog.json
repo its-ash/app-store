@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-27T16:57:01Z",
+  "fetchedAt": "2026-12-27T16:59:15Z",
   "apps": [
     {
       "repo": "almanac",
@@ -293,35 +293,6 @@
       }
     },
     {
-      "repo": "palmistry",
-      "branch": "main",
-      "htmlUrl": "https://github.com/its-ash/palmistry",
-      "stars": 0,
-      "manifest": {
-        "id": "hastrekha",
-        "name": "Hastrekha",
-        "package": "com.itsash.hastrekha",
-        "tagline": "Offline Vedic palm reading from a photo, in English or Hindi.",
-        "description": "Take a photo of your palm and get a Vedic palm reading in English or Hindi. Hastrekha finds the lines on your phone, lets you check them, then explains the hand type, lines, mounds and signs, life areas, a timeline, your birth star and remedies. Nothing leaves your phone. For reflection and enjoyment, not advice.",
-        "category": "Lifestyle",
-        "icon": "assets/icon/logo-1024.png",
-        "homepage": "https://hastrekha.itsash.in/",
-        "screenshots": [],
-        "listed": true
-      },
-      "release": {
-        "tag": "v1.0.7",
-        "notes": "**Full Changelog**: https://github.com/its-ash/hastrekha/compare/v1.0.6...v1.0.7",
-        "publishedAt": "2026-12-13T10:54:33Z",
-        "htmlUrl": "https://github.com/its-ash/palmistry/releases/tag/v1.0.7",
-        "apkName": "hastrekha.apk",
-        "apkUrl": "https://github.com/its-ash/palmistry/releases/download/v1.0.7/hastrekha.apk",
-        "apkSize": 23410800,
-        "apkSha256": "4f9c62ab9d75877bd8d262e545125b9258eb7ae4768c84208d811934b737f2f6",
-        "sha256Url": "https://github.com/its-ash/palmistry/releases/download/v1.0.7/hastrekha.apk.sha256"
-      }
-    },
-    {
       "repo": "hydra",
       "branch": "main",
       "htmlUrl": "https://github.com/its-ash/hydra",
@@ -380,9 +351,9 @@
       }
     },
     {
-      "repo": "kamp",
+      "repo": "tremor",
       "branch": "main",
-      "htmlUrl": "https://github.com/its-ash/kamp",
+      "htmlUrl": "https://github.com/its-ash/tremor",
       "stars": 0,
       "manifest": {
         "id": "kamp",
@@ -400,12 +371,12 @@
         "tag": "v1.0.3",
         "notes": "**Full Changelog**: https://github.com/its-ash/kamp/compare/v1.0.2...v1.0.3",
         "publishedAt": "2026-12-13T10:56:54Z",
-        "htmlUrl": "https://github.com/its-ash/kamp/releases/tag/v1.0.3",
+        "htmlUrl": "https://github.com/its-ash/tremor/releases/tag/v1.0.3",
         "apkName": "kamp.apk",
-        "apkUrl": "https://github.com/its-ash/kamp/releases/download/v1.0.3/kamp.apk",
+        "apkUrl": "https://github.com/its-ash/tremor/releases/download/v1.0.3/kamp.apk",
         "apkSize": 19305963,
         "apkSha256": "ca738339750533054e07a8d7aa60db509b833b91cbc2d9a0447b7aad7e48c214",
-        "sha256Url": "https://github.com/its-ash/kamp/releases/download/v1.0.3/kamp.apk.sha256"
+        "sha256Url": "https://github.com/its-ash/tremor/releases/download/v1.0.3/kamp.apk.sha256"
       }
     },
     {
@@ -638,6 +609,35 @@
         "apkSize": 19366195,
         "apkSha256": "1c221e8b34e11fac64618c4e684f08df633809cbdf530ceef30f83d541ac28e1",
         "sha256Url": "https://github.com/its-ash/netshield/releases/download/v1.0.5/netshield.apk.sha256"
+      }
+    },
+    {
+      "repo": "palmistry",
+      "branch": "main",
+      "htmlUrl": "https://github.com/its-ash/palmistry",
+      "stars": 0,
+      "manifest": {
+        "id": "palmistry",
+        "name": "Palmistry",
+        "package": "com.itsash.hastrekha",
+        "tagline": "Offline Vedic palm reading from a photo, in English or Hindi.",
+        "description": "Take a photo of your palm and get a Vedic palm reading in English or Hindi. Palmistry finds the lines on your phone, lets you check them, then explains the hand type, lines, mounds and signs, life areas, a timeline, your birth star and remedies. Nothing leaves your phone. For reflection and enjoyment, not advice.",
+        "category": "Lifestyle",
+        "icon": "assets/icon/logo-1024.png",
+        "homepage": "https://palmistry.itsash.in/",
+        "screenshots": [],
+        "listed": true
+      },
+      "release": {
+        "tag": "v1.0.8",
+        "notes": "**Full Changelog**: https://github.com/its-ash/palmistry/compare/v1.0.7...v1.0.8",
+        "publishedAt": "2026-12-27T16:58:55Z",
+        "htmlUrl": "https://github.com/its-ash/palmistry/releases/tag/v1.0.8",
+        "apkName": "palmistry.apk",
+        "apkUrl": "https://github.com/its-ash/palmistry/releases/download/v1.0.8/palmistry.apk",
+        "apkSize": 23461884,
+        "apkSha256": "15db9a00820b575e3c06a56b02ed99c4ab7ed55c496fb0aed8ab210d1e675399",
+        "sha256Url": "https://github.com/its-ash/palmistry/releases/download/v1.0.8/palmistry.apk.sha256"
       }
     },
     {
