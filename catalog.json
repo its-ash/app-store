@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-27T17:35:01Z",
+  "fetchedAt": "2026-12-27T17:37:53Z",
   "apps": [
     {
       "repo": "almanac",
@@ -281,21 +281,21 @@
         "listed": true
       },
       "release": {
-        "tag": "v1.0.10",
-        "notes": "**Full Changelog**: https://github.com/its-ash/linkdrop/compare/v1.0.9...v1.0.10",
-        "publishedAt": "2026-12-15T16:17:43Z",
-        "htmlUrl": "https://github.com/its-ash/fetch/releases/tag/v1.0.10",
+        "tag": "v1.0.11",
+        "notes": "**Full Changelog**: https://github.com/its-ash/fetch/compare/v1.0.10...v1.0.11",
+        "publishedAt": "2026-12-27T17:37:30Z",
+        "htmlUrl": "https://github.com/its-ash/fetch/releases/tag/v1.0.11",
         "apkName": "linkdrop.apk",
-        "apkUrl": "https://github.com/its-ash/fetch/releases/download/v1.0.10/linkdrop.apk",
-        "apkSize": 21588597,
-        "apkSha256": "d5ecdc1e8295ac08c93233e673ef510c0b71c8ddac3b574ddafea414c8f89115",
-        "sha256Url": "https://github.com/its-ash/fetch/releases/download/v1.0.10/linkdrop.apk.sha256"
+        "apkUrl": "https://github.com/its-ash/fetch/releases/download/v1.0.11/linkdrop.apk",
+        "apkSize": 21712613,
+        "apkSha256": null,
+        "sha256Url": null
       }
     },
     {
-      "repo": "metal",
+      "repo": "magnet",
       "branch": "main",
-      "htmlUrl": "https://github.com/its-ash/metal",
+      "htmlUrl": "https://github.com/its-ash/magnet",
       "stars": 0,
       "manifest": {
         "id": "metal",
@@ -313,12 +313,12 @@
         "tag": "v1.0.4",
         "notes": "**Full Changelog**: https://github.com/its-ash/metal/compare/v1.0.3...v1.0.4",
         "publishedAt": "2026-12-13T11:02:10Z",
-        "htmlUrl": "https://github.com/its-ash/metal/releases/tag/v1.0.4",
+        "htmlUrl": "https://github.com/its-ash/magnet/releases/tag/v1.0.4",
         "apkName": "metal.apk",
-        "apkUrl": "https://github.com/its-ash/metal/releases/download/v1.0.4/metal.apk",
+        "apkUrl": "https://github.com/its-ash/magnet/releases/download/v1.0.4/metal.apk",
         "apkSize": 18096071,
         "apkSha256": "55c877a6e22aede2037701592c6927cb033505ff2e2a669c75a955c2aa362c2c",
-        "sha256Url": "https://github.com/its-ash/metal/releases/download/v1.0.4/metal.apk.sha256"
+        "sha256Url": "https://github.com/its-ash/magnet/releases/download/v1.0.4/metal.apk.sha256"
       }
     },
     {
