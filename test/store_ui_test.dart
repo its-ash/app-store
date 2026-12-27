@@ -271,7 +271,7 @@ void main() {
       expect(find.text('Open'), findsOneWidget); // installed beta
     });
 
-    testWidgets('Settings shows auto-updates controls and ends with updates and developer groups', (tester) async {
+    testWidgets('Settings shows auto-updates controls and ends with updates group', (tester) async {
       final fake = FakePackages();
       Packages.bridge = fake;
       await pumpStore(tester, controllerWith(apps));
@@ -283,8 +283,9 @@ void main() {
       await tester.tap(find.text('Only while charging'));
       await step(tester);
       expect(fake.autoUpdate.chargingOnly, isTrue);
-      await tester.scrollUntilVisible(find.textContaining('Ashvini Jangid'), 300, scrollable: find.byType(Scrollable).last);
-      expect(find.textContaining('Ashvini Jangid'), findsOneWidget);
+      await tester.scrollUntilVisible(find.text('Version'), 300, scrollable: find.byType(Scrollable).last);
+      expect(find.text('Version'), findsOneWidget);
+      expect(find.textContaining('Ashvini Jangid'), findsNothing);
     });
 
     testWidgets('detail page shows header, stats, install and similar apps', (tester) async {
