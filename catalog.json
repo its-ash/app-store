@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-27T17:09:45Z",
+  "fetchedAt": "2026-12-27T17:14:26Z",
   "apps": [
     {
       "repo": "almanac",
@@ -90,67 +90,9 @@
       }
     },
     {
-      "repo": "batterly",
+      "repo": "remote",
       "branch": "main",
-      "htmlUrl": "https://github.com/its-ash/batterly",
-      "stars": 0,
-      "manifest": {
-        "id": "batterly",
-        "name": "Batterly",
-        "package": "com.itsash.batterly",
-        "tagline": "Live charging watts and amps, battery drain history and a charge alarm.",
-        "description": "Batterly shows what your battery is really doing. See the live charging current in mA, voltage, power in watts, temperature, charger type, health and the time to full. A background monitor logs your battery every minute for seven days, so you can see which hours drain the most, how much the screen costs you, and how each charge session went: start and end level, duration, average and peak watts. Set a charge limit and get an alarm when the battery reaches it. Batterly also measures your battery's real capacity to show its health, counts charge cycles, shows the battery of your Bluetooth earbuds and watch, and puts the percent or live watts in the status bar and on three home-screen widgets. Everything stays on your phone.",
-        "category": "Utilities",
-        "icon": "assets/icon/logo-1024.png",
-        "homepage": "https://batterly.itsash.in/",
-        "screenshots": [],
-        "listed": true
-      },
-      "release": {
-        "tag": "v1.0.7",
-        "notes": "**Full Changelog**: https://github.com/its-ash/batterly/compare/v1.0.6...v1.0.7",
-        "publishedAt": "2026-12-13T10:46:44Z",
-        "htmlUrl": "https://github.com/its-ash/batterly/releases/tag/v1.0.7",
-        "apkName": "batterly.apk",
-        "apkUrl": "https://github.com/its-ash/batterly/releases/download/v1.0.7/batterly.apk",
-        "apkSize": 18506535,
-        "apkSha256": "8f7f0a9105da15f30c3fe15adb298a11d229e8303af992d4f8d31bd2a05873a3",
-        "sha256Url": "https://github.com/its-ash/batterly/releases/download/v1.0.7/batterly.apk.sha256"
-      }
-    },
-    {
-      "repo": "card",
-      "branch": "main",
-      "htmlUrl": "https://github.com/its-ash/card",
-      "stars": 0,
-      "manifest": {
-        "id": "card",
-        "name": "Card",
-        "package": "com.itsash.card",
-        "tagline": "Offline encrypted wallet for credit cards, Aadhaar, and PAN with on-device OCR & 111 bank cards.",
-        "description": "Card is an offline, fingerprint-locked Android wallet for your credit cards, debit cards, Aadhaar, and PAN cards. Scan any card with your camera to auto-read the number, expiry, holder name, and official bank card image on-device, confirm before saving, and keep encrypted front and back photos inside the app. Scroll effortlessly through all your cards in a 3D cylindrical vertical roll with an A–Z alphabet rail or Wallet stack view, search instantly, copy numbers with sensitive clipboard auto-clear, and back up with passphrase-encrypted .cardvault files. No account, no cloud, no tracking.",
-        "category": "Security",
-        "icon": "assets/icon/logo-1024.png",
-        "homepage": "https://card.itsash.in/",
-        "screenshots": [],
-        "listed": true
-      },
-      "release": {
-        "tag": "v1.0.2",
-        "notes": "**Full Changelog**: https://github.com/its-ash/card/compare/v1.0.1...v1.0.2",
-        "publishedAt": "2026-12-13T11:21:05Z",
-        "htmlUrl": "https://github.com/its-ash/card/releases/tag/v1.0.2",
-        "apkName": "card.apk",
-        "apkUrl": "https://github.com/its-ash/card/releases/download/v1.0.2/card.apk",
-        "apkSize": 60882777,
-        "apkSha256": "2db0c911cbfa3577d24fd96006f3d5759ec8684ff6063e35478838a8c7fdd2d5",
-        "sha256Url": "https://github.com/its-ash/card/releases/download/v1.0.2/card.apk.sha256"
-      }
-    },
-    {
-      "repo": "clicker",
-      "branch": "main",
-      "htmlUrl": "https://github.com/its-ash/clicker",
+      "htmlUrl": "https://github.com/its-ash/remote",
       "stars": 0,
       "manifest": {
         "id": "clicker",
@@ -168,12 +110,12 @@
         "tag": "v1.0.4",
         "notes": "**Full Changelog**: https://github.com/its-ash/clicker/compare/v1.0.3...v1.0.4",
         "publishedAt": "2026-12-13T10:47:30Z",
-        "htmlUrl": "https://github.com/its-ash/clicker/releases/tag/v1.0.4",
+        "htmlUrl": "https://github.com/its-ash/remote/releases/tag/v1.0.4",
         "apkName": "clicker.apk",
-        "apkUrl": "https://github.com/its-ash/clicker/releases/download/v1.0.4/clicker.apk",
+        "apkUrl": "https://github.com/its-ash/remote/releases/download/v1.0.4/clicker.apk",
         "apkSize": 20217835,
         "apkSha256": "6399fa27ce61b1799fc26c841621509a8c2a4916e0e1cc3b235bdce3f6f58334",
-        "sha256Url": "https://github.com/its-ash/clicker/releases/download/v1.0.4/clicker.apk.sha256"
+        "sha256Url": "https://github.com/its-ash/remote/releases/download/v1.0.4/clicker.apk.sha256"
       }
     },
     {
@@ -232,6 +174,35 @@
         "apkSize": 19570775,
         "apkSha256": "23042b7d09064b62f08e7ddddc3913d5b7d9b8ae9eb428fc6b5b26cf36235a92",
         "sha256Url": "https://github.com/its-ash/countdown/releases/download/v1.0.3/countdown.apk.sha256"
+      }
+    },
+    {
+      "repo": "current",
+      "branch": "main",
+      "htmlUrl": "https://github.com/its-ash/current",
+      "stars": 0,
+      "manifest": {
+        "id": "current",
+        "name": "Current",
+        "package": "com.itsash.batterly",
+        "tagline": "Live charging watts and amps, battery drain history and a charge alarm.",
+        "description": "Current shows what your battery is really doing. See the live charging current in mA, voltage, power in watts, temperature, charger type, health and the time to full. A background monitor logs your battery every minute for seven days, so you can see which hours drain the most, how much the screen costs you, and how each charge session went: start and end level, duration, average and peak watts. Set a charge limit and get an alarm when the battery reaches it. Current also measures your battery's real capacity to show its health, counts charge cycles, shows the battery of your Bluetooth earbuds and watch, and puts the percent or live watts in the status bar and on three home-screen widgets. Everything stays on your phone.",
+        "category": "Utilities",
+        "icon": "assets/icon/logo-1024.png",
+        "homepage": "https://current.itsash.in/",
+        "screenshots": [],
+        "listed": true
+      },
+      "release": {
+        "tag": "v1.0.8",
+        "notes": "**Full Changelog**: https://github.com/its-ash/current/compare/v1.0.7...v1.0.8",
+        "publishedAt": "2026-12-27T17:11:28Z",
+        "htmlUrl": "https://github.com/its-ash/current/releases/tag/v1.0.8",
+        "apkName": "current.apk",
+        "apkUrl": "https://github.com/its-ash/current/releases/download/v1.0.8/current.apk",
+        "apkSize": 18462555,
+        "apkSha256": "7ac80ec32ed8da1945f5c0ab91d289a6c49267c74519fd7abdc5b52358e1effd",
+        "sha256Url": "https://github.com/its-ash/current/releases/download/v1.0.8/current.apk.sha256"
       }
     },
     {
@@ -406,6 +377,35 @@
         "apkSize": 22350300,
         "apkSha256": "c47a3eb8efa35e7478bd6f9bc0c676f47d1c3592e810f71ce28023261df60127",
         "sha256Url": "https://github.com/its-ash/klick/releases/download/v1.0.8/klick.apk.sha256"
+      }
+    },
+    {
+      "repo": "ledger",
+      "branch": "main",
+      "htmlUrl": "https://github.com/its-ash/ledger",
+      "stars": 0,
+      "manifest": {
+        "id": "ledger",
+        "name": "Ledger",
+        "package": "com.itsash.udhaar",
+        "tagline": "Keep track of who owes you and whom you owe. Send a polite UPI reminder in one tap.",
+        "description": "Ledger is a simple lending ledger for money you give to or get from friends, family and colleagues. Add people, note what you gave or got with an amount, a note and a date, and see each person's balance and your totals at a glance. Set a due date to get a notification on the day. Send a polite reminder through WhatsApp or any app, with a UPI payment link that has your own UPI ID and the amount. When you owe someone whose UPI ID you saved, pay them with one tap. Settle up clears a balance, and you can export everything as a CSV file. It works fully offline and everything stays on your phone.",
+        "category": "Finance",
+        "icon": "assets/icon/logo-1024.png",
+        "homepage": "https://ledger.itsash.in/",
+        "screenshots": [],
+        "listed": true
+      },
+      "release": {
+        "tag": "v1.0.4",
+        "notes": "**Full Changelog**: https://github.com/its-ash/ledger/compare/v1.0.3...v1.0.4",
+        "publishedAt": "2026-12-27T17:07:35Z",
+        "htmlUrl": "https://github.com/its-ash/ledger/releases/tag/v1.0.4",
+        "apkName": "ledger.apk",
+        "apkUrl": "https://github.com/its-ash/ledger/releases/download/v1.0.4/ledger.apk",
+        "apkSize": 20137422,
+        "apkSha256": "c2dc556c9cfb2b68345cda4f76f2abdbba26b22a37f3347f01e3ad471876985e",
+        "sha256Url": "https://github.com/its-ash/ledger/releases/download/v1.0.4/ledger.apk.sha256"
       }
     },
     {
@@ -1105,32 +1105,32 @@
       }
     },
     {
-      "repo": "ledger",
+      "repo": "wallet",
       "branch": "main",
-      "htmlUrl": "https://github.com/its-ash/ledger",
+      "htmlUrl": "https://github.com/its-ash/wallet",
       "stars": 0,
       "manifest": {
-        "id": "udhaar",
-        "name": "Udhaar",
-        "package": "com.itsash.udhaar",
-        "tagline": "Keep track of who owes you and whom you owe. Send a polite UPI reminder in one tap.",
-        "description": "Udhaar is a simple lending ledger for money you give to or get from friends, family and colleagues. Add people, note what you gave or got with an amount, a note and a date, and see each person's balance and your totals at a glance. Set a due date to get a notification on the day. Send a polite reminder through WhatsApp or any app, with a UPI payment link that has your own UPI ID and the amount. When you owe someone whose UPI ID you saved, pay them with one tap. Settle up clears a balance, and you can export everything as a CSV file. It works fully offline and everything stays on your phone.",
-        "category": "Finance",
+        "id": "wallet",
+        "name": "Wallet",
+        "package": "com.itsash.card",
+        "tagline": "Offline encrypted wallet for credit cards, Aadhaar, and PAN with on-device OCR & 111 bank cards.",
+        "description": "Wallet is an offline, fingerprint-locked Android wallet for your credit cards, debit cards, Aadhaar, and PAN cards. Scan any card with your camera to auto-read the number, expiry, holder name, and official bank card image on-device, confirm before saving, and keep encrypted front and back photos inside the app. Scroll effortlessly through all your cards in a 3D cylindrical vertical roll with an A–Z alphabet rail or Wallet stack view, search instantly, copy numbers with sensitive clipboard auto-clear, and back up with passphrase-encrypted .cardvault files. No account, no cloud, no tracking.",
+        "category": "Security",
         "icon": "assets/icon/logo-1024.png",
-        "homepage": "https://udhaar.itsash.in/",
+        "homepage": "https://wallet.itsash.in/",
         "screenshots": [],
         "listed": true
       },
       "release": {
-        "tag": "v1.0.4",
-        "notes": "**Full Changelog**: https://github.com/its-ash/ledger/compare/v1.0.3...v1.0.4",
-        "publishedAt": "2026-12-27T17:07:35Z",
-        "htmlUrl": "https://github.com/its-ash/ledger/releases/tag/v1.0.4",
-        "apkName": "udhaar.apk",
-        "apkUrl": "https://github.com/its-ash/ledger/releases/download/v1.0.4/udhaar.apk",
-        "apkSize": 20137422,
-        "apkSha256": null,
-        "sha256Url": null
+        "tag": "v1.0.3",
+        "notes": "**Full Changelog**: https://github.com/its-ash/wallet/compare/v1.0.2...v1.0.3",
+        "publishedAt": "2026-12-27T17:14:08Z",
+        "htmlUrl": "https://github.com/its-ash/wallet/releases/tag/v1.0.3",
+        "apkName": "wallet.apk",
+        "apkUrl": "https://github.com/its-ash/wallet/releases/download/v1.0.3/wallet.apk",
+        "apkSize": 60744609,
+        "apkSha256": "447869eb69e881e66bf04427101ccb7897fc5855b4fbf9f30d63d4f2913d30c1",
+        "sha256Url": "https://github.com/its-ash/wallet/releases/download/v1.0.3/wallet.apk.sha256"
       }
     },
     {
