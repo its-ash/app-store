@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-25T10:22:47Z",
+  "fetchedAt": "2026-12-27T16:34:25Z",
   "apps": [
     {
       "repo": "airscope",
@@ -29,6 +29,35 @@
         "apkSize": 19293635,
         "apkSha256": "53d58921e635460c7909bc9ffcd3b44addcf7bf9913bee554a89f77cef137701",
         "sha256Url": "https://github.com/its-ash/airscope/releases/download/v1.0.4/airscope.apk.sha256"
+      }
+    },
+    {
+      "repo": "almanac",
+      "branch": "main",
+      "htmlUrl": "https://github.com/its-ash/almanac",
+      "stars": 0,
+      "manifest": {
+        "id": "almanac",
+        "name": "Almanac",
+        "package": "com.itsash.panchang",
+        "tagline": "Offline Hindu lunar calendar, daily panchang, muhurat, fasting dates and festival reminders.",
+        "description": "Almanac combines the daily Hindu panchang and fasting/festival calendar in one offline app: tithi with end times, nakshatra, yoga, karana, sunrise, sunset, moonrise, Rahu Kaal, Abhijit and Choghadiya muhurats, plus Ekadashi (with Hari Vasara and parana window), Pradosh, Sankashti, Purnima, Amavasya and 44 Hindu festivals with customizable evening and morning reminders and two home-screen widgets. Calculated entirely on your phone in English and Hindi.",
+        "category": "Lifestyle",
+        "icon": "assets/icon/logo-1024.png",
+        "homepage": "https://almanac.itsash.in/",
+        "screenshots": [],
+        "listed": true
+      },
+      "release": {
+        "tag": "v1.0.8",
+        "notes": "**Full Changelog**: https://github.com/its-ash/almanac/compare/v1.0.7...v1.0.8",
+        "publishedAt": "2026-12-27T16:34:05Z",
+        "htmlUrl": "https://github.com/its-ash/almanac/releases/tag/v1.0.8",
+        "apkName": "almanac.apk",
+        "apkUrl": "https://github.com/its-ash/almanac/releases/download/v1.0.8/almanac.apk",
+        "apkSize": 20383753,
+        "apkSha256": "976c90b7a93945d8c02a2b5abd0174fee191c41f4bcdce9fce00c61fdd6fa3ad",
+        "sha256Url": "https://github.com/its-ash/almanac/releases/download/v1.0.8/almanac.apk.sha256"
       }
     },
     {
@@ -699,35 +728,6 @@
       }
     },
     {
-      "repo": "panchang",
-      "branch": "main",
-      "htmlUrl": "https://github.com/its-ash/panchang",
-      "stars": 0,
-      "manifest": {
-        "id": "panchang",
-        "name": "Panchang",
-        "package": "com.itsash.panchang",
-        "tagline": "Daily Hindu panchang for your city: tithi, nakshatra, muhurat and a monthly calendar, offline.",
-        "description": "Panchang shows the Hindu almanac for any date and city: vaar, tithi with its end time, nakshatra, yoga, karana, sunrise, sunset, moonrise, moonset, moon sign, Hindu month (amanta or purnimanta), Vikram and Shaka samvat, ritu and ayana. It lists Rahu Kaal, Yamaganda, Gulika Kaal, Abhijit, Brahma Muhurat, Dur Muhurat and the day and night choghadiya, with the current one highlighted, and a month calendar that marks Purnima, Amavasya and Ekadashi. Everything is calculated on your phone with no internet. Choose a city from the built-in list or let GPS pick the nearest one. English and Hindi.",
-        "category": "Lifestyle",
-        "icon": "assets/icon/logo-1024.png",
-        "homepage": "https://panchang.itsash.in/",
-        "screenshots": [],
-        "listed": true
-      },
-      "release": {
-        "tag": "v1.0.7",
-        "notes": "**Full Changelog**: https://github.com/its-ash/panchang/compare/v1.0.6...v1.0.7",
-        "publishedAt": "2026-12-13T11:05:44Z",
-        "htmlUrl": "https://github.com/its-ash/panchang/releases/tag/v1.0.7",
-        "apkName": "panchang.apk",
-        "apkUrl": "https://github.com/its-ash/panchang/releases/download/v1.0.7/panchang.apk",
-        "apkSize": 19796798,
-        "apkSha256": "55d428175907ceb77201faa355a19201080153d0e8c3f02ba26e5c7081787b5d",
-        "sha256Url": "https://github.com/its-ash/panchang/releases/download/v1.0.7/panchang.apk.sha256"
-      }
-    },
-    {
       "repo": "path",
       "branch": "main",
       "htmlUrl": "https://github.com/its-ash/path",
@@ -1160,35 +1160,6 @@
         "apkSize": 35460501,
         "apkSha256": "1f24693aec9132b73abdadebf996891d770d3abcb1312b5ea726ece878aeb4fa",
         "sha256Url": "https://github.com/its-ash/uth/releases/download/v1.0.3/uth.apk.sha256"
-      }
-    },
-    {
-      "repo": "vrat",
-      "branch": "main",
-      "htmlUrl": "https://github.com/its-ash/vrat",
-      "stars": 0,
-      "manifest": {
-        "id": "vrat",
-        "name": "Vrat",
-        "package": "com.itsash.vrat",
-        "tagline": "Ekadashi, Pradosh, Sankashti and festival dates for your city, with reminders, offline.",
-        "description": "Vrat is a fasting and festival calendar for the current and next year. It lists Ekadashi (with its name and parana time), Pradosh, Purnima, Amavasya, Sankashti Chaturthi with moonrise, Vinayaka Chaturthi, Masik Shivratri and Durgashtami, and the major festivals from Makar Sankranti to Chhath. Every date is worked out on your phone for your city from the tithi, with short notes on the meaning, how it is observed and where traditions differ. Choose what to follow and get a reminder the evening before and on the morning. English and Hindi.",
-        "category": "Lifestyle",
-        "icon": "assets/icon/logo-1024.png",
-        "homepage": "https://vrat.itsash.in/",
-        "screenshots": [],
-        "listed": true
-      },
-      "release": {
-        "tag": "v1.0.7",
-        "notes": "**Full Changelog**: https://github.com/its-ash/vrat/compare/v1.0.6...v1.0.7",
-        "publishedAt": "2026-12-13T11:18:07Z",
-        "htmlUrl": "https://github.com/its-ash/vrat/releases/tag/v1.0.7",
-        "apkName": "vrat.apk",
-        "apkUrl": "https://github.com/its-ash/vrat/releases/download/v1.0.7/vrat.apk",
-        "apkSize": 20119993,
-        "apkSha256": "b3919c1a0b475b9d5703042445c7237553363a3983cec70e31d669c414042c34",
-        "sha256Url": "https://github.com/its-ash/vrat/releases/download/v1.0.7/vrat.apk.sha256"
       }
     },
     {
