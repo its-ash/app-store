@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-27T18:14:43Z",
+  "fetchedAt": "2026-12-27T18:16:56Z",
   "apps": [
     {
       "repo": "almanac",
@@ -32,9 +32,9 @@
       }
     },
     {
-      "repo": "ash-store",
+      "repo": "shelf",
       "branch": "main",
-      "htmlUrl": "https://github.com/its-ash/ash-store",
+      "htmlUrl": "https://github.com/its-ash/shelf",
       "stars": 0,
       "manifest": {
         "id": "ash-store",
@@ -52,12 +52,12 @@
         "tag": "v1.0.8",
         "notes": "**Full Changelog**: https://github.com/its-ash/ash-store/compare/v1.0.7...v1.0.8",
         "publishedAt": "2026-12-13T10:44:00Z",
-        "htmlUrl": "https://github.com/its-ash/ash-store/releases/tag/v1.0.8",
+        "htmlUrl": "https://github.com/its-ash/shelf/releases/tag/v1.0.8",
         "apkName": "ash-store.apk",
-        "apkUrl": "https://github.com/its-ash/ash-store/releases/download/v1.0.8/ash-store.apk",
+        "apkUrl": "https://github.com/its-ash/shelf/releases/download/v1.0.8/ash-store.apk",
         "apkSize": 20233637,
         "apkSha256": "369d914ee5d5a4e8f8330d30910eb9991c6284bbc26b54ea5c7098348042abdf",
-        "sha256Url": "https://github.com/its-ash/ash-store/releases/download/v1.0.8/ash-store.apk.sha256"
+        "sha256Url": "https://github.com/its-ash/shelf/releases/download/v1.0.8/ash-store.apk.sha256"
       }
     },
     {
@@ -1093,15 +1093,15 @@
         "listed": true
       },
       "release": {
-        "tag": "v1.0.4",
-        "notes": "**Full Changelog**: https://github.com/its-ash/tunnl/compare/v1.0.3...v1.0.4",
-        "publishedAt": "2026-12-17T05:30:18Z",
-        "htmlUrl": "https://github.com/its-ash/conduit/releases/tag/v1.0.4",
+        "tag": "v1.0.5",
+        "notes": "**Full Changelog**: https://github.com/its-ash/conduit/compare/v1.0.4...v1.0.5",
+        "publishedAt": "2026-12-27T18:16:36Z",
+        "htmlUrl": "https://github.com/its-ash/conduit/releases/tag/v1.0.5",
         "apkName": "tunnl.apk",
-        "apkUrl": "https://github.com/its-ash/conduit/releases/download/v1.0.4/tunnl.apk",
-        "apkSize": 24472490,
-        "apkSha256": "8e94775f851367579a44e282bbac4dc733bb501e9c03374ac27c57e07ad00fae",
-        "sha256Url": "https://github.com/its-ash/conduit/releases/download/v1.0.4/tunnl.apk.sha256"
+        "apkUrl": "https://github.com/its-ash/conduit/releases/download/v1.0.5/tunnl.apk",
+        "apkSize": 24425658,
+        "apkSha256": null,
+        "sha256Url": null
       }
     },
     {
