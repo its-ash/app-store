@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-27T18:16:56Z",
+  "fetchedAt": "2026-12-27T18:25:53Z",
   "apps": [
     {
       "repo": "almanac",
@@ -116,6 +116,35 @@
         "apkSize": 19405163,
         "apkSha256": "9aa9829a76de574220f25c8a2feb32c603c28234b588d269c579bde3e14b72bf",
         "sha256Url": "https://github.com/its-ash/bastion/releases/download/v1.0.6/bastion.apk.sha256"
+      }
+    },
+    {
+      "repo": "conduit",
+      "branch": "main",
+      "htmlUrl": "https://github.com/its-ash/conduit",
+      "stars": 1,
+      "manifest": {
+        "id": "conduit",
+        "name": "Conduit",
+        "package": "com.itsash.tunnl",
+        "tagline": "Fast, light OpenVPN client. Import any .ovpn profile and pick which apps use the VPN.",
+        "description": "Conduit connects to any OpenVPN server with the official OpenVPN 3 core, compiled to native code for 64-bit ARM. Import a .ovpn profile from your provider or your own server, or open one from Files, mail or chat. Send all your traffic through the VPN, only the apps you pick, or every app except the ones you pick. Packets go straight from Android's VPN interface to the native engine, so it is fast and uses little battery and memory, and nothing runs in Flutter while the VPN is on. It supports username and password logins, static and dynamic challenges, encrypted private keys, web sign-in, UDP and TCP, IPv6, the local network while connected, Android's Always-on VPN and kill switch, and a Quick Settings tile. Passwords are encrypted with a key from Android's key store. No account, no tracking, no ads.",
+        "category": "Privacy",
+        "icon": "assets/icon/logo-1024.png",
+        "homepage": "https://conduit.itsash.in/",
+        "screenshots": [],
+        "listed": true
+      },
+      "release": {
+        "tag": "v1.0.5",
+        "notes": "**Full Changelog**: https://github.com/its-ash/conduit/compare/v1.0.4...v1.0.5",
+        "publishedAt": "2026-12-27T18:16:36Z",
+        "htmlUrl": "https://github.com/its-ash/conduit/releases/tag/v1.0.5",
+        "apkName": "conduit.apk",
+        "apkUrl": "https://github.com/its-ash/conduit/releases/download/v1.0.5/conduit.apk",
+        "apkSize": 24425658,
+        "apkSha256": "76d7bcfb40b29deab948fcc855208b873b57c58d27c9db38051f0eae76d5957d",
+        "sha256Url": "https://github.com/its-ash/conduit/releases/download/v1.0.5/conduit.apk.sha256"
       }
     },
     {
@@ -1073,35 +1102,6 @@
         "apkSize": 18462635,
         "apkSha256": "d772cb20036b19f12c35fe4ddcfda8b29459f34741dfd0a9ba4b3bc86f8f885f",
         "sha256Url": "https://github.com/its-ash/trim/releases/download/v1.0.1/trim.apk.sha256"
-      }
-    },
-    {
-      "repo": "conduit",
-      "branch": "main",
-      "htmlUrl": "https://github.com/its-ash/conduit",
-      "stars": 1,
-      "manifest": {
-        "id": "tunnl",
-        "name": "tunnl",
-        "package": "com.itsash.tunnl",
-        "tagline": "Fast, light OpenVPN client. Import any .ovpn profile and pick which apps use the VPN.",
-        "description": "tunnl connects to any OpenVPN server with the official OpenVPN 3 core, compiled to native code for 64-bit ARM. Import a .ovpn profile from your provider or your own server, or open one from Files, mail or chat. Send all your traffic through the VPN, only the apps you pick, or every app except the ones you pick. Packets go straight from Android's VPN interface to the native engine, so it is fast and uses little battery and memory, and nothing runs in Flutter while the VPN is on. It supports username and password logins, static and dynamic challenges, encrypted private keys, web sign-in, UDP and TCP, IPv6, the local network while connected, Android's Always-on VPN and kill switch, and a Quick Settings tile. Passwords are encrypted with a key from Android's key store. No account, no tracking, no ads.",
-        "category": "Privacy",
-        "icon": "assets/icon/logo-1024.png",
-        "homepage": "https://tunnl.itsash.in/",
-        "screenshots": [],
-        "listed": true
-      },
-      "release": {
-        "tag": "v1.0.5",
-        "notes": "**Full Changelog**: https://github.com/its-ash/conduit/compare/v1.0.4...v1.0.5",
-        "publishedAt": "2026-12-27T18:16:36Z",
-        "htmlUrl": "https://github.com/its-ash/conduit/releases/tag/v1.0.5",
-        "apkName": "tunnl.apk",
-        "apkUrl": "https://github.com/its-ash/conduit/releases/download/v1.0.5/tunnl.apk",
-        "apkSize": 24425658,
-        "apkSha256": null,
-        "sha256Url": null
       }
     },
     {
