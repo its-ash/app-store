@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-27T17:58:26Z",
+  "fetchedAt": "2026-12-27T18:03:07Z",
   "apps": [
     {
       "repo": "almanac",
@@ -319,6 +319,35 @@
         "apkSize": 18457751,
         "apkSha256": "a87f1b0147045e8800324fd92621a363a25ec190a872bebba00fe3761c3c8ea5",
         "sha256Url": "https://github.com/its-ash/gesture/releases/download/v1.0.11/gesture.apk.sha256"
+      }
+    },
+    {
+      "repo": "glint",
+      "branch": "main",
+      "htmlUrl": "https://github.com/its-ash/glint",
+      "stars": 0,
+      "manifest": {
+        "id": "glint",
+        "name": "Glint",
+        "package": "com.itsash.snoop",
+        "tagline": "Hidden camera detector: a guided check of hotel rooms, rentals and changing rooms.",
+        "description": "Glint walks you through five quick checks for hidden cameras: a Wi-Fi network scan for IP cameras (open video ports, ONVIF, camera makers), an infrared LED finder, a lens glint finder with the torch, a magnet sweep for hidden electronics, and a Bluetooth scan. A where-to-look guide covers smoke detectors, chargers, clocks and mirrors. Glint helps you look but cannot guarantee a room is clear. Everything runs on your phone, with no ads and no tracking.",
+        "category": "Tools",
+        "icon": "assets/icon/logo-1024.png",
+        "homepage": "https://glint.itsash.in/",
+        "screenshots": [],
+        "listed": true
+      },
+      "release": {
+        "tag": "v1.0.5",
+        "notes": "**Full Changelog**: https://github.com/its-ash/glint/compare/v1.0.4...v1.0.5",
+        "publishedAt": "2026-12-27T18:02:29Z",
+        "htmlUrl": "https://github.com/its-ash/glint/releases/tag/v1.0.5",
+        "apkName": "glint.apk",
+        "apkUrl": "https://github.com/its-ash/glint/releases/download/v1.0.5/glint.apk",
+        "apkSize": 19221734,
+        "apkSha256": "14fc1243a7520d5cb0ee3ca2c6156fa6897001bcceab3387d564c3bf6d8d674c",
+        "sha256Url": "https://github.com/its-ash/glint/releases/download/v1.0.5/glint.apk.sha256"
       }
     },
     {
@@ -815,67 +844,38 @@
       }
     },
     {
-      "repo": "sift",
+      "repo": "sweep",
       "branch": "main",
-      "htmlUrl": "https://github.com/its-ash/sift",
+      "htmlUrl": "https://github.com/its-ash/sweep",
       "stars": 0,
       "manifest": {
-        "id": "sift",
-        "name": "Sift",
+        "id": "sweep",
+        "name": "Sweep",
         "package": "com.itsash.sift",
         "tagline": "Sort your SMS inbox into categories and delete them in bulk.",
-        "description": "Sift sorts your SMS inbox into OTPs, bank and payments, orders and deliveries, promotions, alerts and personal messages. Delete a whole category, pick single messages, or select everything and clear it in one go. Sorting happens on your phone and your messages never leave it.",
+        "description": "Sweep sorts your SMS inbox into OTPs, bank and payments, orders and deliveries, promotions, alerts and personal messages. Delete a whole category, pick single messages, or select everything and clear it in one go. Sorting happens on your phone and your messages never leave it.",
         "category": "Utilities",
         "icon": "assets/icon/logo-1024.png",
-        "homepage": "https://sift.itsash.in/",
+        "homepage": "https://sweep.itsash.in/",
         "screenshots": [],
         "listed": true
       },
       "release": {
-        "tag": "v1.0.7",
-        "notes": "**Full Changelog**: https://github.com/its-ash/sift/compare/v1.0.6...v1.0.7",
-        "publishedAt": "2026-12-13T11:12:56Z",
-        "htmlUrl": "https://github.com/its-ash/sift/releases/tag/v1.0.7",
-        "apkName": "sift.apk",
-        "apkUrl": "https://github.com/its-ash/sift/releases/download/v1.0.7/sift.apk",
-        "apkSize": 18335443,
-        "apkSha256": "d02d683d0ee44dacd4e1fb9a4f7b03a26da5638eb2ad54c8e2e97d131fcbbefa",
-        "sha256Url": "https://github.com/its-ash/sift/releases/download/v1.0.7/sift.apk.sha256"
+        "tag": "v1.0.8",
+        "notes": "**Full Changelog**: https://github.com/its-ash/sweep/compare/v1.0.7...v1.0.8",
+        "publishedAt": "2026-12-27T18:00:32Z",
+        "htmlUrl": "https://github.com/its-ash/sweep/releases/tag/v1.0.8",
+        "apkName": "sweep.apk",
+        "apkUrl": "https://github.com/its-ash/sweep/releases/download/v1.0.8/sweep.apk",
+        "apkSize": 18375103,
+        "apkSha256": "01d4e6bda0fc4fe5d5bf4ddcf6c9dece81e45b2f5d1ac35a382025d30a48e61f",
+        "sha256Url": "https://github.com/its-ash/sweep/releases/download/v1.0.8/sweep.apk.sha256"
       }
     },
     {
-      "repo": "snoop",
+      "repo": "intercom",
       "branch": "main",
-      "htmlUrl": "https://github.com/its-ash/snoop",
-      "stars": 0,
-      "manifest": {
-        "id": "snoop",
-        "name": "Snoop",
-        "package": "com.itsash.snoop",
-        "tagline": "Hidden camera detector: a guided check of hotel rooms, rentals and changing rooms.",
-        "description": "Snoop walks you through five quick checks for hidden cameras: a Wi-Fi network scan for IP cameras (open video ports, ONVIF, camera makers), an infrared LED finder, a lens glint finder with the torch, a magnet sweep for hidden electronics, and a Bluetooth scan. A where-to-look guide covers smoke detectors, chargers, clocks and mirrors. Snoop helps you look but cannot guarantee a room is clear. Everything runs on your phone, with no ads and no tracking.",
-        "category": "Tools",
-        "icon": "assets/icon/logo-1024.png",
-        "homepage": "https://snoop.itsash.in/",
-        "screenshots": [],
-        "listed": true
-      },
-      "release": {
-        "tag": "v1.0.4",
-        "notes": "**Full Changelog**: https://github.com/its-ash/snoop/compare/v1.0.3...v1.0.4",
-        "publishedAt": "2026-12-13T11:13:29Z",
-        "htmlUrl": "https://github.com/its-ash/snoop/releases/tag/v1.0.4",
-        "apkName": "snoop.apk",
-        "apkUrl": "https://github.com/its-ash/snoop/releases/download/v1.0.4/snoop.apk",
-        "apkSize": 19152010,
-        "apkSha256": "657e1d6b0150aa12bc315fc51d13a00012e8f95dc499573e58eb82043f095ac3",
-        "sha256Url": "https://github.com/its-ash/snoop/releases/download/v1.0.4/snoop.apk.sha256"
-      }
-    },
-    {
-      "repo": "talkie",
-      "branch": "main",
-      "htmlUrl": "https://github.com/its-ash/talkie",
+      "htmlUrl": "https://github.com/its-ash/intercom",
       "stars": 1,
       "manifest": {
         "id": "talkie",
@@ -893,12 +893,12 @@
         "tag": "v1.0.4",
         "notes": "**Full Changelog**: https://github.com/its-ash/talkie/compare/v1.0.3...v1.0.4",
         "publishedAt": "2026-12-13T11:14:47Z",
-        "htmlUrl": "https://github.com/its-ash/talkie/releases/tag/v1.0.4",
+        "htmlUrl": "https://github.com/its-ash/intercom/releases/tag/v1.0.4",
         "apkName": "talkie.apk",
-        "apkUrl": "https://github.com/its-ash/talkie/releases/download/v1.0.4/talkie.apk",
+        "apkUrl": "https://github.com/its-ash/intercom/releases/download/v1.0.4/talkie.apk",
         "apkSize": 18941299,
         "apkSha256": "dba8eb37e7448e2c7dff84b250c134fb15a13e6efa29b059dca2d1c0b99a9c68",
-        "sha256Url": "https://github.com/its-ash/talkie/releases/download/v1.0.4/talkie.apk.sha256"
+        "sha256Url": "https://github.com/its-ash/intercom/releases/download/v1.0.4/talkie.apk.sha256"
       }
     },
     {
