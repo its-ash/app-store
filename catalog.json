@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-27T18:03:07Z",
+  "fetchedAt": "2026-12-27T18:04:21Z",
   "apps": [
     {
       "repo": "almanac",
@@ -377,6 +377,35 @@
         "apkSize": 19826543,
         "apkSha256": "48ea19d52c04960b53625b43464fd65bcd05847f645716797ad1065d9a4bb737",
         "sha256Url": "https://github.com/its-ash/hush/releases/download/v1.0.7/hush.apk.sha256"
+      }
+    },
+    {
+      "repo": "intercom",
+      "branch": "main",
+      "htmlUrl": "https://github.com/its-ash/intercom",
+      "stars": 1,
+      "manifest": {
+        "id": "intercom",
+        "name": "Intercom",
+        "package": "com.itsash.talkie",
+        "tagline": "Push-to-talk walkie-talkie between phones on the same Wi-Fi. No internet, no account.",
+        "description": "Intercom turns phones on the same Wi-Fi, or on one phone's hotspot, into walkie-talkies. Pick a channel from 1 to 16, add an optional private code, then hold the big button (or press volume-down) to talk. Everyone on the channel hears you, you see who is online and who is talking, and only one person talks at a time. Intercom keeps listening in the background with a notification. Voice stays on your local network: no internet, no account, no server.",
+        "category": "Communication",
+        "icon": "assets/icon/logo-1024.png",
+        "homepage": "https://intercom.itsash.in/",
+        "screenshots": [],
+        "listed": true
+      },
+      "release": {
+        "tag": "v1.0.5",
+        "notes": "**Full Changelog**: https://github.com/its-ash/intercom/compare/v1.0.4...v1.0.5",
+        "publishedAt": "2026-12-27T18:04:02Z",
+        "htmlUrl": "https://github.com/its-ash/intercom/releases/tag/v1.0.5",
+        "apkName": "intercom.apk",
+        "apkUrl": "https://github.com/its-ash/intercom/releases/download/v1.0.5/intercom.apk",
+        "apkSize": 18971091,
+        "apkSha256": "4dbbed4f607d3654b9d8007b7259948d12cbba21cb550de50557a94cc259d4c7",
+        "sha256Url": "https://github.com/its-ash/intercom/releases/download/v1.0.5/intercom.apk.sha256"
       }
     },
     {
@@ -873,38 +902,9 @@
       }
     },
     {
-      "repo": "intercom",
+      "repo": "spruce",
       "branch": "main",
-      "htmlUrl": "https://github.com/its-ash/intercom",
-      "stars": 1,
-      "manifest": {
-        "id": "talkie",
-        "name": "Talkie",
-        "package": "com.itsash.talkie",
-        "tagline": "Push-to-talk walkie-talkie between phones on the same Wi-Fi. No internet, no account.",
-        "description": "Talkie turns phones on the same Wi-Fi, or on one phone's hotspot, into walkie-talkies. Pick a channel from 1 to 16, add an optional private code, then hold the big button (or press volume-down) to talk. Everyone on the channel hears you, you see who is online and who is talking, and only one person talks at a time. Talkie keeps listening in the background with a notification. Voice stays on your local network: no internet, no account, no server.",
-        "category": "Communication",
-        "icon": "assets/icon/logo-1024.png",
-        "homepage": "https://talkie.itsash.in/",
-        "screenshots": [],
-        "listed": true
-      },
-      "release": {
-        "tag": "v1.0.4",
-        "notes": "**Full Changelog**: https://github.com/its-ash/talkie/compare/v1.0.3...v1.0.4",
-        "publishedAt": "2026-12-13T11:14:47Z",
-        "htmlUrl": "https://github.com/its-ash/intercom/releases/tag/v1.0.4",
-        "apkName": "talkie.apk",
-        "apkUrl": "https://github.com/its-ash/intercom/releases/download/v1.0.4/talkie.apk",
-        "apkSize": 18941299,
-        "apkSha256": "dba8eb37e7448e2c7dff84b250c134fb15a13e6efa29b059dca2d1c0b99a9c68",
-        "sha256Url": "https://github.com/its-ash/intercom/releases/download/v1.0.4/talkie.apk.sha256"
-      }
-    },
-    {
-      "repo": "tidy",
-      "branch": "main",
-      "htmlUrl": "https://github.com/its-ash/tidy",
+      "htmlUrl": "https://github.com/its-ash/spruce",
       "stars": 0,
       "manifest": {
         "id": "tidy",
@@ -922,12 +922,12 @@
         "tag": "v1.0.6",
         "notes": "**Full Changelog**: https://github.com/its-ash/tidy/compare/v1.0.5...v1.0.6",
         "publishedAt": "2026-12-13T11:15:43Z",
-        "htmlUrl": "https://github.com/its-ash/tidy/releases/tag/v1.0.6",
+        "htmlUrl": "https://github.com/its-ash/spruce/releases/tag/v1.0.6",
         "apkName": "tidy.apk",
-        "apkUrl": "https://github.com/its-ash/tidy/releases/download/v1.0.6/tidy.apk",
+        "apkUrl": "https://github.com/its-ash/spruce/releases/download/v1.0.6/tidy.apk",
         "apkSize": 18619383,
         "apkSha256": "8ff8b0eda652eb7d42bb4eb170a297979e8c9ace055ae2da1d33665f8e5d1db6",
-        "sha256Url": "https://github.com/its-ash/tidy/releases/download/v1.0.6/tidy.apk.sha256"
+        "sha256Url": "https://github.com/its-ash/spruce/releases/download/v1.0.6/tidy.apk.sha256"
       }
     },
     {
