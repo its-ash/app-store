@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-27T16:51:18Z",
+  "fetchedAt": "2026-12-27T16:57:01Z",
   "apps": [
     {
       "repo": "almanac",
@@ -87,35 +87,6 @@
         "apkSize": 18506535,
         "apkSha256": "8f7f0a9105da15f30c3fe15adb298a11d229e8303af992d4f8d31bd2a05873a3",
         "sha256Url": "https://github.com/its-ash/batterly/releases/download/v1.0.7/batterly.apk.sha256"
-      }
-    },
-    {
-      "repo": "bolo",
-      "branch": "main",
-      "htmlUrl": "https://github.com/its-ash/bolo",
-      "stars": 0,
-      "manifest": {
-        "id": "bolo",
-        "name": "Bolo",
-        "package": "com.itsash.bolo",
-        "tagline": "Speak and it becomes searchable text. Voice notes in English and Hindi, on your phone.",
-        "description": "Bolo turns your voice into notes you can search. Tap the big button and talk: your words appear as text while you speak, using the speech recognizer on your phone, offline when a speech pack is installed. It keeps listening through pauses, so you can dictate a long note. Pick English (India), Hindi or your device language. Where the phone allows it, Bolo also keeps the audio so you can play it back. Search across every transcript, edit mistakes, pin important notes, and share the text or the audio. No account, nothing uploaded.",
-        "category": "Productivity",
-        "icon": "assets/icon/logo-1024.png",
-        "homepage": "https://bolo.itsash.in/",
-        "screenshots": [],
-        "listed": true
-      },
-      "release": {
-        "tag": "v1.0.3",
-        "notes": "**Full Changelog**: https://github.com/its-ash/bolo/compare/v1.0.2...v1.0.3",
-        "publishedAt": "2026-12-13T11:19:29Z",
-        "htmlUrl": "https://github.com/its-ash/bolo/releases/tag/v1.0.3",
-        "apkName": "bolo.apk",
-        "apkUrl": "https://github.com/its-ash/bolo/releases/download/v1.0.3/bolo.apk",
-        "apkSize": 19549555,
-        "apkSha256": "57a2e84002008809511967e29b1c46536fe995423e996db20f5f924876432c2b",
-        "sha256Url": "https://github.com/its-ash/bolo/releases/download/v1.0.3/bolo.apk.sha256"
       }
     },
     {
@@ -322,9 +293,9 @@
       }
     },
     {
-      "repo": "hastrekha",
+      "repo": "palmistry",
       "branch": "main",
-      "htmlUrl": "https://github.com/its-ash/hastrekha",
+      "htmlUrl": "https://github.com/its-ash/palmistry",
       "stars": 0,
       "manifest": {
         "id": "hastrekha",
@@ -342,12 +313,12 @@
         "tag": "v1.0.7",
         "notes": "**Full Changelog**: https://github.com/its-ash/hastrekha/compare/v1.0.6...v1.0.7",
         "publishedAt": "2026-12-13T10:54:33Z",
-        "htmlUrl": "https://github.com/its-ash/hastrekha/releases/tag/v1.0.7",
+        "htmlUrl": "https://github.com/its-ash/palmistry/releases/tag/v1.0.7",
         "apkName": "hastrekha.apk",
-        "apkUrl": "https://github.com/its-ash/hastrekha/releases/download/v1.0.7/hastrekha.apk",
+        "apkUrl": "https://github.com/its-ash/palmistry/releases/download/v1.0.7/hastrekha.apk",
         "apkSize": 23410800,
         "apkSha256": "4f9c62ab9d75877bd8d262e545125b9258eb7ae4768c84208d811934b737f2f6",
-        "sha256Url": "https://github.com/its-ash/hastrekha/releases/download/v1.0.7/hastrekha.apk.sha256"
+        "sha256Url": "https://github.com/its-ash/palmistry/releases/download/v1.0.7/hastrekha.apk.sha256"
       }
     },
     {
@@ -670,35 +641,6 @@
       }
     },
     {
-      "repo": "path",
-      "branch": "main",
-      "htmlUrl": "https://github.com/its-ash/path",
-      "stars": 0,
-      "manifest": {
-        "id": "path",
-        "name": "Path",
-        "package": "com.itsash.path",
-        "tagline": "Chalisa, Aarti and mantras offline, with a japa counter and a daily reminder.",
-        "description": "Path keeps the traditional prayers on your phone, fully offline. Read the Hanuman Chalisa, Shiv Chalisa, Durga Chalisa, aartis, mantras and stutis in Devanagari, with a readable transliteration and a short meaning in English or Hindi. Adjust the font size, keep the screen on, auto-scroll at your own speed, and count how many times you have completed each text. The japa counter turns the whole screen and the volume keys into a mala: a short vibration for every bead, a long one at every mala of 27, 54, 108 or your own number, with daily goal, streak and history. Path suggests today's text by the weekday deity and can remind you every day at a time you choose. No account, no ads, no internet needed.",
-        "category": "Lifestyle",
-        "icon": "assets/icon/logo-1024.png",
-        "homepage": "https://path.itsash.in/",
-        "screenshots": [],
-        "listed": true
-      },
-      "release": {
-        "tag": "v1.0.1",
-        "notes": "**Full Changelog**: https://github.com/its-ash/path/commits/v1.0.1",
-        "publishedAt": "2026-12-13T11:06:07Z",
-        "htmlUrl": "https://github.com/its-ash/path/releases/tag/v1.0.1",
-        "apkName": "path.apk",
-        "apkUrl": "https://github.com/its-ash/path/releases/download/v1.0.1/path.apk",
-        "apkSize": 16992922,
-        "apkSha256": "354b6a2d670637f83c563a10c90da73b90664aea5079ba12f07ef16a336e24b2",
-        "sha256Url": "https://github.com/its-ash/path/releases/download/v1.0.1/path.apk.sha256"
-      }
-    },
-    {
       "repo": "pocketlock",
       "branch": "main",
       "htmlUrl": "https://github.com/its-ash/pocketlock",
@@ -870,6 +812,35 @@
         "apkSize": 54117616,
         "apkSha256": "e54b134d9033884c50cd424fcb270357ca88dace2b097355e9c29cb737aae076",
         "sha256Url": "https://github.com/its-ash/scanbox/releases/download/v1.0.11/scanbox.apk.sha256"
+      }
+    },
+    {
+      "repo": "scribe",
+      "branch": "main",
+      "htmlUrl": "https://github.com/its-ash/scribe",
+      "stars": 0,
+      "manifest": {
+        "id": "scribe",
+        "name": "Scribe",
+        "package": "com.itsash.bolo",
+        "tagline": "Speak and it becomes searchable text. Voice notes in English and Hindi, on your phone.",
+        "description": "Scribe turns your voice into notes you can search. Tap the big button and talk: your words appear as text while you speak, using the speech recognizer on your phone, offline when a speech pack is installed. It keeps listening through pauses, so you can dictate a long note. Pick English (India), Hindi or your device language. Where the phone allows it, Scribe also keeps the audio so you can play it back. Search across every transcript, edit mistakes, pin important notes, and share the text or the audio. No account, nothing uploaded.",
+        "category": "Productivity",
+        "icon": "assets/icon/logo-1024.png",
+        "homepage": "https://scribe.itsash.in/",
+        "screenshots": [],
+        "listed": true
+      },
+      "release": {
+        "tag": "v1.0.4",
+        "notes": "**Full Changelog**: https://github.com/its-ash/scribe/compare/v1.0.3...v1.0.4",
+        "publishedAt": "2026-12-27T16:56:44Z",
+        "htmlUrl": "https://github.com/its-ash/scribe/releases/tag/v1.0.4",
+        "apkName": "scribe.apk",
+        "apkUrl": "https://github.com/its-ash/scribe/releases/download/v1.0.4/scribe.apk",
+        "apkSize": 19565927,
+        "apkSha256": "e26b0f57432cd0e67bbd9ae82d0e90f572e8c9e9046c5350957601bfa26822e2",
+        "sha256Url": "https://github.com/its-ash/scribe/releases/download/v1.0.4/scribe.apk.sha256"
       }
     },
     {
