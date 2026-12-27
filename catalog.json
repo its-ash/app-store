@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-27T17:14:26Z",
+  "fetchedAt": "2026-12-27T17:16:20Z",
   "apps": [
     {
       "repo": "almanac",
@@ -90,38 +90,9 @@
       }
     },
     {
-      "repo": "remote",
+      "repo": "passcode",
       "branch": "main",
-      "htmlUrl": "https://github.com/its-ash/remote",
-      "stars": 0,
-      "manifest": {
-        "id": "clicker",
-        "name": "Clicker",
-        "package": "com.itsash.clicker",
-        "tagline": "Your phone as a Bluetooth keyboard, touchpad and presentation remote.",
-        "description": "Clicker turns your phone into a wireless keyboard, mouse and slide clicker for a laptop, tablet or smart TV. Nothing to install on the other side: pair over Bluetooth like any keyboard. Use the touchpad with tap, right-click and two-finger scroll, type with your phone keyboard, flip slides with big Next and Previous buttons or the volume keys, and control media and volume. It reconnects to your last device by itself. Needs Android 9 or newer and a phone that supports Bluetooth HID device mode.",
-        "category": "Tools",
-        "icon": "assets/icon/logo-1024.png",
-        "homepage": "https://clicker.itsash.in/",
-        "screenshots": [],
-        "listed": true
-      },
-      "release": {
-        "tag": "v1.0.4",
-        "notes": "**Full Changelog**: https://github.com/its-ash/clicker/compare/v1.0.3...v1.0.4",
-        "publishedAt": "2026-12-13T10:47:30Z",
-        "htmlUrl": "https://github.com/its-ash/remote/releases/tag/v1.0.4",
-        "apkName": "clicker.apk",
-        "apkUrl": "https://github.com/its-ash/remote/releases/download/v1.0.4/clicker.apk",
-        "apkSize": 20217835,
-        "apkSha256": "6399fa27ce61b1799fc26c841621509a8c2a4916e0e1cc3b235bdce3f6f58334",
-        "sha256Url": "https://github.com/its-ash/remote/releases/download/v1.0.4/clicker.apk.sha256"
-      }
-    },
-    {
-      "repo": "clipcode",
-      "branch": "main",
-      "htmlUrl": "https://github.com/its-ash/clipcode",
+      "htmlUrl": "https://github.com/its-ash/passcode",
       "stars": 0,
       "manifest": {
         "id": "clipcode",
@@ -139,12 +110,12 @@
         "tag": "v1.0.8",
         "notes": "**Full Changelog**: https://github.com/its-ash/clipcode/compare/v1.0.7...v1.0.8",
         "publishedAt": "2026-12-13T10:48:34Z",
-        "htmlUrl": "https://github.com/its-ash/clipcode/releases/tag/v1.0.8",
+        "htmlUrl": "https://github.com/its-ash/passcode/releases/tag/v1.0.8",
         "apkName": "clipcode.apk",
-        "apkUrl": "https://github.com/its-ash/clipcode/releases/download/v1.0.8/clipcode.apk",
+        "apkUrl": "https://github.com/its-ash/passcode/releases/download/v1.0.8/clipcode.apk",
         "apkSize": 19729827,
         "apkSha256": "e12fbf03be3aaa5be6bb18c0207c8801910426c36543423e6e2ce47fc4f9a660",
-        "sha256Url": "https://github.com/its-ash/clipcode/releases/download/v1.0.8/clipcode.apk.sha256"
+        "sha256Url": "https://github.com/its-ash/passcode/releases/download/v1.0.8/clipcode.apk.sha256"
       }
     },
     {
@@ -754,6 +725,35 @@
         "apkSize": 63333552,
         "apkSha256": "c570bbde671aec7c1854f5cc3898cbf92ec37c3639200ee0955e16be4c31d934",
         "sha256Url": "https://github.com/its-ash/recoverx/releases/download/v1.0.9/recoverx.apk.sha256"
+      }
+    },
+    {
+      "repo": "remote",
+      "branch": "main",
+      "htmlUrl": "https://github.com/its-ash/remote",
+      "stars": 0,
+      "manifest": {
+        "id": "remote",
+        "name": "Remote",
+        "package": "com.itsash.clicker",
+        "tagline": "Your phone as a Bluetooth keyboard, touchpad and presentation remote.",
+        "description": "Remote turns your phone into a wireless keyboard, mouse and slide clicker for a laptop, tablet or smart TV. Nothing to install on the other side: pair over Bluetooth like any keyboard. Use the touchpad with tap, right-click and two-finger scroll, type with your phone keyboard, flip slides with big Next and Previous buttons or the volume keys, and control media and volume. It reconnects to your last device by itself. Needs Android 9 or newer and a phone that supports Bluetooth HID device mode.",
+        "category": "Tools",
+        "icon": "assets/icon/logo-1024.png",
+        "homepage": "https://remote.itsash.in/",
+        "screenshots": [],
+        "listed": true
+      },
+      "release": {
+        "tag": "v1.0.5",
+        "notes": "**Full Changelog**: https://github.com/its-ash/remote/compare/v1.0.4...v1.0.5",
+        "publishedAt": "2026-12-27T17:15:59Z",
+        "htmlUrl": "https://github.com/its-ash/remote/releases/tag/v1.0.5",
+        "apkName": "remote.apk",
+        "apkUrl": "https://github.com/its-ash/remote/releases/download/v1.0.5/remote.apk",
+        "apkSize": 20264151,
+        "apkSha256": "068d3465363d94872a5cff72849347207c56c26c797291c370af0ef4ee829c01",
+        "sha256Url": "https://github.com/its-ash/remote/releases/download/v1.0.5/remote.apk.sha256"
       }
     },
     {
