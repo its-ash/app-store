@@ -293,7 +293,7 @@ void main() {
       await step(tester);
       await tester.tap(find.text('Beta').first);
       await step(tester);
-      expect(find.text('Ash Store'), findsOneWidget);
+      expect(find.text('Shelf'), findsOneWidget);
       expect(find.text('Version'), findsOneWidget);
       expect(find.text('Install'), findsOneWidget);
       expect(find.text('About this app'), findsOneWidget);

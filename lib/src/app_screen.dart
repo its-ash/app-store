@@ -40,7 +40,7 @@ class AppScreen extends StatelessWidget {
                 child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                   Semantics(header: true, child: Text(app.name, style: context.text.headlineSmall, maxLines: 2, overflow: TextOverflow.ellipsis)),
                   const UiGap(UiSpace.xs),
-                  Text('Ash Store', style: context.text.labelLarge?.copyWith(color: c.accent)),
+                  Text('Shelf', style: context.text.labelLarge?.copyWith(color: c.accent)),
                   const UiGap(UiSpace.xxs),
                   Text(m.category, style: context.text.bodySmall, maxLines: 1, overflow: TextOverflow.ellipsis),
                 ]),
