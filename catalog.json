@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-27T18:12:27Z",
+  "fetchedAt": "2026-12-27T18:14:43Z",
   "apps": [
     {
       "repo": "almanac",
@@ -377,35 +377,6 @@
         "apkSize": 18971091,
         "apkSha256": "4dbbed4f607d3654b9d8007b7259948d12cbba21cb550de50557a94cc259d4c7",
         "sha256Url": "https://github.com/its-ash/intercom/releases/download/v1.0.5/intercom.apk.sha256"
-      }
-    },
-    {
-      "repo": "shutter",
-      "branch": "main",
-      "htmlUrl": "https://github.com/its-ash/shutter",
-      "stars": 1,
-      "manifest": {
-        "id": "klick",
-        "name": "Klick",
-        "package": "com.itsash.klick",
-        "tagline": "A fully automatic camera that shoots RAW bursts and merges them into one clean photo.",
-        "description": "Klick is a point-and-shoot camera with nothing to set. Press the shutter and it captures a burst of RAW frames, chosen automatically from the scene: a few short frames in daylight, up to twelve in the dark, always exposed to protect highlights and limited by your hand shake. A native Rust engine on your phone aligns the frames, merges them to cut noise, develops the RAW with proper colour, lifts shadows and tames highlights, then denoises, sharpens and saves a JPEG. The reference frame can be kept as a DNG. Everything runs on your phone, with no ads and no tracking.",
-        "category": "Photography",
-        "icon": "assets/icon/logo-1024.png",
-        "homepage": "https://klick.itsash.in/",
-        "screenshots": [],
-        "listed": true
-      },
-      "release": {
-        "tag": "v1.0.8",
-        "notes": "**Full Changelog**: https://github.com/its-ash/klick/compare/v1.0.7...v1.0.8",
-        "publishedAt": "2026-12-16T14:40:38Z",
-        "htmlUrl": "https://github.com/its-ash/shutter/releases/tag/v1.0.8",
-        "apkName": "klick.apk",
-        "apkUrl": "https://github.com/its-ash/shutter/releases/download/v1.0.8/klick.apk",
-        "apkSize": 22350300,
-        "apkSha256": "c47a3eb8efa35e7478bd6f9bc0c676f47d1c3592e810f71ce28023261df60127",
-        "sha256Url": "https://github.com/its-ash/shutter/releases/download/v1.0.8/klick.apk.sha256"
       }
     },
     {
@@ -931,6 +902,35 @@
       }
     },
     {
+      "repo": "shutter",
+      "branch": "main",
+      "htmlUrl": "https://github.com/its-ash/shutter",
+      "stars": 1,
+      "manifest": {
+        "id": "shutter",
+        "name": "Shutter",
+        "package": "com.itsash.klick",
+        "tagline": "A fully automatic camera that shoots RAW bursts and merges them into one clean photo.",
+        "description": "Shutter is a point-and-shoot camera with nothing to set. Press the shutter and it captures a burst of RAW frames, chosen automatically from the scene: a few short frames in daylight, up to twelve in the dark, always exposed to protect highlights and limited by your hand shake. A native Rust engine on your phone aligns the frames, merges them to cut noise, develops the RAW with proper colour, lifts shadows and tames highlights, then denoises, sharpens and saves a JPEG. The reference frame can be kept as a DNG. Everything runs on your phone, with no ads and no tracking.",
+        "category": "Photography",
+        "icon": "assets/icon/logo-1024.png",
+        "homepage": "https://shutter.itsash.in/",
+        "screenshots": [],
+        "listed": true
+      },
+      "release": {
+        "tag": "v1.0.9",
+        "notes": "**Full Changelog**: https://github.com/its-ash/shutter/compare/v1.0.8...v1.0.9",
+        "publishedAt": "2026-12-27T18:14:25Z",
+        "htmlUrl": "https://github.com/its-ash/shutter/releases/tag/v1.0.9",
+        "apkName": "shutter.apk",
+        "apkUrl": "https://github.com/its-ash/shutter/releases/download/v1.0.9/shutter.apk",
+        "apkSize": 22419936,
+        "apkSha256": "cf7263335a7934947204382265032bd7217ce461d934bb1e96e87815e5a4b9d5",
+        "sha256Url": "https://github.com/its-ash/shutter/releases/download/v1.0.9/shutter.apk.sha256"
+      }
+    },
+    {
       "repo": "spruce",
       "branch": "main",
       "htmlUrl": "https://github.com/its-ash/spruce",
@@ -1076,9 +1076,9 @@
       }
     },
     {
-      "repo": "tunnl",
+      "repo": "conduit",
       "branch": "main",
-      "htmlUrl": "https://github.com/its-ash/tunnl",
+      "htmlUrl": "https://github.com/its-ash/conduit",
       "stars": 1,
       "manifest": {
         "id": "tunnl",
@@ -1096,12 +1096,12 @@
         "tag": "v1.0.4",
         "notes": "**Full Changelog**: https://github.com/its-ash/tunnl/compare/v1.0.3...v1.0.4",
         "publishedAt": "2026-12-17T05:30:18Z",
-        "htmlUrl": "https://github.com/its-ash/tunnl/releases/tag/v1.0.4",
+        "htmlUrl": "https://github.com/its-ash/conduit/releases/tag/v1.0.4",
         "apkName": "tunnl.apk",
-        "apkUrl": "https://github.com/its-ash/tunnl/releases/download/v1.0.4/tunnl.apk",
+        "apkUrl": "https://github.com/its-ash/conduit/releases/download/v1.0.4/tunnl.apk",
         "apkSize": 24472490,
         "apkSha256": "8e94775f851367579a44e282bbac4dc733bb501e9c03374ac27c57e07ad00fae",
-        "sha256Url": "https://github.com/its-ash/tunnl/releases/download/v1.0.4/tunnl.apk.sha256"
+        "sha256Url": "https://github.com/its-ash/conduit/releases/download/v1.0.4/tunnl.apk.sha256"
       }
     },
     {
