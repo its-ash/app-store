@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-27T17:01:23Z",
+  "fetchedAt": "2026-12-27T17:04:25Z",
   "apps": [
     {
       "repo": "almanac",
@@ -293,35 +293,6 @@
       }
     },
     {
-      "repo": "palmistry",
-      "branch": "main",
-      "htmlUrl": "https://github.com/its-ash/palmistry",
-      "stars": 0,
-      "manifest": {
-        "id": "hastrekha",
-        "name": "Hastrekha",
-        "package": "com.itsash.hastrekha",
-        "tagline": "Offline Vedic palm reading from a photo, in English or Hindi.",
-        "description": "Take a photo of your palm and get a Vedic palm reading in English or Hindi. Hastrekha finds the lines on your phone, lets you check them, then explains the hand type, lines, mounds and signs, life areas, a timeline, your birth star and remedies. Nothing leaves your phone. For reflection and enjoyment, not advice.",
-        "category": "Lifestyle",
-        "icon": "assets/icon/logo-1024.png",
-        "homepage": "https://hastrekha.itsash.in/",
-        "screenshots": [],
-        "listed": true
-      },
-      "release": {
-        "tag": "v1.0.8",
-        "notes": "**Full Changelog**: https://github.com/its-ash/palmistry/compare/v1.0.7...v1.0.8",
-        "publishedAt": "2026-12-27T16:58:55Z",
-        "htmlUrl": "https://github.com/its-ash/palmistry/releases/tag/v1.0.8",
-        "apkName": "hastrekha.apk",
-        "apkUrl": "https://github.com/its-ash/palmistry/releases/download/v1.0.8/hastrekha.apk",
-        "apkSize": 23461884,
-        "apkSha256": null,
-        "sha256Url": null
-      }
-    },
-    {
       "repo": "hydra",
       "branch": "main",
       "htmlUrl": "https://github.com/its-ash/hydra",
@@ -380,35 +351,6 @@
       }
     },
     {
-      "repo": "triage",
-      "branch": "main",
-      "htmlUrl": "https://github.com/its-ash/triage",
-      "stars": 0,
-      "manifest": {
-        "id": "kaya",
-        "name": "Kaya",
-        "package": "com.itsash.kaya",
-        "tagline": "Interactive human body symptom checker with visual zoom and offline English & Hindi decision trees.",
-        "description": "Kaya is an offline-first interactive symptom checker in English and Hindi. Tap any region on the 3D human body (front or back) to zoom smoothly into sub-parts, answer guided visual symptom questions through a structured decision tree, and view clear explanations, safe home care tips, specialist recommendations, and emergency red-flag alerts. All checks stay private on your device.",
-        "category": "Health",
-        "icon": "assets/icon/logo-1024.png",
-        "homepage": "https://kaya.itsash.in/",
-        "screenshots": [],
-        "listed": true
-      },
-      "release": {
-        "tag": "v1.0.1",
-        "notes": "**Full Changelog**: https://github.com/its-ash/kaya/commits/v1.0.1",
-        "publishedAt": "2026-12-13T11:48:37Z",
-        "htmlUrl": "https://github.com/its-ash/triage/releases/tag/v1.0.1",
-        "apkName": "kaya.apk",
-        "apkUrl": "https://github.com/its-ash/triage/releases/download/v1.0.1/kaya.apk",
-        "apkSize": 20936979,
-        "apkSha256": "846392ded93a76b08cfde6ba48abc055898dc4c19e4c907ca31a01e586ab1d78",
-        "sha256Url": "https://github.com/its-ash/triage/releases/download/v1.0.1/kaya.apk.sha256"
-      }
-    },
-    {
       "repo": "klick",
       "branch": "main",
       "htmlUrl": "https://github.com/its-ash/klick",
@@ -435,35 +377,6 @@
         "apkSize": 22350300,
         "apkSha256": "c47a3eb8efa35e7478bd6f9bc0c676f47d1c3592e810f71ce28023261df60127",
         "sha256Url": "https://github.com/its-ash/klick/releases/download/v1.0.8/klick.apk.sha256"
-      }
-    },
-    {
-      "repo": "kundli",
-      "branch": "main",
-      "htmlUrl": "https://github.com/its-ash/kundli",
-      "stars": 0,
-      "manifest": {
-        "id": "kundli",
-        "name": "Kundli",
-        "package": "com.itsash.kundli",
-        "tagline": "Offline Vedic birth chart and Guna Milan marriage matching, North and South Indian styles.",
-        "description": "Kundli draws your Vedic birth chart on your phone with no internet. Save several profiles with name, birth date, time and place (about 340 cities with time zones). See the Lagna, Sun, Moon, Mars, Mercury, Jupiter, Venus, Saturn, Rahu and Ketu in a North Indian diamond or South Indian chart, with sign, degree, nakshatra, pada and house for each planet, using the Lahiri ayanamsa. The Moon sign, nakshatra and a full Vimshottari dasha and antardasha timeline are included. Guna Milan scores the Ashtakoota 36 points for two profiles with a breakdown of all eight kootas, and checks Manglik dosha. English with Sanskrit names. Traditional guidance, not certainty.",
-        "category": "Lifestyle",
-        "icon": "assets/icon/logo-1024.png",
-        "homepage": "https://kundli.itsash.in/",
-        "screenshots": [],
-        "listed": true
-      },
-      "release": {
-        "tag": "v1.0.3",
-        "notes": "**Full Changelog**: https://github.com/its-ash/kundli/compare/v1.0.2...v1.0.3",
-        "publishedAt": "2026-12-13T10:58:47Z",
-        "htmlUrl": "https://github.com/its-ash/kundli/releases/tag/v1.0.3",
-        "apkName": "kundli.apk",
-        "apkUrl": "https://github.com/its-ash/kundli/releases/download/v1.0.3/kundli.apk",
-        "apkSize": 19864669,
-        "apkSha256": "7bdf10dc2d22d2f7f3e131abd022e14370e00572100272f7a4612fb2f53c0e8e",
-        "sha256Url": "https://github.com/its-ash/kundli/releases/download/v1.0.3/kundli.apk.sha256"
       }
     },
     {
@@ -609,6 +522,35 @@
         "apkSize": 19366195,
         "apkSha256": "1c221e8b34e11fac64618c4e684f08df633809cbdf530ceef30f83d541ac28e1",
         "sha256Url": "https://github.com/its-ash/netshield/releases/download/v1.0.5/netshield.apk.sha256"
+      }
+    },
+    {
+      "repo": "palmistry",
+      "branch": "main",
+      "htmlUrl": "https://github.com/its-ash/palmistry",
+      "stars": 0,
+      "manifest": {
+        "id": "palmistry",
+        "name": "Palmistry",
+        "package": "com.itsash.hastrekha",
+        "tagline": "Offline Vedic palm reading from a photo, in English or Hindi.",
+        "description": "Take a photo of your palm and get a Vedic palm reading in English or Hindi. Palmistry finds the lines on your phone, lets you check them, then explains the hand type, lines, mounds and signs, life areas, a timeline, your birth star and remedies. Nothing leaves your phone. For reflection and enjoyment, not advice.",
+        "category": "Lifestyle",
+        "icon": "assets/icon/logo-1024.png",
+        "homepage": "https://palmistry.itsash.in/",
+        "screenshots": [],
+        "listed": true
+      },
+      "release": {
+        "tag": "v1.0.8",
+        "notes": "**Full Changelog**: https://github.com/its-ash/palmistry/compare/v1.0.7...v1.0.8",
+        "publishedAt": "2026-12-27T16:58:55Z",
+        "htmlUrl": "https://github.com/its-ash/palmistry/releases/tag/v1.0.8",
+        "apkName": "palmistry.apk",
+        "apkUrl": "https://github.com/its-ash/palmistry/releases/download/v1.0.8/palmistry.apk",
+        "apkSize": 23461884,
+        "apkSha256": "15db9a00820b575e3c06a56b02ed99c4ab7ed55c496fb0aed8ab210d1e675399",
+        "sha256Url": "https://github.com/its-ash/palmistry/releases/download/v1.0.8/palmistry.apk.sha256"
       }
     },
     {
@@ -931,9 +873,9 @@
       }
     },
     {
-      "repo": "sruti",
+      "repo": "pitch",
       "branch": "main",
-      "htmlUrl": "https://github.com/its-ash/sruti",
+      "htmlUrl": "https://github.com/its-ash/pitch",
       "stars": 1,
       "manifest": {
         "id": "sruti",
@@ -951,12 +893,12 @@
         "tag": "v1.0.4",
         "notes": "**Full Changelog**: https://github.com/its-ash/sruti/compare/v1.0.3...v1.0.4",
         "publishedAt": "2026-12-13T11:14:21Z",
-        "htmlUrl": "https://github.com/its-ash/sruti/releases/tag/v1.0.4",
+        "htmlUrl": "https://github.com/its-ash/pitch/releases/tag/v1.0.4",
         "apkName": "sruti.apk",
-        "apkUrl": "https://github.com/its-ash/sruti/releases/download/v1.0.4/sruti.apk",
+        "apkUrl": "https://github.com/its-ash/pitch/releases/download/v1.0.4/sruti.apk",
         "apkSize": 18614507,
         "apkSha256": "4f41073775396acafa39955c4e3afdd117a36ba8de887490476d2c65f71007e7",
-        "sha256Url": "https://github.com/its-ash/sruti/releases/download/v1.0.4/sruti.apk.sha256"
+        "sha256Url": "https://github.com/its-ash/pitch/releases/download/v1.0.4/sruti.apk.sha256"
       }
     },
     {
@@ -1044,6 +986,35 @@
         "apkSize": 19377387,
         "apkSha256": "2851fc8e348bc87682fbad89ec2b3252239ba75b810672d51c7beda539a8a0a0",
         "sha256Url": "https://github.com/its-ash/tremor/releases/download/v1.0.4/tremor.apk.sha256"
+      }
+    },
+    {
+      "repo": "triage",
+      "branch": "main",
+      "htmlUrl": "https://github.com/its-ash/triage",
+      "stars": 0,
+      "manifest": {
+        "id": "triage",
+        "name": "Triage",
+        "package": "com.itsash.kaya",
+        "tagline": "Interactive human body symptom checker with visual zoom and offline English & Hindi decision trees.",
+        "description": "Triage is an offline-first interactive symptom checker in English and Hindi. Tap any region on the 3D human body (front or back) to zoom smoothly into sub-parts, answer guided visual symptom questions through a structured decision tree, and view clear explanations, safe home care tips, specialist recommendations, and emergency red-flag alerts. All checks stay private on your device.",
+        "category": "Health",
+        "icon": "assets/icon/logo-1024.png",
+        "homepage": "https://triage.itsash.in/",
+        "screenshots": [],
+        "listed": true
+      },
+      "release": {
+        "tag": "v1.0.2",
+        "notes": "**Full Changelog**: https://github.com/its-ash/triage/compare/v1.0.1...v1.0.2",
+        "publishedAt": "2026-12-27T17:02:28Z",
+        "htmlUrl": "https://github.com/its-ash/triage/releases/tag/v1.0.2",
+        "apkName": "triage.apk",
+        "apkUrl": "https://github.com/its-ash/triage/releases/download/v1.0.2/triage.apk",
+        "apkSize": 20872859,
+        "apkSha256": "03d51c144251d3d03548e915f57796e2dcec7ac42d29e389b7a5b44fea6593f7",
+        "sha256Url": "https://github.com/its-ash/triage/releases/download/v1.0.2/triage.apk.sha256"
       }
     },
     {
@@ -1218,6 +1189,35 @@
         "apkSize": 30310449,
         "apkSha256": "4b655f18a760edf934b039bbfbd39cf4c49d8b776a05413df78549a2ea71bb6b",
         "sha256Url": "https://github.com/its-ash/workout.itsash.in/releases/download/v1.0.7/workout.apk.sha256"
+      }
+    },
+    {
+      "repo": "zodiac",
+      "branch": "main",
+      "htmlUrl": "https://github.com/its-ash/zodiac",
+      "stars": 0,
+      "manifest": {
+        "id": "zodiac",
+        "name": "Zodiac",
+        "package": "com.itsash.kundli",
+        "tagline": "Offline Vedic birth chart and Guna Milan marriage matching, North and South Indian styles.",
+        "description": "Zodiac draws your Vedic birth chart on your phone with no internet. Save several profiles with name, birth date, time and place (about 340 cities with time zones). See the Lagna, Sun, Moon, Mars, Mercury, Jupiter, Venus, Saturn, Rahu and Ketu in a North Indian diamond or South Indian chart, with sign, degree, nakshatra, pada and house for each planet, using the Lahiri ayanamsa. The Moon sign, nakshatra and a full Vimshottari dasha and antardasha timeline are included. Guna Milan scores the Ashtakoota 36 points for two profiles with a breakdown of all eight kootas, and checks Manglik dosha. English with Sanskrit names. Traditional guidance, not certainty.",
+        "category": "Lifestyle",
+        "icon": "assets/icon/logo-1024.png",
+        "homepage": "https://zodiac.itsash.in/",
+        "screenshots": [],
+        "listed": true
+      },
+      "release": {
+        "tag": "v1.0.4",
+        "notes": "**Full Changelog**: https://github.com/its-ash/zodiac/compare/v1.0.3...v1.0.4",
+        "publishedAt": "2026-12-27T17:04:04Z",
+        "htmlUrl": "https://github.com/its-ash/zodiac/releases/tag/v1.0.4",
+        "apkName": "zodiac.apk",
+        "apkUrl": "https://github.com/its-ash/zodiac/releases/download/v1.0.4/zodiac.apk",
+        "apkSize": 19874353,
+        "apkSha256": "1199779fe60fc87fca65f449f62736a52ebdfa48f1430877a08218a3f342ea7f",
+        "sha256Url": "https://github.com/its-ash/zodiac/releases/download/v1.0.4/zodiac.apk.sha256"
       }
     }
   ]
