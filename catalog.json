@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-27T17:55:16Z",
+  "fetchedAt": "2026-12-27T17:56:55Z",
   "apps": [
     {
       "repo": "almanac",
@@ -203,6 +203,35 @@
         "apkSize": 47231530,
         "apkSha256": "4a8b18d94385a273ae0c590d0160101499fb4eb3d3bc315f5f36cab2c12d1dcd",
         "sha256Url": "https://github.com/its-ash/filedrop/releases/download/v0.1.8/filedrop.apk.sha256"
+      }
+    },
+    {
+      "repo": "finder",
+      "branch": "main",
+      "htmlUrl": "https://github.com/its-ash/finder",
+      "stars": 0,
+      "manifest": {
+        "id": "finder",
+        "name": "Finder",
+        "package": "com.itsash.seek",
+        "tagline": "Find lost earbuds, watches and Bluetooth tags with a hot and cold meter.",
+        "description": "Finder finds the Bluetooth things you lost. Pick your earbuds, watch, fitness band, speaker or BLE tag from the list of paired and nearby devices, then walk around: a big hot and cold meter, a rough distance, a closer or farther arrow, and a beep or vibration that speeds up as you get near guide you to it. For connected earbuds, a Play sound button plays a loud tone through them. No account, no location tracking. The only network use is the update check in Settings.",
+        "category": "Utilities",
+        "icon": "assets/icon/logo-1024.png",
+        "homepage": "https://finder.itsash.in/",
+        "screenshots": [],
+        "listed": true
+      },
+      "release": {
+        "tag": "v1.0.5",
+        "notes": "**Full Changelog**: https://github.com/its-ash/finder/compare/v1.0.4...v1.0.5",
+        "publishedAt": "2026-12-27T17:56:37Z",
+        "htmlUrl": "https://github.com/its-ash/finder/releases/tag/v1.0.5",
+        "apkName": "finder.apk",
+        "apkUrl": "https://github.com/its-ash/finder/releases/download/v1.0.5/finder.apk",
+        "apkSize": 18076947,
+        "apkSha256": "8f75c13c23025f2d1bed49cd1cd758517dae1f238d18884d8821993208028e26",
+        "sha256Url": "https://github.com/its-ash/finder/releases/download/v1.0.5/finder.apk.sha256"
       }
     },
     {
@@ -757,38 +786,9 @@
       }
     },
     {
-      "repo": "finder",
+      "repo": "lookout",
       "branch": "main",
-      "htmlUrl": "https://github.com/its-ash/finder",
-      "stars": 0,
-      "manifest": {
-        "id": "seek",
-        "name": "Seek",
-        "package": "com.itsash.seek",
-        "tagline": "Find lost earbuds, watches and Bluetooth tags with a hot and cold meter.",
-        "description": "Seek finds the Bluetooth things you lost. Pick your earbuds, watch, fitness band, speaker or BLE tag from the list of paired and nearby devices, then walk around: a big hot and cold meter, a rough distance, a closer or farther arrow, and a beep or vibration that speeds up as you get near guide you to it. For connected earbuds, a Play sound button plays a loud tone through them. No account, no location tracking. The only network use is the update check in Settings.",
-        "category": "Utilities",
-        "icon": "assets/icon/logo-1024.png",
-        "homepage": "https://seek.itsash.in/",
-        "screenshots": [],
-        "listed": true
-      },
-      "release": {
-        "tag": "v1.0.4",
-        "notes": "**Full Changelog**: https://github.com/its-ash/seek/compare/v1.0.3...v1.0.4",
-        "publishedAt": "2026-12-13T11:11:03Z",
-        "htmlUrl": "https://github.com/its-ash/finder/releases/tag/v1.0.4",
-        "apkName": "seek.apk",
-        "apkUrl": "https://github.com/its-ash/finder/releases/download/v1.0.4/seek.apk",
-        "apkSize": 18054475,
-        "apkSha256": "59ee5b076416aa891a6d4c7563f22d2f830c75b98ccc9c996f019d14a8fecf65",
-        "sha256Url": "https://github.com/its-ash/finder/releases/download/v1.0.4/seek.apk.sha256"
-      }
-    },
-    {
-      "repo": "shadow",
-      "branch": "main",
-      "htmlUrl": "https://github.com/its-ash/shadow",
+      "htmlUrl": "https://github.com/its-ash/lookout",
       "stars": 0,
       "manifest": {
         "id": "shadow",
@@ -806,12 +806,12 @@
         "tag": "v1.0.4",
         "notes": "**Full Changelog**: https://github.com/its-ash/shadow/compare/v1.0.3...v1.0.4",
         "publishedAt": "2026-12-13T11:11:59Z",
-        "htmlUrl": "https://github.com/its-ash/shadow/releases/tag/v1.0.4",
+        "htmlUrl": "https://github.com/its-ash/lookout/releases/tag/v1.0.4",
         "apkName": "shadow.apk",
-        "apkUrl": "https://github.com/its-ash/shadow/releases/download/v1.0.4/shadow.apk",
+        "apkUrl": "https://github.com/its-ash/lookout/releases/download/v1.0.4/shadow.apk",
         "apkSize": 18257475,
         "apkSha256": "162b577e6267c205c202d8c74103c6784d451988ab5f66cbb881f71839305d3c",
-        "sha256Url": "https://github.com/its-ash/shadow/releases/download/v1.0.4/shadow.apk.sha256"
+        "sha256Url": "https://github.com/its-ash/lookout/releases/download/v1.0.4/shadow.apk.sha256"
       }
     },
     {
