@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-27T16:46:04Z",
+  "fetchedAt": "2026-12-27T16:51:18Z",
   "apps": [
     {
       "repo": "almanac",
@@ -725,6 +725,35 @@
         "apkSize": 20401329,
         "apkSha256": "872f529ef2b2d23dc0b4738a1c3875944e29fd02d8d664acf8dc3a0804563ca5",
         "sha256Url": "https://github.com/its-ash/pocketlock/releases/download/v1.0.6/pocketlock.apk.sha256"
+      }
+    },
+    {
+      "repo": "probe",
+      "branch": "main",
+      "htmlUrl": "https://github.com/its-ash/probe",
+      "stars": 0,
+      "manifest": {
+        "id": "probe",
+        "name": "Probe",
+        "package": "com.itsash.probe",
+        "tagline": "Complete mobile hardware and sensor diagnostic suite with guided Pass/Fail tests.",
+        "description": "Probe tests every sensor and hardware subsystem on your Android phone with a clean guided checklist: dead pixels, full-screen touch grid, multi-touch, stereo speakers, call earpiece, live microphone dBFS, vibration motor, LED flashlight, volume keys, accelerometer, gyroscope, magnetometer, proximity, ambient light, barometer, Camera2 modules, battery health, NFC, GPS and Widevine L1 DRM.",
+        "category": "Tools",
+        "icon": "assets/icon/logo-1024.png",
+        "homepage": "https://probe.itsash.in/",
+        "screenshots": [],
+        "listed": true
+      },
+      "release": {
+        "tag": "v1.0.1",
+        "notes": "**Full Changelog**: https://github.com/its-ash/probe/commits/v1.0.1",
+        "publishedAt": "2026-12-27T16:50:59Z",
+        "htmlUrl": "https://github.com/its-ash/probe/releases/tag/v1.0.1",
+        "apkName": "probe.apk",
+        "apkUrl": "https://github.com/its-ash/probe/releases/download/v1.0.1/probe.apk",
+        "apkSize": 18276959,
+        "apkSha256": "420da56a48969404e118fc395daca7ac4722583b94058d54eeb168619ff305e2",
+        "sha256Url": "https://github.com/its-ash/probe/releases/download/v1.0.1/probe.apk.sha256"
       }
     },
     {
