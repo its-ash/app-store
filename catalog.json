@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-27T17:39:38Z",
+  "fetchedAt": "2026-12-27T17:44:31Z",
   "apps": [
     {
       "repo": "almanac",
@@ -293,6 +293,35 @@
       }
     },
     {
+      "repo": "lunar",
+      "branch": "main",
+      "htmlUrl": "https://github.com/its-ash/lunar",
+      "stars": 0,
+      "manifest": {
+        "id": "lunar",
+        "name": "Lunar",
+        "package": "com.itsash.moon_locator",
+        "tagline": "Point your phone at the sky and find the moon. Slide through time to see when you can see it.",
+        "description": "Lunar shows where the moon is on your live camera view, from your GPS position and the time. When the moon is off screen, an arrow and a compass strip tell you which way to turn. Move the time slider from 12 hours back to 48 hours ahead, or pick any date, to see the moon's height over the day and night, moonrise, moonset and the best time to look. A realistic moon image shows the phase, percent lit and distance. All calculations run on the phone.",
+        "category": "Tools",
+        "icon": "assets/icon/logo-1024.png",
+        "homepage": "https://lunar.itsash.in/",
+        "screenshots": [],
+        "listed": true
+      },
+      "release": {
+        "tag": "v1.0.6",
+        "notes": "**Full Changelog**: https://github.com/its-ash/lunar/compare/v1.0.5...v1.0.6",
+        "publishedAt": "2026-12-27T17:43:56Z",
+        "htmlUrl": "https://github.com/its-ash/lunar/releases/tag/v1.0.6",
+        "apkName": "lunar.apk",
+        "apkUrl": "https://github.com/its-ash/lunar/releases/download/v1.0.6/lunar.apk",
+        "apkSize": 20795738,
+        "apkSha256": "1ddf80e9cc807f62916d42aa8d0a7f251ca90a38670bdf6e44c73c7c73fb03ed",
+        "sha256Url": "https://github.com/its-ash/lunar/releases/download/v1.0.6/lunar.apk.sha256"
+      }
+    },
+    {
       "repo": "magnet",
       "branch": "main",
       "htmlUrl": "https://github.com/its-ash/magnet",
@@ -351,35 +380,6 @@
       }
     },
     {
-      "repo": "lunar",
-      "branch": "main",
-      "htmlUrl": "https://github.com/its-ash/lunar",
-      "stars": 0,
-      "manifest": {
-        "id": "moon-locator",
-        "name": "Moon Locator",
-        "package": "com.itsash.moon_locator",
-        "tagline": "Point your phone at the sky and find the moon. Slide through time to see when you can see it.",
-        "description": "Moon Locator shows where the moon is on your live camera view, from your GPS position and the time. When the moon is off screen, an arrow and a compass strip tell you which way to turn. Move the time slider from 12 hours back to 48 hours ahead, or pick any date, to see the moon's height over the day and night, moonrise, moonset and the best time to look. A realistic moon image shows the phase, percent lit and distance. All calculations run on the phone.",
-        "category": "Tools",
-        "icon": "assets/icon/logo-1024.png",
-        "homepage": "https://moon-locator.itsash.in/",
-        "screenshots": [],
-        "listed": true
-      },
-      "release": {
-        "tag": "v1.0.5",
-        "notes": "**Full Changelog**: https://github.com/its-ash/moon-locator/compare/v1.0.4...v1.0.5",
-        "publishedAt": "2026-12-13T11:03:27Z",
-        "htmlUrl": "https://github.com/its-ash/lunar/releases/tag/v1.0.5",
-        "apkName": "moon-locator.apk",
-        "apkUrl": "https://github.com/its-ash/lunar/releases/download/v1.0.5/moon-locator.apk",
-        "apkSize": 20592929,
-        "apkSha256": "0c79c0474ceb69b325c4ca153247e3cb23477bc5c03deb22203824ce5a9b51cf",
-        "sha256Url": "https://github.com/its-ash/lunar/releases/download/v1.0.5/moon-locator.apk.sha256"
-      }
-    },
-    {
       "repo": "mosaic",
       "branch": "main",
       "htmlUrl": "https://github.com/its-ash/mosaic",
@@ -409,9 +409,9 @@
       }
     },
     {
-      "repo": "netshield",
+      "repo": "bastion",
       "branch": "main",
-      "htmlUrl": "https://github.com/its-ash/netshield",
+      "htmlUrl": "https://github.com/its-ash/bastion",
       "stars": 1,
       "manifest": {
         "id": "netshield",
@@ -429,12 +429,12 @@
         "tag": "v1.0.5",
         "notes": "**Full Changelog**: https://github.com/its-ash/netshield/compare/v1.0.4...v1.0.5",
         "publishedAt": "2026-12-13T11:22:31Z",
-        "htmlUrl": "https://github.com/its-ash/netshield/releases/tag/v1.0.5",
+        "htmlUrl": "https://github.com/its-ash/bastion/releases/tag/v1.0.5",
         "apkName": "netshield.apk",
-        "apkUrl": "https://github.com/its-ash/netshield/releases/download/v1.0.5/netshield.apk",
+        "apkUrl": "https://github.com/its-ash/bastion/releases/download/v1.0.5/netshield.apk",
         "apkSize": 19366195,
         "apkSha256": "1c221e8b34e11fac64618c4e684f08df633809cbdf530ceef30f83d541ac28e1",
-        "sha256Url": "https://github.com/its-ash/netshield/releases/download/v1.0.5/netshield.apk.sha256"
+        "sha256Url": "https://github.com/its-ash/bastion/releases/download/v1.0.5/netshield.apk.sha256"
       }
     },
     {
