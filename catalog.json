@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-27T17:23:54Z",
+  "fetchedAt": "2026-12-27T17:27:53Z",
   "apps": [
     {
       "repo": "almanac",
@@ -153,33 +153,33 @@
       "htmlUrl": "https://github.com/its-ash/gesture",
       "stars": 0,
       "manifest": {
-        "id": "flick",
-        "name": "Flick",
+        "id": "gesture",
+        "name": "Gesture",
         "package": "com.itsash.flick",
         "tagline": "Phone gestures that work in the background: chop twice for light, twist for camera.",
-        "description": "Flick listens to your phone's motion sensors in the background and turns gestures into actions. Chop twice like on a Motorola phone for the flashlight, twist twice for the camera, pick up or wave over the phone to light the screen, and flip it face down for Do Not Disturb. Choose what each gesture does, set the sensitivity, and switch it all on or off from a Quick Settings tile. Everything runs on your phone.",
+        "description": "Gesture listens to your phone's motion sensors in the background and turns gestures into actions. Chop twice like on a Motorola phone for the flashlight, twist twice for the camera, pick up or wave over the phone to light the screen, and flip it face down for Do Not Disturb. Choose what each gesture does, set the sensitivity, and switch it all on or off from a Quick Settings tile. Everything runs on your phone.",
         "category": "Utilities",
         "icon": "assets/icon/logo-1024.png",
-        "homepage": "https://flick.itsash.in/",
+        "homepage": "https://gesture.itsash.in/",
         "screenshots": [],
         "listed": true
       },
       "release": {
-        "tag": "v1.0.10",
-        "notes": "**Full Changelog**: https://github.com/its-ash/flick/compare/v1.0.9...v1.0.10",
-        "publishedAt": "2026-12-13T10:51:41Z",
-        "htmlUrl": "https://github.com/its-ash/gesture/releases/tag/v1.0.10",
-        "apkName": "flick.apk",
-        "apkUrl": "https://github.com/its-ash/gesture/releases/download/v1.0.10/flick.apk",
-        "apkSize": 18455795,
-        "apkSha256": "16c8f8a3c282678906e388cd25d1ef88c51e42695157c8de47d607d66491fe36",
-        "sha256Url": "https://github.com/its-ash/gesture/releases/download/v1.0.10/flick.apk.sha256"
+        "tag": "v1.0.11",
+        "notes": "**Full Changelog**: https://github.com/its-ash/gesture/compare/v1.0.10...v1.0.11",
+        "publishedAt": "2026-12-27T17:27:37Z",
+        "htmlUrl": "https://github.com/its-ash/gesture/releases/tag/v1.0.11",
+        "apkName": "gesture.apk",
+        "apkUrl": "https://github.com/its-ash/gesture/releases/download/v1.0.11/gesture.apk",
+        "apkSize": 18457751,
+        "apkSha256": "a87f1b0147045e8800324fd92621a363a25ec190a872bebba00fe3761c3c8ea5",
+        "sha256Url": "https://github.com/its-ash/gesture/releases/download/v1.0.11/gesture.apk.sha256"
       }
     },
     {
-      "repo": "hydra",
+      "repo": "quench",
       "branch": "main",
-      "htmlUrl": "https://github.com/its-ash/hydra",
+      "htmlUrl": "https://github.com/its-ash/quench",
       "stars": 0,
       "manifest": {
         "id": "hydra",
@@ -197,12 +197,12 @@
         "tag": "v1.0.6",
         "notes": "**Full Changelog**: https://github.com/its-ash/hydra/compare/v1.0.5...v1.0.6",
         "publishedAt": "2026-12-13T10:54:14Z",
-        "htmlUrl": "https://github.com/its-ash/hydra/releases/tag/v1.0.6",
+        "htmlUrl": "https://github.com/its-ash/quench/releases/tag/v1.0.6",
         "apkName": "hydra.apk",
-        "apkUrl": "https://github.com/its-ash/hydra/releases/download/v1.0.6/hydra.apk",
+        "apkUrl": "https://github.com/its-ash/quench/releases/download/v1.0.6/hydra.apk",
         "apkSize": 19632371,
         "apkSha256": "5468e34fc69eec87a420e3a292e66748585fd8ba11dc091b1dd1786f1d3a5302",
-        "sha256Url": "https://github.com/its-ash/hydra/releases/download/v1.0.6/hydra.apk.sha256"
+        "sha256Url": "https://github.com/its-ash/quench/releases/download/v1.0.6/hydra.apk.sha256"
       }
     },
     {
