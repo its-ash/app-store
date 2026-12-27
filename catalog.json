@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-27T17:50:14Z",
+  "fetchedAt": "2026-12-27T17:55:16Z",
   "apps": [
     {
       "repo": "almanac",
@@ -203,6 +203,35 @@
         "apkSize": 47231530,
         "apkSha256": "4a8b18d94385a273ae0c590d0160101499fb4eb3d3bc315f5f36cab2c12d1dcd",
         "sha256Url": "https://github.com/its-ash/filedrop/releases/download/v0.1.8/filedrop.apk.sha256"
+      }
+    },
+    {
+      "repo": "folio",
+      "branch": "main",
+      "htmlUrl": "https://github.com/its-ash/folio",
+      "stars": 0,
+      "manifest": {
+        "id": "folio",
+        "name": "Folio",
+        "package": "com.ashvini.snappdf",
+        "tagline": "Turn your camera into an offline document scanner.",
+        "description": "Point, capture, done. Folio finds the page edges, cleans up the shot and builds a multi-page PDF. Filters, on-device OCR, A4/Letter/Legal export, password-protected PDFs, share and print. Fully offline, no account.",
+        "category": "Productivity",
+        "icon": "assets/icon/logo-1024.png",
+        "homepage": "https://folio.itsash.in/",
+        "screenshots": [],
+        "listed": true
+      },
+      "release": {
+        "tag": "v1.0.12",
+        "notes": "**Full Changelog**: https://github.com/its-ash/folio/compare/v1.0.11...v1.0.12",
+        "publishedAt": "2026-12-27T17:54:58Z",
+        "htmlUrl": "https://github.com/its-ash/folio/releases/tag/v1.0.12",
+        "apkName": "folio.apk",
+        "apkUrl": "https://github.com/its-ash/folio/releases/download/v1.0.12/folio.apk",
+        "apkSize": 54169824,
+        "apkSha256": "139d68e79d8c475218c20645d61b445c20821a0d1b083672f7864678a3536648",
+        "sha256Url": "https://github.com/its-ash/folio/releases/download/v1.0.12/folio.apk.sha256"
       }
     },
     {
@@ -641,35 +670,6 @@
       }
     },
     {
-      "repo": "salvage",
-      "branch": "main",
-      "htmlUrl": "https://github.com/its-ash/salvage",
-      "stars": 0,
-      "manifest": {
-        "id": "recoverx",
-        "name": "RecoverX",
-        "package": "com.ashvinijangid.recoverx",
-        "tagline": "Find hidden, renamed and orphaned files by their signature.",
-        "description": "RecoverX scans your storage and identifies files by their binary signature (magic numbers), so it finds hidden files, files with wrong or missing extensions, and orphaned files still on disk. Preview, then export with hash-verified reports. It cannot bring back files the system has already erased.",
-        "category": "Tools",
-        "icon": "assets/icon/logo-1024.png",
-        "homepage": "https://recoverx.itsash.in/",
-        "screenshots": [],
-        "listed": true
-      },
-      "release": {
-        "tag": "v1.0.9",
-        "notes": "**Full Changelog**: https://github.com/its-ash/recoverx/compare/v1.0.8...v1.0.9",
-        "publishedAt": "2026-12-13T11:10:58Z",
-        "htmlUrl": "https://github.com/its-ash/salvage/releases/tag/v1.0.9",
-        "apkName": "recoverx.apk",
-        "apkUrl": "https://github.com/its-ash/salvage/releases/download/v1.0.9/recoverx.apk",
-        "apkSize": 63333552,
-        "apkSha256": "c570bbde671aec7c1854f5cc3898cbf92ec37c3639200ee0955e16be4c31d934",
-        "sha256Url": "https://github.com/its-ash/salvage/releases/download/v1.0.9/recoverx.apk.sha256"
-      }
-    },
-    {
       "repo": "remote",
       "branch": "main",
       "htmlUrl": "https://github.com/its-ash/remote",
@@ -699,32 +699,32 @@
       }
     },
     {
-      "repo": "scanbox",
+      "repo": "salvage",
       "branch": "main",
-      "htmlUrl": "https://github.com/its-ash/scanbox",
+      "htmlUrl": "https://github.com/its-ash/salvage",
       "stars": 0,
       "manifest": {
-        "id": "scanbox",
-        "name": "Scanbox",
-        "package": "com.ashvini.snappdf",
-        "tagline": "Turn your camera into an offline document scanner.",
-        "description": "Point, capture, done. Scanbox finds the page edges, cleans up the shot and builds a multi-page PDF. Filters, on-device OCR, A4/Letter/Legal export, password-protected PDFs, share and print. Fully offline, no account.",
-        "category": "Productivity",
+        "id": "salvage",
+        "name": "Salvage",
+        "package": "com.ashvinijangid.recoverx",
+        "tagline": "Find hidden, renamed and orphaned files by their signature.",
+        "description": "Salvage scans your storage and identifies files by their binary signature (magic numbers), so it finds hidden files, files with wrong or missing extensions, and orphaned files still on disk. Preview, then export with hash-verified reports. It cannot bring back files the system has already erased.",
+        "category": "Tools",
         "icon": "assets/icon/logo-1024.png",
-        "homepage": "https://scanbox.itsash.in/",
+        "homepage": "https://salvage.itsash.in/",
         "screenshots": [],
         "listed": true
       },
       "release": {
-        "tag": "v1.0.11",
-        "notes": "**Full Changelog**: https://github.com/its-ash/scanbox/compare/v1.0.10...v1.0.11",
-        "publishedAt": "2026-12-13T11:09:33Z",
-        "htmlUrl": "https://github.com/its-ash/scanbox/releases/tag/v1.0.11",
-        "apkName": "scanbox.apk",
-        "apkUrl": "https://github.com/its-ash/scanbox/releases/download/v1.0.11/scanbox.apk",
-        "apkSize": 54117616,
-        "apkSha256": "e54b134d9033884c50cd424fcb270357ca88dace2b097355e9c29cb737aae076",
-        "sha256Url": "https://github.com/its-ash/scanbox/releases/download/v1.0.11/scanbox.apk.sha256"
+        "tag": "v1.0.10",
+        "notes": "**Full Changelog**: https://github.com/its-ash/salvage/compare/v1.0.9...v1.0.10",
+        "publishedAt": "2026-12-27T17:52:28Z",
+        "htmlUrl": "https://github.com/its-ash/salvage/releases/tag/v1.0.10",
+        "apkName": "salvage.apk",
+        "apkUrl": "https://github.com/its-ash/salvage/releases/download/v1.0.10/salvage.apk",
+        "apkSize": 63396144,
+        "apkSha256": "4748b303277881e4ac0bea57fdb451ea349fb647e7da6b3aca10966ed0b23bd8",
+        "sha256Url": "https://github.com/its-ash/salvage/releases/download/v1.0.10/salvage.apk.sha256"
       }
     },
     {
@@ -757,9 +757,9 @@
       }
     },
     {
-      "repo": "seek",
+      "repo": "finder",
       "branch": "main",
-      "htmlUrl": "https://github.com/its-ash/seek",
+      "htmlUrl": "https://github.com/its-ash/finder",
       "stars": 0,
       "manifest": {
         "id": "seek",
@@ -777,12 +777,12 @@
         "tag": "v1.0.4",
         "notes": "**Full Changelog**: https://github.com/its-ash/seek/compare/v1.0.3...v1.0.4",
         "publishedAt": "2026-12-13T11:11:03Z",
-        "htmlUrl": "https://github.com/its-ash/seek/releases/tag/v1.0.4",
+        "htmlUrl": "https://github.com/its-ash/finder/releases/tag/v1.0.4",
         "apkName": "seek.apk",
-        "apkUrl": "https://github.com/its-ash/seek/releases/download/v1.0.4/seek.apk",
+        "apkUrl": "https://github.com/its-ash/finder/releases/download/v1.0.4/seek.apk",
         "apkSize": 18054475,
         "apkSha256": "59ee5b076416aa891a6d4c7563f22d2f830c75b98ccc9c996f019d14a8fecf65",
-        "sha256Url": "https://github.com/its-ash/seek/releases/download/v1.0.4/seek.apk.sha256"
+        "sha256Url": "https://github.com/its-ash/finder/releases/download/v1.0.4/seek.apk.sha256"
       }
     },
     {
