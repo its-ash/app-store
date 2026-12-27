@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-27T17:27:53Z",
+  "fetchedAt": "2026-12-27T17:32:22Z",
   "apps": [
     {
       "repo": "almanac",
@@ -177,64 +177,6 @@
       }
     },
     {
-      "repo": "quench",
-      "branch": "main",
-      "htmlUrl": "https://github.com/its-ash/quench",
-      "stars": 0,
-      "manifest": {
-        "id": "hydra",
-        "name": "Hydra",
-        "package": "com.itsash.hydra",
-        "tagline": "Track your water and get smart reminders. Log a glass from the notification or a widget.",
-        "description": "Hydra tracks how much water you drink and reminds you at the right time. See a progress ring for today, add a glass with one tap, and keep a streak of days you reach your goal. Your goal comes from your body weight, activity and the weather, or you can set it yourself. Reminders arrive between your wake and sleep time, skip you if you just drank, and stop once you reach the goal. Add water straight from the notification or the home-screen widget without opening the app. Review the last 7 or 30 days, in ml or oz. Everything stays on your phone.",
-        "category": "Health & Fitness",
-        "icon": "assets/icon/logo-1024.png",
-        "homepage": "https://hydra.itsash.in/",
-        "screenshots": [],
-        "listed": true
-      },
-      "release": {
-        "tag": "v1.0.6",
-        "notes": "**Full Changelog**: https://github.com/its-ash/hydra/compare/v1.0.5...v1.0.6",
-        "publishedAt": "2026-12-13T10:54:14Z",
-        "htmlUrl": "https://github.com/its-ash/quench/releases/tag/v1.0.6",
-        "apkName": "hydra.apk",
-        "apkUrl": "https://github.com/its-ash/quench/releases/download/v1.0.6/hydra.apk",
-        "apkSize": 19632371,
-        "apkSha256": "5468e34fc69eec87a420e3a292e66748585fd8ba11dc091b1dd1786f1d3a5302",
-        "sha256Url": "https://github.com/its-ash/quench/releases/download/v1.0.6/hydra.apk.sha256"
-      }
-    },
-    {
-      "repo": "iconx",
-      "branch": "main",
-      "htmlUrl": "https://github.com/its-ash/iconx",
-      "stars": 0,
-      "manifest": {
-        "id": "iconx",
-        "name": "iconX",
-        "package": "com.itsash.iconx",
-        "tagline": "A pixel-art icon pack: every app icon redrawn as two-color pixel tiles.",
-        "description": "iconX turns your home screen into pixel art. Every icon is a two-color tile drawn on a 16 by 16 pixel grid. Hundreds of apps are covered, with a focus on India: UPI apps and banks, shopping and food delivery, IRCTC and travel, OTT, news and cricket, government, telecom and learning apps, plus Google and global apps and the built-in apps of Samsung, Xiaomi, Vivo, Oppo, Realme and Motorola phones. Apply it in Nova, Lawnchair, Smart Launcher, Niagara, Action Launcher and other launchers that support icon packs. Apps without an icon get a matching pixel tile behind their normal icon. The app shows which of your apps are covered and lets you send an icon request for the rest. No account, no ads, no tracking.",
-        "category": "Personalization",
-        "icon": "assets/icon/logo-1024.png",
-        "homepage": "https://iconx.itsash.in/",
-        "screenshots": [],
-        "listed": true
-      },
-      "release": {
-        "tag": "v1.0.4",
-        "notes": "**Full Changelog**: https://github.com/its-ash/iconx/compare/v1.0.3...v1.0.4",
-        "publishedAt": "2026-12-13T10:56:56Z",
-        "htmlUrl": "https://github.com/its-ash/iconx/releases/tag/v1.0.4",
-        "apkName": "iconx.apk",
-        "apkUrl": "https://github.com/its-ash/iconx/releases/download/v1.0.4/iconx.apk",
-        "apkSize": 19428489,
-        "apkSha256": "250c2ee72f183e74f068319dec2945cf0158569586ed67fe79bd1275ea27072f",
-        "sha256Url": "https://github.com/its-ash/iconx/releases/download/v1.0.4/iconx.apk.sha256"
-      }
-    },
-    {
       "repo": "klick",
       "branch": "main",
       "htmlUrl": "https://github.com/its-ash/klick",
@@ -293,9 +235,9 @@
       }
     },
     {
-      "repo": "levelr",
+      "repo": "gauge",
       "branch": "main",
-      "htmlUrl": "https://github.com/its-ash/levelr",
+      "htmlUrl": "https://github.com/its-ash/gauge",
       "stars": 0,
       "manifest": {
         "id": "levelr",
@@ -313,12 +255,12 @@
         "tag": "v1.0.6",
         "notes": "**Full Changelog**: https://github.com/its-ash/levelr/compare/v1.0.5...v1.0.6",
         "publishedAt": "2026-12-13T11:01:04Z",
-        "htmlUrl": "https://github.com/its-ash/levelr/releases/tag/v1.0.6",
+        "htmlUrl": "https://github.com/its-ash/gauge/releases/tag/v1.0.6",
         "apkName": "levelr.apk",
-        "apkUrl": "https://github.com/its-ash/levelr/releases/download/v1.0.6/levelr.apk",
+        "apkUrl": "https://github.com/its-ash/gauge/releases/download/v1.0.6/levelr.apk",
         "apkSize": 18627283,
         "apkSha256": "4d2006f01e58849d0d8994a7f8130c5351d90f026d52b8c0725f101fbc8ed8cc",
-        "sha256Url": "https://github.com/its-ash/levelr/releases/download/v1.0.6/levelr.apk.sha256"
+        "sha256Url": "https://github.com/its-ash/gauge/releases/download/v1.0.6/levelr.apk.sha256"
       }
     },
     {
@@ -435,6 +377,35 @@
         "apkSize": 20592929,
         "apkSha256": "0c79c0474ceb69b325c4ca153247e3cb23477bc5c03deb22203824ce5a9b51cf",
         "sha256Url": "https://github.com/its-ash/moon-locator/releases/download/v1.0.5/moon-locator.apk.sha256"
+      }
+    },
+    {
+      "repo": "mosaic",
+      "branch": "main",
+      "htmlUrl": "https://github.com/its-ash/mosaic",
+      "stars": 0,
+      "manifest": {
+        "id": "mosaic",
+        "name": "Mosaic",
+        "package": "com.itsash.iconx",
+        "tagline": "A pixel-art icon pack: every app icon redrawn as two-color pixel tiles.",
+        "description": "Mosaic turns your home screen into pixel art. Every icon is a two-color tile drawn on a 16 by 16 pixel grid. Hundreds of apps are covered, with a focus on India: UPI apps and banks, shopping and food delivery, IRCTC and travel, OTT, news and cricket, government, telecom and learning apps, plus Google and global apps and the built-in apps of Samsung, Xiaomi, Vivo, Oppo, Realme and Motorola phones. Apply it in Nova, Lawnchair, Smart Launcher, Niagara, Action Launcher and other launchers that support icon packs. Apps without an icon get a matching pixel tile behind their normal icon. The app shows which of your apps are covered and lets you send an icon request for the rest. No account, no ads, no tracking.",
+        "category": "Personalization",
+        "icon": "assets/icon/logo-1024.png",
+        "homepage": "https://mosaic.itsash.in/",
+        "screenshots": [],
+        "listed": true
+      },
+      "release": {
+        "tag": "v1.0.5",
+        "notes": "**Full Changelog**: https://github.com/its-ash/mosaic/compare/v1.0.4...v1.0.5",
+        "publishedAt": "2026-12-27T17:32:02Z",
+        "htmlUrl": "https://github.com/its-ash/mosaic/releases/tag/v1.0.5",
+        "apkName": "mosaic.apk",
+        "apkUrl": "https://github.com/its-ash/mosaic/releases/download/v1.0.5/mosaic.apk",
+        "apkSize": 19498589,
+        "apkSha256": "62df9ae9c8cf3c740c966f6142d309cece00d13a3476a8f15ace2af3bc32aa37",
+        "sha256Url": "https://github.com/its-ash/mosaic/releases/download/v1.0.5/mosaic.apk.sha256"
       }
     },
     {
@@ -609,6 +580,35 @@
         "apkSize": 18276959,
         "apkSha256": "420da56a48969404e118fc395daca7ac4722583b94058d54eeb168619ff305e2",
         "sha256Url": "https://github.com/its-ash/probe/releases/download/v1.0.1/probe.apk.sha256"
+      }
+    },
+    {
+      "repo": "quench",
+      "branch": "main",
+      "htmlUrl": "https://github.com/its-ash/quench",
+      "stars": 0,
+      "manifest": {
+        "id": "quench",
+        "name": "Quench",
+        "package": "com.itsash.hydra",
+        "tagline": "Track your water and get smart reminders. Log a glass from the notification or a widget.",
+        "description": "Quench tracks how much water you drink and reminds you at the right time. See a progress ring for today, add a glass with one tap, and keep a streak of days you reach your goal. Your goal comes from your body weight, activity and the weather, or you can set it yourself. Reminders arrive between your wake and sleep time, skip you if you just drank, and stop once you reach the goal. Add water straight from the notification or the home-screen widget without opening the app. Review the last 7 or 30 days, in ml or oz. Everything stays on your phone.",
+        "category": "Health & Fitness",
+        "icon": "assets/icon/logo-1024.png",
+        "homepage": "https://quench.itsash.in/",
+        "screenshots": [],
+        "listed": true
+      },
+      "release": {
+        "tag": "v1.0.7",
+        "notes": "**Full Changelog**: https://github.com/its-ash/quench/compare/v1.0.6...v1.0.7",
+        "publishedAt": "2026-12-27T17:29:32Z",
+        "htmlUrl": "https://github.com/its-ash/quench/releases/tag/v1.0.7",
+        "apkName": "quench.apk",
+        "apkUrl": "https://github.com/its-ash/quench/releases/download/v1.0.7/quench.apk",
+        "apkSize": 19711771,
+        "apkSha256": "699c39729fc550419ea357ff161414999a0fcaee03b38acc1ffb8020c3094abc",
+        "sha256Url": "https://github.com/its-ash/quench/releases/download/v1.0.7/quench.apk.sha256"
       }
     },
     {
