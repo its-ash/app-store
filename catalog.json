@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-27T17:48:30Z",
+  "fetchedAt": "2026-12-27T17:50:14Z",
   "apps": [
     {
       "repo": "almanac",
@@ -261,6 +261,35 @@
         "apkSize": 18457751,
         "apkSha256": "a87f1b0147045e8800324fd92621a363a25ec190a872bebba00fe3761c3c8ea5",
         "sha256Url": "https://github.com/its-ash/gesture/releases/download/v1.0.11/gesture.apk.sha256"
+      }
+    },
+    {
+      "repo": "hush",
+      "branch": "main",
+      "htmlUrl": "https://github.com/its-ash/hush",
+      "stars": 0,
+      "manifest": {
+        "id": "hush",
+        "name": "Hush",
+        "package": "com.itsash.quietly",
+        "tagline": "Automatic phone profiles: when you reach the office, go silent. At night, Do Not Disturb.",
+        "description": "Hush changes your phone's settings for you. Make rules like \"when I'm on the office Wi-Fi, set the ringer to vibrate\", \"from 23:00 to 07:00, turn on Do Not Disturb\" or \"when my car's Bluetooth connects, set media volume to 70%\". Conditions: Wi-Fi network, time and weekdays, headphones, a Bluetooth device, charging and low battery. Actions: ringer mode, Do Not Disturb, media and ring volume, screen brightness, open an app, or show a notification. When two rules clash, the one higher in your list wins, and Hush puts your old settings back when a rule stops. It runs in the background, starts after a reboot, and has a Quick Settings tile to pause everything. Everything stays on your phone.",
+        "category": "Utilities",
+        "icon": "assets/icon/logo-1024.png",
+        "homepage": "https://hush.itsash.in/",
+        "screenshots": [],
+        "listed": true
+      },
+      "release": {
+        "tag": "v1.0.7",
+        "notes": "**Full Changelog**: https://github.com/its-ash/hush/compare/v1.0.6...v1.0.7",
+        "publishedAt": "2026-12-27T17:49:54Z",
+        "htmlUrl": "https://github.com/its-ash/hush/releases/tag/v1.0.7",
+        "apkName": "hush.apk",
+        "apkUrl": "https://github.com/its-ash/hush/releases/download/v1.0.7/hush.apk",
+        "apkSize": 19826543,
+        "apkSha256": "48ea19d52c04960b53625b43464fd65bcd05847f645716797ad1065d9a4bb737",
+        "sha256Url": "https://github.com/its-ash/hush/releases/download/v1.0.7/hush.apk.sha256"
       }
     },
     {
@@ -583,35 +612,6 @@
       }
     },
     {
-      "repo": "hush",
-      "branch": "main",
-      "htmlUrl": "https://github.com/its-ash/hush",
-      "stars": 0,
-      "manifest": {
-        "id": "quietly",
-        "name": "Quietly",
-        "package": "com.itsash.quietly",
-        "tagline": "Automatic phone profiles: when you reach the office, go silent. At night, Do Not Disturb.",
-        "description": "Quietly changes your phone's settings for you. Make rules like \"when I'm on the office Wi-Fi, set the ringer to vibrate\", \"from 23:00 to 07:00, turn on Do Not Disturb\" or \"when my car's Bluetooth connects, set media volume to 70%\". Conditions: Wi-Fi network, time and weekdays, headphones, a Bluetooth device, charging and low battery. Actions: ringer mode, Do Not Disturb, media and ring volume, screen brightness, open an app, or show a notification. When two rules clash, the one higher in your list wins, and Quietly puts your old settings back when a rule stops. It runs in the background, starts after a reboot, and has a Quick Settings tile to pause everything. Everything stays on your phone.",
-        "category": "Utilities",
-        "icon": "assets/icon/logo-1024.png",
-        "homepage": "https://quietly.itsash.in/",
-        "screenshots": [],
-        "listed": true
-      },
-      "release": {
-        "tag": "v1.0.6",
-        "notes": "**Full Changelog**: https://github.com/its-ash/quietly/compare/v1.0.5...v1.0.6",
-        "publishedAt": "2026-12-13T11:07:43Z",
-        "htmlUrl": "https://github.com/its-ash/hush/releases/tag/v1.0.6",
-        "apkName": "quietly.apk",
-        "apkUrl": "https://github.com/its-ash/hush/releases/download/v1.0.6/quietly.apk",
-        "apkSize": 19751487,
-        "apkSha256": "cd057d39617b51c3db3813377c328a90ea2afde663aa812679e46f1396229a0c",
-        "sha256Url": "https://github.com/its-ash/hush/releases/download/v1.0.6/quietly.apk.sha256"
-      }
-    },
-    {
       "repo": "radar",
       "branch": "main",
       "htmlUrl": "https://github.com/its-ash/radar",
@@ -641,9 +641,9 @@
       }
     },
     {
-      "repo": "recoverx",
+      "repo": "salvage",
       "branch": "main",
-      "htmlUrl": "https://github.com/its-ash/recoverx",
+      "htmlUrl": "https://github.com/its-ash/salvage",
       "stars": 0,
       "manifest": {
         "id": "recoverx",
@@ -661,12 +661,12 @@
         "tag": "v1.0.9",
         "notes": "**Full Changelog**: https://github.com/its-ash/recoverx/compare/v1.0.8...v1.0.9",
         "publishedAt": "2026-12-13T11:10:58Z",
-        "htmlUrl": "https://github.com/its-ash/recoverx/releases/tag/v1.0.9",
+        "htmlUrl": "https://github.com/its-ash/salvage/releases/tag/v1.0.9",
         "apkName": "recoverx.apk",
-        "apkUrl": "https://github.com/its-ash/recoverx/releases/download/v1.0.9/recoverx.apk",
+        "apkUrl": "https://github.com/its-ash/salvage/releases/download/v1.0.9/recoverx.apk",
         "apkSize": 63333552,
         "apkSha256": "c570bbde671aec7c1854f5cc3898cbf92ec37c3639200ee0955e16be4c31d934",
-        "sha256Url": "https://github.com/its-ash/recoverx/releases/download/v1.0.9/recoverx.apk.sha256"
+        "sha256Url": "https://github.com/its-ash/salvage/releases/download/v1.0.9/recoverx.apk.sha256"
       }
     },
     {
