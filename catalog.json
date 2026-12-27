@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-27T16:40:02Z",
+  "fetchedAt": "2026-12-27T16:46:04Z",
   "apps": [
     {
       "repo": "almanac",
@@ -1044,6 +1044,35 @@
         "apkSize": 18619383,
         "apkSha256": "8ff8b0eda652eb7d42bb4eb170a297979e8c9ace055ae2da1d33665f8e5d1db6",
         "sha256Url": "https://github.com/its-ash/tidy/releases/download/v1.0.6/tidy.apk.sha256"
+      }
+    },
+    {
+      "repo": "trim",
+      "branch": "main",
+      "htmlUrl": "https://github.com/its-ash/trim",
+      "stars": 0,
+      "manifest": {
+        "id": "trim",
+        "name": "Trim",
+        "package": "com.itsash.trim",
+        "tagline": "UFS flash storage optimizer, cache compactor, duplicate cleaner, 4K IOPS benchmark and RAM monitor.",
+        "description": "Trim keeps your phone's UFS storage fast without burning flash write life. It monitors FTL over-provisioning headroom, triggers system-wide cache eviction, cleans leftover APK packages, duplicate downloads, empty directories and temp caches, benchmarks real hardware-synced sequential and 4K random IOPS, and shows live RAM and zRAM swap pressure.",
+        "category": "Tools",
+        "icon": "assets/icon/logo-1024.png",
+        "homepage": "https://trim.itsash.in/",
+        "screenshots": [],
+        "listed": true
+      },
+      "release": {
+        "tag": "v1.0.1",
+        "notes": "**Full Changelog**: https://github.com/its-ash/trim/commits/v1.0.1",
+        "publishedAt": "2026-12-27T16:45:36Z",
+        "htmlUrl": "https://github.com/its-ash/trim/releases/tag/v1.0.1",
+        "apkName": "trim.apk",
+        "apkUrl": "https://github.com/its-ash/trim/releases/download/v1.0.1/trim.apk",
+        "apkSize": 18462635,
+        "apkSha256": "d772cb20036b19f12c35fe4ddcfda8b29459f34741dfd0a9ba4b3bc86f8f885f",
+        "sha256Url": "https://github.com/its-ash/trim/releases/download/v1.0.1/trim.apk.sha256"
       }
     },
     {
