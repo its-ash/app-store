@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-27T18:04:21Z",
+  "fetchedAt": "2026-12-27T18:05:53Z",
   "apps": [
     {
       "repo": "almanac",
@@ -873,6 +873,35 @@
       }
     },
     {
+      "repo": "spruce",
+      "branch": "main",
+      "htmlUrl": "https://github.com/its-ash/spruce",
+      "stars": 0,
+      "manifest": {
+        "id": "spruce",
+        "name": "Spruce",
+        "package": "com.itsash.tidy",
+        "tagline": "Clean your gallery: duplicates, similar shots, blurry photos, screenshots and big videos.",
+        "description": "Spruce scans your photos and videos on the phone and groups the clutter: exact duplicates, similar burst shots (it keeps the best one), blurry photos, screenshots, WhatsApp and Telegram media, large videos and old downloads. Review each group, pick what to remove and delete it in one step, or move it to the trash. Everything is analysed on your phone and nothing is uploaded.",
+        "category": "Tools",
+        "icon": "assets/icon/logo-1024.png",
+        "homepage": "https://spruce.itsash.in/",
+        "screenshots": [],
+        "listed": true
+      },
+      "release": {
+        "tag": "v1.0.7",
+        "notes": "**Full Changelog**: https://github.com/its-ash/spruce/compare/v1.0.6...v1.0.7",
+        "publishedAt": "2026-12-27T18:05:33Z",
+        "htmlUrl": "https://github.com/its-ash/spruce/releases/tag/v1.0.7",
+        "apkName": "spruce.apk",
+        "apkUrl": "https://github.com/its-ash/spruce/releases/download/v1.0.7/spruce.apk",
+        "apkSize": 18646643,
+        "apkSha256": "b7e16f57908106549b8cc876c6bbffb811a40262c082b294c72bb4b03da25458",
+        "sha256Url": "https://github.com/its-ash/spruce/releases/download/v1.0.7/spruce.apk.sha256"
+      }
+    },
+    {
       "repo": "sweep",
       "branch": "main",
       "htmlUrl": "https://github.com/its-ash/sweep",
@@ -899,35 +928,6 @@
         "apkSize": 18375103,
         "apkSha256": "01d4e6bda0fc4fe5d5bf4ddcf6c9dece81e45b2f5d1ac35a382025d30a48e61f",
         "sha256Url": "https://github.com/its-ash/sweep/releases/download/v1.0.8/sweep.apk.sha256"
-      }
-    },
-    {
-      "repo": "spruce",
-      "branch": "main",
-      "htmlUrl": "https://github.com/its-ash/spruce",
-      "stars": 0,
-      "manifest": {
-        "id": "tidy",
-        "name": "Tidy",
-        "package": "com.itsash.tidy",
-        "tagline": "Clean your gallery: duplicates, similar shots, blurry photos, screenshots and big videos.",
-        "description": "Tidy scans your photos and videos on the phone and groups the clutter: exact duplicates, similar burst shots (it keeps the best one), blurry photos, screenshots, WhatsApp and Telegram media, large videos and old downloads. Review each group, pick what to remove and delete it in one step, or move it to the trash. Everything is analysed on your phone and nothing is uploaded.",
-        "category": "Tools",
-        "icon": "assets/icon/logo-1024.png",
-        "homepage": "https://tidy.itsash.in/",
-        "screenshots": [],
-        "listed": true
-      },
-      "release": {
-        "tag": "v1.0.6",
-        "notes": "**Full Changelog**: https://github.com/its-ash/tidy/compare/v1.0.5...v1.0.6",
-        "publishedAt": "2026-12-13T11:15:43Z",
-        "htmlUrl": "https://github.com/its-ash/spruce/releases/tag/v1.0.6",
-        "apkName": "tidy.apk",
-        "apkUrl": "https://github.com/its-ash/spruce/releases/download/v1.0.6/tidy.apk",
-        "apkSize": 18619383,
-        "apkSha256": "8ff8b0eda652eb7d42bb4eb170a297979e8c9ace055ae2da1d33665f8e5d1db6",
-        "sha256Url": "https://github.com/its-ash/spruce/releases/download/v1.0.6/tidy.apk.sha256"
       }
     },
     {
@@ -1134,9 +1134,9 @@
       }
     },
     {
-      "repo": "watchman",
+      "repo": "sentinel",
       "branch": "main",
-      "htmlUrl": "https://github.com/its-ash/watchman",
+      "htmlUrl": "https://github.com/its-ash/sentinel",
       "stars": 0,
       "manifest": {
         "id": "watchman",
@@ -1154,12 +1154,12 @@
         "tag": "v1.0.5",
         "notes": "**Full Changelog**: https://github.com/its-ash/watchman/compare/v1.0.4...v1.0.5",
         "publishedAt": "2026-12-13T11:18:37Z",
-        "htmlUrl": "https://github.com/its-ash/watchman/releases/tag/v1.0.5",
+        "htmlUrl": "https://github.com/its-ash/sentinel/releases/tag/v1.0.5",
         "apkName": "watchman.apk",
-        "apkUrl": "https://github.com/its-ash/watchman/releases/download/v1.0.5/watchman.apk",
+        "apkUrl": "https://github.com/its-ash/sentinel/releases/download/v1.0.5/watchman.apk",
         "apkSize": 19907754,
         "apkSha256": "442b56dbd447fd97ab06e9436784ca769df9c47702225216e5209f77a20e500b",
-        "sha256Url": "https://github.com/its-ash/watchman/releases/download/v1.0.5/watchman.apk.sha256"
+        "sha256Url": "https://github.com/its-ash/sentinel/releases/download/v1.0.5/watchman.apk.sha256"
       }
     },
     {
