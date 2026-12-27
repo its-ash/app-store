@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-27T18:09:13Z",
+  "fetchedAt": "2026-12-27T18:12:27Z",
   "apps": [
     {
       "repo": "almanac",
@@ -174,35 +174,6 @@
         "apkSize": 21712613,
         "apkSha256": "4589f702d0377d6ac331308ed34a1efb8a20c2a937cd85d1ce6cbbbd5c078acd",
         "sha256Url": "https://github.com/its-ash/fetch/releases/download/v1.0.11/fetch.apk.sha256"
-      }
-    },
-    {
-      "repo": "parcel",
-      "branch": "main",
-      "htmlUrl": "https://github.com/its-ash/parcel",
-      "stars": 0,
-      "manifest": {
-        "id": "filedrop",
-        "name": "FileDrop",
-        "package": "com.itsash.filedrop",
-        "tagline": "Send files to nearby phones without the internet.",
-        "description": "FileDrop moves files straight between nearby Android devices over Wi-Fi. Devices on the same network find each other by themselves; with no network, FileDrop sets up a direct Wi-Fi Direct link. Transfers stream from disk, resume if interrupted and are checked with SHA-256. No cloud, no account.",
-        "category": "Tools",
-        "icon": "flutter/assets/icon/logo-1024.png",
-        "homepage": "https://filedrop.itsash.in/",
-        "screenshots": [],
-        "listed": true
-      },
-      "release": {
-        "tag": "v0.1.8",
-        "notes": "**Full Changelog**: https://github.com/its-ash/filedrop/compare/v0.1.7...v0.1.8",
-        "publishedAt": "2026-12-13T11:25:06Z",
-        "htmlUrl": "https://github.com/its-ash/parcel/releases/tag/v0.1.8",
-        "apkName": "filedrop.apk",
-        "apkUrl": "https://github.com/its-ash/parcel/releases/download/v0.1.8/filedrop.apk",
-        "apkSize": 47231530,
-        "apkSha256": "4a8b18d94385a273ae0c590d0160101499fb4eb3d3bc315f5f36cab2c12d1dcd",
-        "sha256Url": "https://github.com/its-ash/parcel/releases/download/v0.1.8/filedrop.apk.sha256"
       }
     },
     {
@@ -409,9 +380,9 @@
       }
     },
     {
-      "repo": "klick",
+      "repo": "shutter",
       "branch": "main",
-      "htmlUrl": "https://github.com/its-ash/klick",
+      "htmlUrl": "https://github.com/its-ash/shutter",
       "stars": 1,
       "manifest": {
         "id": "klick",
@@ -429,12 +400,12 @@
         "tag": "v1.0.8",
         "notes": "**Full Changelog**: https://github.com/its-ash/klick/compare/v1.0.7...v1.0.8",
         "publishedAt": "2026-12-16T14:40:38Z",
-        "htmlUrl": "https://github.com/its-ash/klick/releases/tag/v1.0.8",
+        "htmlUrl": "https://github.com/its-ash/shutter/releases/tag/v1.0.8",
         "apkName": "klick.apk",
-        "apkUrl": "https://github.com/its-ash/klick/releases/download/v1.0.8/klick.apk",
+        "apkUrl": "https://github.com/its-ash/shutter/releases/download/v1.0.8/klick.apk",
         "apkSize": 22350300,
         "apkSha256": "c47a3eb8efa35e7478bd6f9bc0c676f47d1c3592e810f71ce28023261df60127",
-        "sha256Url": "https://github.com/its-ash/klick/releases/download/v1.0.8/klick.apk.sha256"
+        "sha256Url": "https://github.com/its-ash/shutter/releases/download/v1.0.8/klick.apk.sha256"
       }
     },
     {
@@ -638,6 +609,35 @@
         "apkSize": 23461884,
         "apkSha256": "15db9a00820b575e3c06a56b02ed99c4ab7ed55c496fb0aed8ab210d1e675399",
         "sha256Url": "https://github.com/its-ash/palmistry/releases/download/v1.0.8/palmistry.apk.sha256"
+      }
+    },
+    {
+      "repo": "parcel",
+      "branch": "main",
+      "htmlUrl": "https://github.com/its-ash/parcel",
+      "stars": 0,
+      "manifest": {
+        "id": "parcel",
+        "name": "Parcel",
+        "package": "com.itsash.filedrop",
+        "tagline": "Send files to nearby phones without the internet.",
+        "description": "Parcel moves files straight between nearby Android devices over Wi-Fi. Devices on the same network find each other by themselves; with no network, Parcel sets up a direct Wi-Fi Direct link. Transfers stream from disk, resume if interrupted and are checked with SHA-256. No cloud, no account.",
+        "category": "Tools",
+        "icon": "flutter/assets/icon/logo-1024.png",
+        "homepage": "https://parcel.itsash.in/",
+        "screenshots": [],
+        "listed": true
+      },
+      "release": {
+        "tag": "v0.1.9",
+        "notes": "**Full Changelog**: https://github.com/its-ash/parcel/compare/v0.1.8...v0.1.9",
+        "publishedAt": "2026-12-27T18:12:11Z",
+        "htmlUrl": "https://github.com/its-ash/parcel/releases/tag/v0.1.9",
+        "apkName": "parcel.apk",
+        "apkUrl": "https://github.com/its-ash/parcel/releases/download/v0.1.9/parcel.apk",
+        "apkSize": 47260030,
+        "apkSha256": "4df052b68cae31faa27e08ee815add00ad5d2f1dcf5cdf342a8ad0b2c1db4493",
+        "sha256Url": "https://github.com/its-ash/parcel/releases/download/v0.1.9/parcel.apk.sha256"
       }
     },
     {
