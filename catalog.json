@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-27T17:44:31Z",
+  "fetchedAt": "2026-12-27T17:48:30Z",
   "apps": [
     {
       "repo": "almanac",
@@ -87,6 +87,35 @@
         "apkSize": 35528045,
         "apkSha256": "1e4254d0151fe47371cc4aedc5e10b3085b14315335c289745f7e69a035c16db",
         "sha256Url": "https://github.com/its-ash/awake/releases/download/v1.0.4/awake.apk.sha256"
+      }
+    },
+    {
+      "repo": "bastion",
+      "branch": "main",
+      "htmlUrl": "https://github.com/its-ash/bastion",
+      "stars": 1,
+      "manifest": {
+        "id": "bastion",
+        "name": "Bastion",
+        "package": "com.itsash.netshield",
+        "tagline": "Block ads, trackers and malware in every app with a private on-phone DNS filter.",
+        "description": "Bastion blocks ads, trackers and malware for the whole phone. It runs a local DNS-only VPN: only DNS requests pass through it, so your speed and battery are not affected and your traffic never leaves for a VPN server. Requests are checked against strong blocklists (HaGeZi Pro++, OISD Big, AdGuard DNS) and your own rules, hidden CNAME trackers are caught, and apps that try to skip it with their own DNS are stopped. See every request with the app that made it, block or allow a domain everywhere or just for one app, and let apps that break skip Bastion. Allowed requests go out encrypted over DNS-over-HTTPS.",
+        "category": "Privacy",
+        "icon": "assets/icon/logo-1024.png",
+        "homepage": "https://bastion.itsash.in/",
+        "screenshots": [],
+        "listed": true
+      },
+      "release": {
+        "tag": "v1.0.6",
+        "notes": "**Full Changelog**: https://github.com/its-ash/bastion/compare/v1.0.5...v1.0.6",
+        "publishedAt": "2026-12-27T17:46:31Z",
+        "htmlUrl": "https://github.com/its-ash/bastion/releases/tag/v1.0.6",
+        "apkName": "bastion.apk",
+        "apkUrl": "https://github.com/its-ash/bastion/releases/download/v1.0.6/bastion.apk",
+        "apkSize": 19405163,
+        "apkSha256": "9aa9829a76de574220f25c8a2feb32c603c28234b588d269c579bde3e14b72bf",
+        "sha256Url": "https://github.com/its-ash/bastion/releases/download/v1.0.6/bastion.apk.sha256"
       }
     },
     {
@@ -409,35 +438,6 @@
       }
     },
     {
-      "repo": "bastion",
-      "branch": "main",
-      "htmlUrl": "https://github.com/its-ash/bastion",
-      "stars": 1,
-      "manifest": {
-        "id": "netshield",
-        "name": "NetShield",
-        "package": "com.itsash.netshield",
-        "tagline": "Block ads, trackers and malware in every app with a private on-phone DNS filter.",
-        "description": "NetShield blocks ads, trackers and malware for the whole phone. It runs a local DNS-only VPN: only DNS requests pass through it, so your speed and battery are not affected and your traffic never leaves for a VPN server. Requests are checked against strong blocklists (HaGeZi Pro++, OISD Big, AdGuard DNS) and your own rules, hidden CNAME trackers are caught, and apps that try to skip it with their own DNS are stopped. See every request with the app that made it, block or allow a domain everywhere or just for one app, and let apps that break skip NetShield. Allowed requests go out encrypted over DNS-over-HTTPS.",
-        "category": "Privacy",
-        "icon": "assets/icon/logo-1024.png",
-        "homepage": "https://netshield.itsash.in/",
-        "screenshots": [],
-        "listed": true
-      },
-      "release": {
-        "tag": "v1.0.5",
-        "notes": "**Full Changelog**: https://github.com/its-ash/netshield/compare/v1.0.4...v1.0.5",
-        "publishedAt": "2026-12-13T11:22:31Z",
-        "htmlUrl": "https://github.com/its-ash/bastion/releases/tag/v1.0.5",
-        "apkName": "netshield.apk",
-        "apkUrl": "https://github.com/its-ash/bastion/releases/download/v1.0.5/netshield.apk",
-        "apkSize": 19366195,
-        "apkSha256": "1c221e8b34e11fac64618c4e684f08df633809cbdf530ceef30f83d541ac28e1",
-        "sha256Url": "https://github.com/its-ash/bastion/releases/download/v1.0.5/netshield.apk.sha256"
-      }
-    },
-    {
       "repo": "palmistry",
       "branch": "main",
       "htmlUrl": "https://github.com/its-ash/palmistry",
@@ -525,35 +525,6 @@
       }
     },
     {
-      "repo": "pocketlock",
-      "branch": "main",
-      "htmlUrl": "https://github.com/its-ash/pocketlock",
-      "stars": 0,
-      "manifest": {
-        "id": "pocketlock",
-        "name": "Pocketlock",
-        "package": "com.itsash.pocketlock",
-        "tagline": "A private, encrypted vault for your photos, videos and files.",
-        "description": "Pocketlock hides photos, videos and files behind a PIN or your fingerprint. Everything is encrypted with AES-256 on your phone and never leaves it: no account, no cloud, no tracking. Import from your gallery, keep your files in albums, view and play them inside the app, and export or share them when you choose. The vault is hidden from recents and screenshots, and locks itself when you leave. There is no reset: if you forget your PIN and lose your fingerprint, your files cannot be recovered.",
-        "category": "Tools",
-        "icon": "assets/icon/logo-1024.png",
-        "homepage": "https://pocketlock.itsash.in/",
-        "screenshots": [],
-        "listed": true
-      },
-      "release": {
-        "tag": "v1.0.6",
-        "notes": "**Full Changelog**: https://github.com/its-ash/pocketlock/compare/v1.0.5...v1.0.6",
-        "publishedAt": "2026-12-13T11:07:19Z",
-        "htmlUrl": "https://github.com/its-ash/pocketlock/releases/tag/v1.0.6",
-        "apkName": "pocketlock.apk",
-        "apkUrl": "https://github.com/its-ash/pocketlock/releases/download/v1.0.6/pocketlock.apk",
-        "apkSize": 20401329,
-        "apkSha256": "872f529ef2b2d23dc0b4738a1c3875944e29fd02d8d664acf8dc3a0804563ca5",
-        "sha256Url": "https://github.com/its-ash/pocketlock/releases/download/v1.0.6/pocketlock.apk.sha256"
-      }
-    },
-    {
       "repo": "probe",
       "branch": "main",
       "htmlUrl": "https://github.com/its-ash/probe",
@@ -612,9 +583,9 @@
       }
     },
     {
-      "repo": "quietly",
+      "repo": "hush",
       "branch": "main",
-      "htmlUrl": "https://github.com/its-ash/quietly",
+      "htmlUrl": "https://github.com/its-ash/hush",
       "stars": 0,
       "manifest": {
         "id": "quietly",
@@ -632,12 +603,12 @@
         "tag": "v1.0.6",
         "notes": "**Full Changelog**: https://github.com/its-ash/quietly/compare/v1.0.5...v1.0.6",
         "publishedAt": "2026-12-13T11:07:43Z",
-        "htmlUrl": "https://github.com/its-ash/quietly/releases/tag/v1.0.6",
+        "htmlUrl": "https://github.com/its-ash/hush/releases/tag/v1.0.6",
         "apkName": "quietly.apk",
-        "apkUrl": "https://github.com/its-ash/quietly/releases/download/v1.0.6/quietly.apk",
+        "apkUrl": "https://github.com/its-ash/hush/releases/download/v1.0.6/quietly.apk",
         "apkSize": 19751487,
         "apkSha256": "cd057d39617b51c3db3813377c328a90ea2afde663aa812679e46f1396229a0c",
-        "sha256Url": "https://github.com/its-ash/quietly/releases/download/v1.0.6/quietly.apk.sha256"
+        "sha256Url": "https://github.com/its-ash/hush/releases/download/v1.0.6/quietly.apk.sha256"
       }
     },
     {
@@ -1073,6 +1044,35 @@
         "apkSize": 24472490,
         "apkSha256": "8e94775f851367579a44e282bbac4dc733bb501e9c03374ac27c57e07ad00fae",
         "sha256Url": "https://github.com/its-ash/tunnl/releases/download/v1.0.4/tunnl.apk.sha256"
+      }
+    },
+    {
+      "repo": "vault",
+      "branch": "main",
+      "htmlUrl": "https://github.com/its-ash/vault",
+      "stars": 0,
+      "manifest": {
+        "id": "vault",
+        "name": "Vault",
+        "package": "com.itsash.pocketlock",
+        "tagline": "A private, encrypted vault for your photos, videos and files.",
+        "description": "Vault hides photos, videos and files behind a PIN or your fingerprint. Everything is encrypted with AES-256 on your phone and never leaves it: no account, no cloud, no tracking. Import from your gallery, keep your files in albums, view and play them inside the app, and export or share them when you choose. The vault is hidden from recents and screenshots, and locks itself when you leave. There is no reset: if you forget your PIN and lose your fingerprint, your files cannot be recovered.",
+        "category": "Tools",
+        "icon": "assets/icon/logo-1024.png",
+        "homepage": "https://vault.itsash.in/",
+        "screenshots": [],
+        "listed": true
+      },
+      "release": {
+        "tag": "v1.0.7",
+        "notes": "**Full Changelog**: https://github.com/its-ash/vault/compare/v1.0.6...v1.0.7",
+        "publishedAt": "2026-12-27T17:48:09Z",
+        "htmlUrl": "https://github.com/its-ash/vault/releases/tag/v1.0.7",
+        "apkName": "vault.apk",
+        "apkUrl": "https://github.com/its-ash/vault/releases/download/v1.0.7/vault.apk",
+        "apkSize": 20509497,
+        "apkSha256": "4b5553707cfdb12e063a280b2c89a4b4b9be82ad8b8a3397248780344e18a740",
+        "sha256Url": "https://github.com/its-ash/vault/releases/download/v1.0.7/vault.apk.sha256"
       }
     },
     {
