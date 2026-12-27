@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-27T17:37:53Z",
+  "fetchedAt": "2026-12-27T17:39:38Z",
   "apps": [
     {
       "repo": "almanac",
@@ -116,6 +116,35 @@
         "apkSize": 18462555,
         "apkSha256": "7ac80ec32ed8da1945f5c0ab91d289a6c49267c74519fd7abdc5b52358e1effd",
         "sha256Url": "https://github.com/its-ash/current/releases/download/v1.0.8/current.apk.sha256"
+      }
+    },
+    {
+      "repo": "fetch",
+      "branch": "main",
+      "htmlUrl": "https://github.com/its-ash/fetch",
+      "stars": 0,
+      "manifest": {
+        "id": "fetch",
+        "name": "Fetch",
+        "package": "com.itsash.linkdrop",
+        "tagline": "Share any link. Download any video or file fast.",
+        "description": "A multi-platform, multi-threaded download manager for Android. Share or paste a link from YouTube, Instagram, Facebook, TikTok, X, Reddit, Pinterest, Vimeo, Threads, Dailymotion, HLS streams, or any website with video or direct files. Pick video quality (up to 4K with lossless audio merging) or audio-only, pause and resume across up to 16 parallel connections, and access saved files directly in Downloads and Gallery. No account, no cloud.",
+        "category": "Tools",
+        "icon": "assets/icon/logo-1024.png",
+        "homepage": "https://fetch.itsash.in/",
+        "screenshots": [],
+        "listed": true
+      },
+      "release": {
+        "tag": "v1.0.11",
+        "notes": "**Full Changelog**: https://github.com/its-ash/fetch/compare/v1.0.10...v1.0.11",
+        "publishedAt": "2026-12-27T17:37:30Z",
+        "htmlUrl": "https://github.com/its-ash/fetch/releases/tag/v1.0.11",
+        "apkName": "fetch.apk",
+        "apkUrl": "https://github.com/its-ash/fetch/releases/download/v1.0.11/fetch.apk",
+        "apkSize": 21712613,
+        "apkSha256": "4589f702d0377d6ac331308ed34a1efb8a20c2a937cd85d1ce6cbbbd5c078acd",
+        "sha256Url": "https://github.com/its-ash/fetch/releases/download/v1.0.11/fetch.apk.sha256"
       }
     },
     {
@@ -264,61 +293,32 @@
       }
     },
     {
-      "repo": "fetch",
-      "branch": "main",
-      "htmlUrl": "https://github.com/its-ash/fetch",
-      "stars": 0,
-      "manifest": {
-        "id": "linkdrop",
-        "name": "LinkDrop",
-        "package": "com.itsash.linkdrop",
-        "tagline": "Share any link. Download any video or file fast.",
-        "description": "A multi-platform, multi-threaded download manager for Android. Share or paste a link from YouTube, Instagram, Facebook, TikTok, X, Reddit, Pinterest, Vimeo, Threads, Dailymotion, HLS streams, or any website with video or direct files. Pick video quality (up to 4K with lossless audio merging) or audio-only, pause and resume across up to 16 parallel connections, and access saved files directly in Downloads and Gallery. No account, no cloud.",
-        "category": "Tools",
-        "icon": "assets/icon/logo-1024.png",
-        "homepage": "https://linkdrop.itsash.in/",
-        "screenshots": [],
-        "listed": true
-      },
-      "release": {
-        "tag": "v1.0.11",
-        "notes": "**Full Changelog**: https://github.com/its-ash/fetch/compare/v1.0.10...v1.0.11",
-        "publishedAt": "2026-12-27T17:37:30Z",
-        "htmlUrl": "https://github.com/its-ash/fetch/releases/tag/v1.0.11",
-        "apkName": "linkdrop.apk",
-        "apkUrl": "https://github.com/its-ash/fetch/releases/download/v1.0.11/linkdrop.apk",
-        "apkSize": 21712613,
-        "apkSha256": null,
-        "sha256Url": null
-      }
-    },
-    {
       "repo": "magnet",
       "branch": "main",
       "htmlUrl": "https://github.com/its-ash/magnet",
       "stars": 0,
       "manifest": {
-        "id": "metal",
-        "name": "Metal",
+        "id": "magnet",
+        "name": "Magnet",
         "package": "com.itsash.metal",
-        "tagline": "Metal detector for studs, nails, pipes and rebar, using your phone's magnetometer.",
-        "description": "Metal turns your phone into a metal detector. Zero it away from metal, then sweep slowly: a live meter, graph, rising tone and vibration show where iron and steel are hiding, such as studs, nails, pipes, rebar and lost tools. It finds iron, steel, nickel and magnets, not aluminium, copper, gold or silver. Everything runs on your phone, with no ads and no tracking.",
+        "tagline": "Magnet detector for studs, nails, pipes and rebar, using your phone's magnetometer.",
+        "description": "Magnet turns your phone into a metal detector. Zero it away from metal, then sweep slowly: a live meter, graph, rising tone and vibration show where iron and steel are hiding, such as studs, nails, pipes, rebar and lost tools. It finds iron, steel, nickel and magnets, not aluminium, copper, gold or silver. Everything runs on your phone, with no ads and no tracking.",
         "category": "Tools",
         "icon": "assets/icon/logo-1024.png",
-        "homepage": "https://metal.itsash.in/",
+        "homepage": "https://magnet.itsash.in/",
         "screenshots": [],
         "listed": true
       },
       "release": {
-        "tag": "v1.0.4",
-        "notes": "**Full Changelog**: https://github.com/its-ash/metal/compare/v1.0.3...v1.0.4",
-        "publishedAt": "2026-12-13T11:02:10Z",
-        "htmlUrl": "https://github.com/its-ash/magnet/releases/tag/v1.0.4",
-        "apkName": "metal.apk",
-        "apkUrl": "https://github.com/its-ash/magnet/releases/download/v1.0.4/metal.apk",
-        "apkSize": 18096071,
-        "apkSha256": "55c877a6e22aede2037701592c6927cb033505ff2e2a669c75a955c2aa362c2c",
-        "sha256Url": "https://github.com/its-ash/magnet/releases/download/v1.0.4/metal.apk.sha256"
+        "tag": "v1.0.5",
+        "notes": "**Full Changelog**: https://github.com/its-ash/magnet/compare/v1.0.4...v1.0.5",
+        "publishedAt": "2026-12-27T17:39:18Z",
+        "htmlUrl": "https://github.com/its-ash/magnet/releases/tag/v1.0.5",
+        "apkName": "magnet.apk",
+        "apkUrl": "https://github.com/its-ash/magnet/releases/download/v1.0.5/magnet.apk",
+        "apkSize": 18120531,
+        "apkSha256": "bb1090125efac4eb830534d7fc03e2154c6ad0734f3b9773c0c8e4ce42394fd0",
+        "sha256Url": "https://github.com/its-ash/magnet/releases/download/v1.0.5/magnet.apk.sha256"
       }
     },
     {
@@ -351,9 +351,9 @@
       }
     },
     {
-      "repo": "moon-locator",
+      "repo": "lunar",
       "branch": "main",
-      "htmlUrl": "https://github.com/its-ash/moon-locator",
+      "htmlUrl": "https://github.com/its-ash/lunar",
       "stars": 0,
       "manifest": {
         "id": "moon-locator",
@@ -371,12 +371,12 @@
         "tag": "v1.0.5",
         "notes": "**Full Changelog**: https://github.com/its-ash/moon-locator/compare/v1.0.4...v1.0.5",
         "publishedAt": "2026-12-13T11:03:27Z",
-        "htmlUrl": "https://github.com/its-ash/moon-locator/releases/tag/v1.0.5",
+        "htmlUrl": "https://github.com/its-ash/lunar/releases/tag/v1.0.5",
         "apkName": "moon-locator.apk",
-        "apkUrl": "https://github.com/its-ash/moon-locator/releases/download/v1.0.5/moon-locator.apk",
+        "apkUrl": "https://github.com/its-ash/lunar/releases/download/v1.0.5/moon-locator.apk",
         "apkSize": 20592929,
         "apkSha256": "0c79c0474ceb69b325c4ca153247e3cb23477bc5c03deb22203824ce5a9b51cf",
-        "sha256Url": "https://github.com/its-ash/moon-locator/releases/download/v1.0.5/moon-locator.apk.sha256"
+        "sha256Url": "https://github.com/its-ash/lunar/releases/download/v1.0.5/moon-locator.apk.sha256"
       }
     },
     {
