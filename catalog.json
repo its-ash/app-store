@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-28T07:38:01Z",
+  "fetchedAt": "2026-12-28T07:41:14Z",
   "apps": [
     {
       "repo": "almanac",
@@ -206,9 +206,9 @@
       }
     },
     {
-      "repo": "current",
+      "repo": "batterly",
       "branch": "main",
-      "htmlUrl": "https://github.com/its-ash/current",
+      "htmlUrl": "https://github.com/its-ash/batterly",
       "stars": 0,
       "manifest": {
         "id": "current",
@@ -226,12 +226,12 @@
         "tag": "v1.0.8",
         "notes": "**Full Changelog**: https://github.com/its-ash/current/compare/v1.0.7...v1.0.8",
         "publishedAt": "2026-12-27T17:11:28Z",
-        "htmlUrl": "https://github.com/its-ash/current/releases/tag/v1.0.8",
+        "htmlUrl": "https://github.com/its-ash/batterly/releases/tag/v1.0.8",
         "apkName": "current.apk",
-        "apkUrl": "https://github.com/its-ash/current/releases/download/v1.0.8/current.apk",
+        "apkUrl": "https://github.com/its-ash/batterly/releases/download/v1.0.8/current.apk",
         "apkSize": 18462555,
         "apkSha256": "7ac80ec32ed8da1945f5c0ab91d289a6c49267c74519fd7abdc5b52358e1effd",
-        "sha256Url": "https://github.com/its-ash/current/releases/download/v1.0.8/current.apk.sha256"
+        "sha256Url": "https://github.com/its-ash/batterly/releases/download/v1.0.8/current.apk.sha256"
       }
     },
     {
@@ -699,35 +699,6 @@
       }
     },
     {
-      "repo": "quench",
-      "branch": "main",
-      "htmlUrl": "https://github.com/its-ash/quench",
-      "stars": 0,
-      "manifest": {
-        "id": "quench",
-        "name": "Quench",
-        "package": "com.itsash.hydra",
-        "tagline": "Track your water and get smart reminders. Log a glass from the notification or a widget.",
-        "description": "Quench tracks how much water you drink and reminds you at the right time. See a progress ring for today, add a glass with one tap, and keep a streak of days you reach your goal. Your goal comes from your body weight, activity and the weather, or you can set it yourself. Reminders arrive between your wake and sleep time, skip you if you just drank, and stop once you reach the goal. Add water straight from the notification or the home-screen widget without opening the app. Review the last 7 or 30 days, in ml or oz. Everything stays on your phone.",
-        "category": "Health & Fitness",
-        "icon": "assets/icon/logo-1024.png",
-        "homepage": "https://quench.itsash.in/",
-        "screenshots": [],
-        "listed": true
-      },
-      "release": {
-        "tag": "v1.0.7",
-        "notes": "**Full Changelog**: https://github.com/its-ash/quench/compare/v1.0.6...v1.0.7",
-        "publishedAt": "2026-12-27T17:29:32Z",
-        "htmlUrl": "https://github.com/its-ash/quench/releases/tag/v1.0.7",
-        "apkName": "quench.apk",
-        "apkUrl": "https://github.com/its-ash/quench/releases/download/v1.0.7/quench.apk",
-        "apkSize": 19711771,
-        "apkSha256": "699c39729fc550419ea357ff161414999a0fcaee03b38acc1ffb8020c3094abc",
-        "sha256Url": "https://github.com/its-ash/quench/releases/download/v1.0.7/quench.apk.sha256"
-      }
-    },
-    {
       "repo": "radar",
       "branch": "main",
       "htmlUrl": "https://github.com/its-ash/radar",
@@ -873,35 +844,6 @@
       }
     },
     {
-      "repo": "sentinel",
-      "branch": "main",
-      "htmlUrl": "https://github.com/its-ash/sentinel",
-      "stars": 0,
-      "manifest": {
-        "id": "sentinel",
-        "name": "Sentinel",
-        "package": "com.itsash.watchman",
-        "tagline": "Turn an old phone into a home security camera on your Wi-Fi. No cloud, no account.",
-        "description": "Sentinel turns a spare phone into a security camera. Put the old phone in Camera mode and it watches the room, detects motion and records short clips. Open Sentinel on your own phone in Viewer mode to see the live picture, the motion events and the recorded clips over your home Wi-Fi. Everything stays on your local network, protected by a PIN shown on the camera phone. No cloud, no account, no subscription.",
-        "category": "Security",
-        "icon": "assets/icon/logo-1024.png",
-        "homepage": "https://sentinel.itsash.in/",
-        "screenshots": [],
-        "listed": true
-      },
-      "release": {
-        "tag": "v1.0.6",
-        "notes": "**Full Changelog**: https://github.com/its-ash/sentinel/compare/v1.0.5...v1.0.6",
-        "publishedAt": "2026-12-27T18:07:24Z",
-        "htmlUrl": "https://github.com/its-ash/sentinel/releases/tag/v1.0.6",
-        "apkName": "sentinel.apk",
-        "apkUrl": "https://github.com/its-ash/sentinel/releases/download/v1.0.6/sentinel.apk",
-        "apkSize": 19936334,
-        "apkSha256": "481eae17d621cadcf5ba730376ad8645c95e8b1ad5973c5440d0ea65e7d6d0ea",
-        "sha256Url": "https://github.com/its-ash/sentinel/releases/download/v1.0.6/sentinel.apk.sha256"
-      }
-    },
-    {
       "repo": "shelf",
       "branch": "main",
       "htmlUrl": "https://github.com/its-ash/shelf",
@@ -1044,6 +986,35 @@
         "apkSize": 18625779,
         "apkSha256": "6e4671ac63a065fed43b8c2f3893cf00d64d92f68d12aa6ff8af4f2e72fc3023",
         "sha256Url": "https://github.com/its-ash/velocity/releases/download/v1.0.6/velocity.apk.sha256"
+      }
+    },
+    {
+      "repo": "wifi-cam",
+      "branch": "main",
+      "htmlUrl": "https://github.com/its-ash/wifi-cam",
+      "stars": 0,
+      "manifest": {
+        "id": "wifi-cam",
+        "name": "WiFi Cam",
+        "package": "com.itsash.watchman",
+        "tagline": "Turn an old phone into a home security camera on your Wi-Fi. No cloud, no account.",
+        "description": "WiFi Cam turns a spare phone into a security camera. Put the old phone in Camera mode and it watches the room, detects motion and records short clips. Open WiFi Cam on your own phone in Viewer mode to see the live picture, the motion events and the recorded clips over your home Wi-Fi. Everything stays on your local network, protected by a PIN shown on the camera phone. No cloud, no account, no subscription.",
+        "category": "Security",
+        "icon": "assets/icon/logo-1024.png",
+        "homepage": "https://wifi-cam.itsash.in/",
+        "screenshots": [],
+        "listed": true
+      },
+      "release": {
+        "tag": "v1.0.7",
+        "notes": "**Full Changelog**: https://github.com/its-ash/wifi-cam/compare/v1.0.6...v1.0.7",
+        "publishedAt": "2026-12-28T07:40:56Z",
+        "htmlUrl": "https://github.com/its-ash/wifi-cam/releases/tag/v1.0.7",
+        "apkName": "wifi-cam.apk",
+        "apkUrl": "https://github.com/its-ash/wifi-cam/releases/download/v1.0.7/wifi-cam.apk",
+        "apkSize": 19936338,
+        "apkSha256": "b86ff719457c74120679e5e76a535f77b11972a40fc449a5668ec870ac4a4ba7",
+        "sha256Url": "https://github.com/its-ash/wifi-cam/releases/download/v1.0.7/wifi-cam.apk.sha256"
       }
     },
     {
