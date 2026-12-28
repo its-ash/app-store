@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-28T07:09:59Z",
+  "fetchedAt": "2026-12-28T07:25:49Z",
   "apps": [
     {
       "repo": "almanac",
@@ -322,35 +322,6 @@
       }
     },
     {
-      "repo": "gauge",
-      "branch": "main",
-      "htmlUrl": "https://github.com/its-ash/gauge",
-      "stars": 0,
-      "manifest": {
-        "id": "gauge",
-        "name": "Gauge",
-        "package": "com.itsash.levelr",
-        "tagline": "Bubble level, angle, ruler, sound meter and compass in one app.",
-        "description": "Gauge turns your phone into a measuring toolbox. Check a surface with the bubble level, read an angle with the inclinometer, measure with an on-screen ruler drawn at true scale, estimate loudness with the sound meter, and find your heading with the compass. Everything runs on your phone, with no ads and no tracking.",
-        "category": "Tools",
-        "icon": "assets/icon/logo-1024.png",
-        "homepage": "https://gauge.itsash.in/",
-        "screenshots": [],
-        "listed": true
-      },
-      "release": {
-        "tag": "v1.0.7",
-        "notes": "**Full Changelog**: https://github.com/its-ash/gauge/compare/v1.0.6...v1.0.7",
-        "publishedAt": "2026-12-27T17:34:32Z",
-        "htmlUrl": "https://github.com/its-ash/gauge/releases/tag/v1.0.7",
-        "apkName": "gauge.apk",
-        "apkUrl": "https://github.com/its-ash/gauge/releases/download/v1.0.7/gauge.apk",
-        "apkSize": 18645523,
-        "apkSha256": "b41818035e14d3e3dec9292818cd96d48bd9944463147ac34333e789749d9474",
-        "sha256Url": "https://github.com/its-ash/gauge/releases/download/v1.0.7/gauge.apk.sha256"
-      }
-    },
-    {
       "repo": "gesture",
       "branch": "main",
       "htmlUrl": "https://github.com/its-ash/gesture",
@@ -493,35 +464,6 @@
         "apkSize": 20795738,
         "apkSha256": "1ddf80e9cc807f62916d42aa8d0a7f251ca90a38670bdf6e44c73c7c73fb03ed",
         "sha256Url": "https://github.com/its-ash/lunar/releases/download/v1.0.6/lunar.apk.sha256"
-      }
-    },
-    {
-      "repo": "magnet",
-      "branch": "main",
-      "htmlUrl": "https://github.com/its-ash/magnet",
-      "stars": 0,
-      "manifest": {
-        "id": "magnet",
-        "name": "Magnet",
-        "package": "com.itsash.metal",
-        "tagline": "Magnet detector for studs, nails, pipes and rebar, using your phone's magnetometer.",
-        "description": "Magnet turns your phone into a metal detector. Zero it away from metal, then sweep slowly: a live meter, graph, rising tone and vibration show where iron and steel are hiding, such as studs, nails, pipes, rebar and lost tools. It finds iron, steel, nickel and magnets, not aluminium, copper, gold or silver. Everything runs on your phone, with no ads and no tracking.",
-        "category": "Tools",
-        "icon": "assets/icon/logo-1024.png",
-        "homepage": "https://magnet.itsash.in/",
-        "screenshots": [],
-        "listed": true
-      },
-      "release": {
-        "tag": "v1.0.5",
-        "notes": "**Full Changelog**: https://github.com/its-ash/magnet/compare/v1.0.4...v1.0.5",
-        "publishedAt": "2026-12-27T17:39:18Z",
-        "htmlUrl": "https://github.com/its-ash/magnet/releases/tag/v1.0.5",
-        "apkName": "magnet.apk",
-        "apkUrl": "https://github.com/its-ash/magnet/releases/download/v1.0.5/magnet.apk",
-        "apkSize": 18120531,
-        "apkSha256": "bb1090125efac4eb830534d7fc03e2154c6ad0734f3b9773c0c8e4ce42394fd0",
-        "sha256Url": "https://github.com/its-ash/magnet/releases/download/v1.0.5/magnet.apk.sha256"
       }
     },
     {
@@ -989,32 +931,32 @@
       }
     },
     {
-      "repo": "tremor",
+      "repo": "tools",
       "branch": "main",
-      "htmlUrl": "https://github.com/its-ash/tremor",
+      "htmlUrl": "https://github.com/its-ash/tools",
       "stars": 0,
       "manifest": {
-        "id": "tremor",
-        "name": "Tremor",
-        "package": "com.itsash.kamp",
-        "tagline": "Vibration meter and seismograph for washing machines, fans, engines and floors.",
-        "description": "Tremor turns your phone into a vibration meter. Rest it on a washing machine, fan, car engine, floor or bridge and watch a live seismograph of the shaking, with the current, peak and RMS acceleration, the dominant frequency and a simple intensity label from calm to severe. Record a session, save it, open the trace later and share it as CSV. Everything runs on your phone, with no ads and no tracking.",
+        "id": "tools",
+        "name": "Tools",
+        "package": "com.itsash.levelr",
+        "tagline": "12-in-1 hardware measuring & sensor toolbox: level, clinometer, ruler, protractor, compass, sound, metal, seismograph, lux, barometer, torch & converter.",
+        "description": "Tools packs 12 offline hardware measuring instruments and utilities into one clean app: Bubble Level (bullseye & edge), Angle & Slope Clinometer, Bank-Card Calibrated Ruler, Touch Protractor & Plumb Bob, Compass, Sound Meter (dB SPL), 100 Hz Metal & Stud Detector, Vibration Meter & FFT Seismograph with session recording, Ambient Light / Lux Meter, Barometer & Altimeter, LED Flashlight with Hz Strobe & Morse SOS, and a multi-category Unit Converter. Sensors run only while a tool is open and all data stays on your phone.",
         "category": "Tools",
         "icon": "assets/icon/logo-1024.png",
-        "homepage": "https://tremor.itsash.in/",
+        "homepage": "https://tools.itsash.in/",
         "screenshots": [],
         "listed": true
       },
       "release": {
-        "tag": "v1.0.4",
-        "notes": "**Full Changelog**: https://github.com/its-ash/tremor/compare/v1.0.3...v1.0.4",
-        "publishedAt": "2026-12-27T17:00:47Z",
-        "htmlUrl": "https://github.com/its-ash/tremor/releases/tag/v1.0.4",
-        "apkName": "tremor.apk",
-        "apkUrl": "https://github.com/its-ash/tremor/releases/download/v1.0.4/tremor.apk",
-        "apkSize": 19377387,
-        "apkSha256": "2851fc8e348bc87682fbad89ec2b3252239ba75b810672d51c7beda539a8a0a0",
-        "sha256Url": "https://github.com/its-ash/tremor/releases/download/v1.0.4/tremor.apk.sha256"
+        "tag": "v1.0.8",
+        "notes": "**Full Changelog**: https://github.com/its-ash/tools/compare/v1.0.7...v1.0.8",
+        "publishedAt": "2026-12-28T07:25:20Z",
+        "htmlUrl": "https://github.com/its-ash/tools/releases/tag/v1.0.8",
+        "apkName": "tools.apk",
+        "apkUrl": "https://github.com/its-ash/tools/releases/download/v1.0.8/tools.apk",
+        "apkSize": 20109331,
+        "apkSha256": "64ce601978dea52e2fb3586278fe1f4388032e04977cb7fb92df9e94e95c6cb6",
+        "sha256Url": "https://github.com/its-ash/tools/releases/download/v1.0.8/tools.apk.sha256"
       }
     },
     {
