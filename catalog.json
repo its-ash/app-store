@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-28T07:46:31Z",
+  "fetchedAt": "2026-12-28T07:49:31Z",
   "apps": [
     {
       "repo": "almanac",
@@ -322,6 +322,35 @@
       }
     },
     {
+      "repo": "flick",
+      "branch": "main",
+      "htmlUrl": "https://github.com/its-ash/flick",
+      "stars": 0,
+      "manifest": {
+        "id": "flick",
+        "name": "Flick",
+        "package": "com.itsash.flick",
+        "tagline": "Phone gestures that work in the background: chop twice for light, twist for camera.",
+        "description": "Flick listens to your phone's motion sensors in the background and turns gestures into actions. Chop twice like on a Motorola phone for the flashlight, twist twice for the camera, pick up or wave over the phone to light the screen, and flip it face down for Do Not Disturb. Choose what each gesture does, set the sensitivity, and switch it all on or off from a Quick Settings tile. Everything runs on your phone.",
+        "category": "Utilities",
+        "icon": "assets/icon/logo-1024.png",
+        "homepage": "https://flick.itsash.in/",
+        "screenshots": [],
+        "listed": true
+      },
+      "release": {
+        "tag": "v1.0.12",
+        "notes": "**Full Changelog**: https://github.com/its-ash/flick/compare/v1.0.11...v1.0.12",
+        "publishedAt": "2026-12-28T07:49:13Z",
+        "htmlUrl": "https://github.com/its-ash/flick/releases/tag/v1.0.12",
+        "apkName": "flick.apk",
+        "apkUrl": "https://github.com/its-ash/flick/releases/download/v1.0.12/flick.apk",
+        "apkSize": 18457755,
+        "apkSha256": "e7396d828663f582712615253fee7448221efbd72cd0cbfa27cdb1cdb85797e0",
+        "sha256Url": "https://github.com/its-ash/flick/releases/download/v1.0.12/flick.apk.sha256"
+      }
+    },
+    {
       "repo": "folio",
       "branch": "main",
       "htmlUrl": "https://github.com/its-ash/folio",
@@ -348,35 +377,6 @@
         "apkSize": 54169824,
         "apkSha256": "139d68e79d8c475218c20645d61b445c20821a0d1b083672f7864678a3536648",
         "sha256Url": "https://github.com/its-ash/folio/releases/download/v1.0.12/folio.apk.sha256"
-      }
-    },
-    {
-      "repo": "flick",
-      "branch": "main",
-      "htmlUrl": "https://github.com/its-ash/flick",
-      "stars": 0,
-      "manifest": {
-        "id": "gesture",
-        "name": "Gesture",
-        "package": "com.itsash.flick",
-        "tagline": "Phone gestures that work in the background: chop twice for light, twist for camera.",
-        "description": "Gesture listens to your phone's motion sensors in the background and turns gestures into actions. Chop twice like on a Motorola phone for the flashlight, twist twice for the camera, pick up or wave over the phone to light the screen, and flip it face down for Do Not Disturb. Choose what each gesture does, set the sensitivity, and switch it all on or off from a Quick Settings tile. Everything runs on your phone.",
-        "category": "Utilities",
-        "icon": "assets/icon/logo-1024.png",
-        "homepage": "https://gesture.itsash.in/",
-        "screenshots": [],
-        "listed": true
-      },
-      "release": {
-        "tag": "v1.0.11",
-        "notes": "**Full Changelog**: https://github.com/its-ash/gesture/compare/v1.0.10...v1.0.11",
-        "publishedAt": "2026-12-27T17:27:37Z",
-        "htmlUrl": "https://github.com/its-ash/flick/releases/tag/v1.0.11",
-        "apkName": "gesture.apk",
-        "apkUrl": "https://github.com/its-ash/flick/releases/download/v1.0.11/gesture.apk",
-        "apkSize": 18457751,
-        "apkSha256": "a87f1b0147045e8800324fd92621a363a25ec190a872bebba00fe3761c3c8ea5",
-        "sha256Url": "https://github.com/its-ash/flick/releases/download/v1.0.11/gesture.apk.sha256"
       }
     },
     {
@@ -786,9 +786,9 @@
       }
     },
     {
-      "repo": "routine",
+      "repo": "workout",
       "branch": "main",
-      "htmlUrl": "https://github.com/its-ash/routine",
+      "htmlUrl": "https://github.com/its-ash/workout",
       "stars": 0,
       "manifest": {
         "id": "routine",
@@ -806,12 +806,12 @@
         "tag": "v1.0.8",
         "notes": "**Full Changelog**: https://github.com/its-ash/routine/compare/v1.0.7...v1.0.8",
         "publishedAt": "2026-12-27T18:08:56Z",
-        "htmlUrl": "https://github.com/its-ash/routine/releases/tag/v1.0.8",
+        "htmlUrl": "https://github.com/its-ash/workout/releases/tag/v1.0.8",
         "apkName": "routine.apk",
-        "apkUrl": "https://github.com/its-ash/routine/releases/download/v1.0.8/routine.apk",
+        "apkUrl": "https://github.com/its-ash/workout/releases/download/v1.0.8/routine.apk",
         "apkSize": 30362613,
         "apkSha256": "2031140825ed6f666157fe826fb8a5781fd4400366269bea564fb7d25773300e",
-        "sha256Url": "https://github.com/its-ash/routine/releases/download/v1.0.8/routine.apk.sha256"
+        "sha256Url": "https://github.com/its-ash/workout/releases/download/v1.0.8/routine.apk.sha256"
       }
     },
     {
