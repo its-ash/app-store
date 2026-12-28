@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-28T09:14:38Z",
+  "fetchedAt": "2026-12-28T09:16:10Z",
   "apps": [
     {
       "repo": "ad-blocker",
@@ -409,6 +409,35 @@
       }
     },
     {
+      "repo": "icon-pack",
+      "branch": "main",
+      "htmlUrl": "https://github.com/its-ash/icon-pack",
+      "stars": 0,
+      "manifest": {
+        "id": "icon-pack",
+        "name": "Icon Pack",
+        "package": "com.itsash.iconx",
+        "tagline": "A pixel-art icon pack: every app icon redrawn as two-color pixel tiles.",
+        "description": "Icon Pack turns your home screen into pixel art. Every icon is a two-color tile drawn on a 16 by 16 pixel grid. Hundreds of apps are covered, with a focus on India: UPI apps and banks, shopping and food delivery, IRCTC and travel, OTT, news and cricket, government, telecom and learning apps, plus Google and global apps and the built-in apps of Samsung, Xiaomi, Vivo, Oppo, Realme and Motorola phones. Apply it in Nova, Lawnchair, Smart Launcher, Niagara, Action Launcher and other launchers that support icon packs. Apps without an icon get a matching pixel tile behind their normal icon. The app shows which of your apps are covered and lets you send an icon request for the rest. No account, no ads, no tracking.",
+        "category": "Personalization",
+        "icon": "assets/icon/logo-1024.png",
+        "homepage": "https://icon-pack.itsash.in/",
+        "screenshots": [],
+        "listed": true
+      },
+      "release": {
+        "tag": "v1.0.6",
+        "notes": "**Full Changelog**: https://github.com/its-ash/icon-pack/compare/v1.0.5...v1.0.6",
+        "publishedAt": "2026-12-28T09:11:52Z",
+        "htmlUrl": "https://github.com/its-ash/icon-pack/releases/tag/v1.0.6",
+        "apkName": "icon-pack.apk",
+        "apkUrl": "https://github.com/its-ash/icon-pack/releases/download/v1.0.6/icon-pack.apk",
+        "apkSize": 19498597,
+        "apkSha256": "a31346b40e79d4691e5046c76dd012b642b1522c175c4fce73650d627bed5196",
+        "sha256Url": "https://github.com/its-ash/icon-pack/releases/download/v1.0.6/icon-pack.apk.sha256"
+      }
+    },
+    {
       "repo": "kaya",
       "branch": "main",
       "htmlUrl": "https://github.com/its-ash/kaya",
@@ -493,35 +522,6 @@
         "apkSize": 20795750,
         "apkSha256": "77566ca255ff262981506fec233f2743891fbaa9ecbbd18ffb03fa527d27cc2a",
         "sha256Url": "https://github.com/its-ash/moon-finder/releases/download/v1.0.7/moon-finder.apk.sha256"
-      }
-    },
-    {
-      "repo": "icon-pack",
-      "branch": "main",
-      "htmlUrl": "https://github.com/its-ash/icon-pack",
-      "stars": 0,
-      "manifest": {
-        "id": "mosaic",
-        "name": "Mosaic",
-        "package": "com.itsash.iconx",
-        "tagline": "A pixel-art icon pack: every app icon redrawn as two-color pixel tiles.",
-        "description": "Mosaic turns your home screen into pixel art. Every icon is a two-color tile drawn on a 16 by 16 pixel grid. Hundreds of apps are covered, with a focus on India: UPI apps and banks, shopping and food delivery, IRCTC and travel, OTT, news and cricket, government, telecom and learning apps, plus Google and global apps and the built-in apps of Samsung, Xiaomi, Vivo, Oppo, Realme and Motorola phones. Apply it in Nova, Lawnchair, Smart Launcher, Niagara, Action Launcher and other launchers that support icon packs. Apps without an icon get a matching pixel tile behind their normal icon. The app shows which of your apps are covered and lets you send an icon request for the rest. No account, no ads, no tracking.",
-        "category": "Personalization",
-        "icon": "assets/icon/logo-1024.png",
-        "homepage": "https://mosaic.itsash.in/",
-        "screenshots": [],
-        "listed": true
-      },
-      "release": {
-        "tag": "v1.0.6",
-        "notes": "**Full Changelog**: https://github.com/its-ash/icon-pack/compare/v1.0.5...v1.0.6",
-        "publishedAt": "2026-12-28T09:11:52Z",
-        "htmlUrl": "https://github.com/its-ash/icon-pack/releases/tag/v1.0.6",
-        "apkName": "mosaic.apk",
-        "apkUrl": "https://github.com/its-ash/icon-pack/releases/download/v1.0.6/mosaic.apk",
-        "apkSize": 19498597,
-        "apkSha256": null,
-        "sha256Url": null
       }
     },
     {
@@ -699,9 +699,9 @@
       }
     },
     {
-      "repo": "shelf",
+      "repo": "app-store",
       "branch": "main",
-      "htmlUrl": "https://github.com/its-ash/shelf",
+      "htmlUrl": "https://github.com/its-ash/app-store",
       "stars": 0,
       "manifest": {
         "id": "shelf",
@@ -719,12 +719,12 @@
         "tag": "v1.0.9",
         "notes": "**Full Changelog**: https://github.com/its-ash/shelf/compare/v1.0.8...v1.0.9",
         "publishedAt": "2026-12-27T18:28:56Z",
-        "htmlUrl": "https://github.com/its-ash/shelf/releases/tag/v1.0.9",
+        "htmlUrl": "https://github.com/its-ash/app-store/releases/tag/v1.0.9",
         "apkName": "shelf.apk",
-        "apkUrl": "https://github.com/its-ash/shelf/releases/download/v1.0.9/shelf.apk",
+        "apkUrl": "https://github.com/its-ash/app-store/releases/download/v1.0.9/shelf.apk",
         "apkSize": 20180801,
         "apkSha256": "d2c97b773008b1bc0ba26da4054ebe61c9b941e5113fe5cc5a57b3496e199317",
-        "sha256Url": "https://github.com/its-ash/shelf/releases/download/v1.0.9/shelf.apk.sha256"
+        "sha256Url": "https://github.com/its-ash/app-store/releases/download/v1.0.9/shelf.apk.sha256"
       }
     },
     {

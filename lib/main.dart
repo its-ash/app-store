@@ -21,7 +21,7 @@ class AshStoreApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return StoreScope(
       controller: store,
-      child: const UiApp(title: 'Shelf', accent: storeGreen, home: HomeScreen()),
+      child: const UiApp(title: 'App Store', accent: storeGreen, home: HomeScreen()),
     );
   }
 }

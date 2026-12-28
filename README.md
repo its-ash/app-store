@@ -1,8 +1,8 @@
-# Shelf
+# App Store
 
 Install and update every its-ash Android app in one place.
 
-**[Website](https://store.itsash.in)** · **[Download APK](https://github.com/its-ash/shelf/releases/latest/download/shelf.apk)**
+**[Website](https://store.itsash.in)** · **[Download APK](https://github.com/its-ash/app-store/releases/latest/download/app-store.apk)**
 
 ## Features
 
@@ -27,12 +27,12 @@ Install and update every its-ash Android app in one place.
 
 ## Install
 
-Download the [latest APK](https://github.com/its-ash/shelf/releases/latest/download/shelf.apk)
+Download the [latest APK](https://github.com/its-ash/app-store/releases/latest/download/app-store.apk)
 on your phone and open it. Allow your browser to install unknown apps if
 Android asks.
 
 The first time you install an app from the store, Android asks you to allow
-Shelf to **install unknown apps**. The store opens that setting for you,
+App Store to **install unknown apps**. The store opens that setting for you,
 and the install continues when you come back. After that: one confirm per new
 app, silent updates on Android 12+.
 
@@ -49,9 +49,9 @@ make deploy   # bump version, build, tag, push, GitHub release (see store.mk)
 
 ## Release
 
-`make deploy` follows the Shelf kit (`store.mk`, `store.json`): it bumps the
+`make deploy` follows the App Store kit (`store.mk`, `store.json`): it bumps the
 version in `pubspec.yaml`, builds, commits, tags `vX.Y.Z`, pushes, and publishes
-a GitHub release with `shelf.apk`.
+a GitHub release with `app-store.apk`.
 
 ## The store kit
 

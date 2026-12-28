@@ -42,7 +42,7 @@ class SettingsScreen extends StatelessWidget {
                 'Open-source licences',
                 icon: Icons.description_rounded,
                 chevron: true,
-                onTap: () => showLicensePage(context: context, applicationName: 'Shelf'),
+                onTap: () => showLicensePage(context: context, applicationName: 'App Store'),
               ),
             ],
           ),
@@ -93,7 +93,7 @@ class SettingsScreen extends StatelessWidget {
           const SizedBox(height: UiSpace.lg),
           const UiAppearanceSection(),
           const SizedBox(height: UiSpace.lg),
-          const UiUpdateSection(storeId: 'shelf'),
+          const UiUpdateSection(storeId: 'app-store'),
         ],
       ),
     );

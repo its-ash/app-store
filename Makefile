@@ -1,4 +1,4 @@
-STORE_ID := shelf
+STORE_ID := app-store
 
 .PHONY: run build catalog test analyze clean
 
@@ -22,10 +22,10 @@ clean:
 	rm -rf dist
 
 # deploy, release, bump, store-check, store-meta, version
-EXTRA_ASSETS := dist/ash-store.apk
+EXTRA_ASSETS := dist/ash-store.apk dist/shelf.apk
 RELEASE_DEPS := legacy-asset
 
 legacy-asset:
-	@mkdir -p dist && cp "$(APK)" dist/ash-store.apk
+	@mkdir -p dist && cp "$(APK)" dist/ash-store.apk && cp "$(APK)" dist/shelf.apk
 
 include store.mk
