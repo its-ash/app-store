@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-28T08:25:07Z",
+  "fetchedAt": "2026-12-28T08:28:56Z",
   "apps": [
     {
       "repo": "anti-stalker",
@@ -78,15 +78,15 @@
         "listed": true
       },
       "release": {
-        "tag": "v1.0.6",
-        "notes": "**Full Changelog**: https://github.com/its-ash/bastion/compare/v1.0.5...v1.0.6",
-        "publishedAt": "2026-12-27T17:46:31Z",
-        "htmlUrl": "https://github.com/its-ash/ad-blocker/releases/tag/v1.0.6",
+        "tag": "v1.0.7",
+        "notes": "**Full Changelog**: https://github.com/its-ash/ad-blocker/compare/v1.0.6...v1.0.7",
+        "publishedAt": "2026-12-28T08:28:36Z",
+        "htmlUrl": "https://github.com/its-ash/ad-blocker/releases/tag/v1.0.7",
         "apkName": "bastion.apk",
-        "apkUrl": "https://github.com/its-ash/ad-blocker/releases/download/v1.0.6/bastion.apk",
-        "apkSize": 19405163,
-        "apkSha256": "9aa9829a76de574220f25c8a2feb32c603c28234b588d269c579bde3e14b72bf",
-        "sha256Url": "https://github.com/its-ash/ad-blocker/releases/download/v1.0.6/bastion.apk.sha256"
+        "apkUrl": "https://github.com/its-ash/ad-blocker/releases/download/v1.0.7/bastion.apk",
+        "apkSize": 19405167,
+        "apkSha256": null,
+        "sha256Url": null
       }
     },
     {
@@ -177,9 +177,9 @@
       }
     },
     {
-      "repo": "conduit",
+      "repo": "vpn-client",
       "branch": "main",
-      "htmlUrl": "https://github.com/its-ash/conduit",
+      "htmlUrl": "https://github.com/its-ash/vpn-client",
       "stars": 1,
       "manifest": {
         "id": "conduit",
@@ -197,12 +197,12 @@
         "tag": "v1.0.5",
         "notes": "**Full Changelog**: https://github.com/its-ash/conduit/compare/v1.0.4...v1.0.5",
         "publishedAt": "2026-12-27T18:16:36Z",
-        "htmlUrl": "https://github.com/its-ash/conduit/releases/tag/v1.0.5",
+        "htmlUrl": "https://github.com/its-ash/vpn-client/releases/tag/v1.0.5",
         "apkName": "conduit.apk",
-        "apkUrl": "https://github.com/its-ash/conduit/releases/download/v1.0.5/conduit.apk",
+        "apkUrl": "https://github.com/its-ash/vpn-client/releases/download/v1.0.5/conduit.apk",
         "apkSize": 24425658,
         "apkSha256": "76d7bcfb40b29deab948fcc855208b873b57c58d27c9db38051f0eae76d5957d",
-        "sha256Url": "https://github.com/its-ash/conduit/releases/download/v1.0.5/conduit.apk.sha256"
+        "sha256Url": "https://github.com/its-ash/vpn-client/releases/download/v1.0.5/conduit.apk.sha256"
       }
     },
     {
@@ -261,6 +261,35 @@
         "apkSize": 21712729,
         "apkSha256": "f35d3a4c58a2959a5255270c1033a207d9d239c06de5aaed9e0600b203686f29",
         "sha256Url": "https://github.com/its-ash/downloader/releases/download/v1.0.12/downloader.apk.sha256"
+      }
+    },
+    {
+      "repo": "file-recovery",
+      "branch": "main",
+      "htmlUrl": "https://github.com/its-ash/file-recovery",
+      "stars": 0,
+      "manifest": {
+        "id": "file-recovery",
+        "name": "File Recovery",
+        "package": "com.ashvinijangid.recoverx",
+        "tagline": "Find hidden, renamed and orphaned files by their signature.",
+        "description": "File Recovery scans your storage and identifies files by their binary signature (magic numbers), so it finds hidden files, files with wrong or missing extensions, and orphaned files still on disk. Preview, then export with hash-verified reports. It cannot bring back files the system has already erased.",
+        "category": "Tools",
+        "icon": "assets/icon/logo-1024.png",
+        "homepage": "https://file-recovery.itsash.in/",
+        "screenshots": [],
+        "listed": true
+      },
+      "release": {
+        "tag": "v1.0.11",
+        "notes": "**Full Changelog**: https://github.com/its-ash/file-recovery/compare/v1.0.10...v1.0.11",
+        "publishedAt": "2026-12-28T08:24:47Z",
+        "htmlUrl": "https://github.com/its-ash/file-recovery/releases/tag/v1.0.11",
+        "apkName": "file-recovery.apk",
+        "apkUrl": "https://github.com/its-ash/file-recovery/releases/download/v1.0.11/file-recovery.apk",
+        "apkSize": 63396148,
+        "apkSha256": "f6fc85f4e00001e1cd19ee48a0254869da2bff1c090f7ec3b710c100ecaddd0a",
+        "sha256Url": "https://github.com/its-ash/file-recovery/releases/download/v1.0.11/file-recovery.apk.sha256"
       }
     },
     {
@@ -754,35 +783,6 @@
         "apkSize": 20264151,
         "apkSha256": "068d3465363d94872a5cff72849347207c56c26c797291c370af0ef4ee829c01",
         "sha256Url": "https://github.com/its-ash/remote/releases/download/v1.0.5/remote.apk.sha256"
-      }
-    },
-    {
-      "repo": "file-recovery",
-      "branch": "main",
-      "htmlUrl": "https://github.com/its-ash/file-recovery",
-      "stars": 0,
-      "manifest": {
-        "id": "salvage",
-        "name": "Salvage",
-        "package": "com.ashvinijangid.recoverx",
-        "tagline": "Find hidden, renamed and orphaned files by their signature.",
-        "description": "Salvage scans your storage and identifies files by their binary signature (magic numbers), so it finds hidden files, files with wrong or missing extensions, and orphaned files still on disk. Preview, then export with hash-verified reports. It cannot bring back files the system has already erased.",
-        "category": "Tools",
-        "icon": "assets/icon/logo-1024.png",
-        "homepage": "https://salvage.itsash.in/",
-        "screenshots": [],
-        "listed": true
-      },
-      "release": {
-        "tag": "v1.0.11",
-        "notes": "**Full Changelog**: https://github.com/its-ash/file-recovery/compare/v1.0.10...v1.0.11",
-        "publishedAt": "2026-12-28T08:24:47Z",
-        "htmlUrl": "https://github.com/its-ash/file-recovery/releases/tag/v1.0.11",
-        "apkName": "salvage.apk",
-        "apkUrl": "https://github.com/its-ash/file-recovery/releases/download/v1.0.11/salvage.apk",
-        "apkSize": 63396148,
-        "apkSha256": null,
-        "sha256Url": null
       }
     },
     {
