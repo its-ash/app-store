@@ -1,7 +1,36 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-28T08:28:56Z",
+  "fetchedAt": "2026-12-28T08:34:09Z",
   "apps": [
+    {
+      "repo": "ad-blocker",
+      "branch": "main",
+      "htmlUrl": "https://github.com/its-ash/ad-blocker",
+      "stars": 1,
+      "manifest": {
+        "id": "ad-blocker",
+        "name": "Ad Blocker",
+        "package": "com.itsash.netshield",
+        "tagline": "Block ads, trackers and malware in every app with a private on-phone DNS filter.",
+        "description": "Ad Blocker blocks ads, trackers and malware for the whole phone. It runs a local DNS-only VPN: only DNS requests pass through it, so your speed and battery are not affected and your traffic never leaves for a VPN server. Requests are checked against strong blocklists (HaGeZi Pro++, OISD Big, AdGuard DNS) and your own rules, hidden CNAME trackers are caught, and apps that try to skip it with their own DNS are stopped. See every request with the app that made it, block or allow a domain everywhere or just for one app, and let apps that break skip Ad Blocker. Allowed requests go out encrypted over DNS-over-HTTPS.",
+        "category": "Privacy",
+        "icon": "assets/icon/logo-1024.png",
+        "homepage": "https://ad-blocker.itsash.in/",
+        "screenshots": [],
+        "listed": true
+      },
+      "release": {
+        "tag": "v1.0.7",
+        "notes": "**Full Changelog**: https://github.com/its-ash/ad-blocker/compare/v1.0.6...v1.0.7",
+        "publishedAt": "2026-12-28T08:28:36Z",
+        "htmlUrl": "https://github.com/its-ash/ad-blocker/releases/tag/v1.0.7",
+        "apkName": "ad-blocker.apk",
+        "apkUrl": "https://github.com/its-ash/ad-blocker/releases/download/v1.0.7/ad-blocker.apk",
+        "apkSize": 19405167,
+        "apkSha256": "a6d4df337c2a030b74d5f260b6b34d49666ef6d5d66045fc8e7c14fd158f8dfc",
+        "sha256Url": "https://github.com/its-ash/ad-blocker/releases/download/v1.0.7/ad-blocker.apk.sha256"
+      }
+    },
     {
       "repo": "anti-stalker",
       "branch": "main",
@@ -58,35 +87,6 @@
         "apkSize": 35528045,
         "apkSha256": "1e4254d0151fe47371cc4aedc5e10b3085b14315335c289745f7e69a035c16db",
         "sha256Url": "https://github.com/its-ash/awake/releases/download/v1.0.4/awake.apk.sha256"
-      }
-    },
-    {
-      "repo": "ad-blocker",
-      "branch": "main",
-      "htmlUrl": "https://github.com/its-ash/ad-blocker",
-      "stars": 1,
-      "manifest": {
-        "id": "bastion",
-        "name": "Bastion",
-        "package": "com.itsash.netshield",
-        "tagline": "Block ads, trackers and malware in every app with a private on-phone DNS filter.",
-        "description": "Bastion blocks ads, trackers and malware for the whole phone. It runs a local DNS-only VPN: only DNS requests pass through it, so your speed and battery are not affected and your traffic never leaves for a VPN server. Requests are checked against strong blocklists (HaGeZi Pro++, OISD Big, AdGuard DNS) and your own rules, hidden CNAME trackers are caught, and apps that try to skip it with their own DNS are stopped. See every request with the app that made it, block or allow a domain everywhere or just for one app, and let apps that break skip Bastion. Allowed requests go out encrypted over DNS-over-HTTPS.",
-        "category": "Privacy",
-        "icon": "assets/icon/logo-1024.png",
-        "homepage": "https://bastion.itsash.in/",
-        "screenshots": [],
-        "listed": true
-      },
-      "release": {
-        "tag": "v1.0.7",
-        "notes": "**Full Changelog**: https://github.com/its-ash/ad-blocker/compare/v1.0.6...v1.0.7",
-        "publishedAt": "2026-12-28T08:28:36Z",
-        "htmlUrl": "https://github.com/its-ash/ad-blocker/releases/tag/v1.0.7",
-        "apkName": "bastion.apk",
-        "apkUrl": "https://github.com/its-ash/ad-blocker/releases/download/v1.0.7/bastion.apk",
-        "apkSize": 19405167,
-        "apkSha256": null,
-        "sha256Url": null
       }
     },
     {
@@ -194,15 +194,15 @@
         "listed": true
       },
       "release": {
-        "tag": "v1.0.5",
-        "notes": "**Full Changelog**: https://github.com/its-ash/conduit/compare/v1.0.4...v1.0.5",
-        "publishedAt": "2026-12-27T18:16:36Z",
-        "htmlUrl": "https://github.com/its-ash/vpn-client/releases/tag/v1.0.5",
+        "tag": "v1.0.6",
+        "notes": "**Full Changelog**: https://github.com/its-ash/vpn-client/compare/v1.0.5...v1.0.6",
+        "publishedAt": "2026-12-28T08:33:49Z",
+        "htmlUrl": "https://github.com/its-ash/vpn-client/releases/tag/v1.0.6",
         "apkName": "conduit.apk",
-        "apkUrl": "https://github.com/its-ash/vpn-client/releases/download/v1.0.5/conduit.apk",
+        "apkUrl": "https://github.com/its-ash/vpn-client/releases/download/v1.0.6/conduit.apk",
         "apkSize": 24425658,
-        "apkSha256": "76d7bcfb40b29deab948fcc855208b873b57c58d27c9db38051f0eae76d5957d",
-        "sha256Url": "https://github.com/its-ash/vpn-client/releases/download/v1.0.5/conduit.apk.sha256"
+        "apkSha256": null,
+        "sha256Url": null
       }
     },
     {
@@ -322,9 +322,9 @@
       }
     },
     {
-      "repo": "finder",
+      "repo": "bluetooth-finder",
       "branch": "main",
-      "htmlUrl": "https://github.com/its-ash/finder",
+      "htmlUrl": "https://github.com/its-ash/bluetooth-finder",
       "stars": 0,
       "manifest": {
         "id": "finder",
@@ -342,12 +342,12 @@
         "tag": "v1.0.5",
         "notes": "**Full Changelog**: https://github.com/its-ash/finder/compare/v1.0.4...v1.0.5",
         "publishedAt": "2026-12-27T17:56:37Z",
-        "htmlUrl": "https://github.com/its-ash/finder/releases/tag/v1.0.5",
+        "htmlUrl": "https://github.com/its-ash/bluetooth-finder/releases/tag/v1.0.5",
         "apkName": "finder.apk",
-        "apkUrl": "https://github.com/its-ash/finder/releases/download/v1.0.5/finder.apk",
+        "apkUrl": "https://github.com/its-ash/bluetooth-finder/releases/download/v1.0.5/finder.apk",
         "apkSize": 18076947,
         "apkSha256": "8f75c13c23025f2d1bed49cd1cd758517dae1f238d18884d8821993208028e26",
-        "sha256Url": "https://github.com/its-ash/finder/releases/download/v1.0.5/finder.apk.sha256"
+        "sha256Url": "https://github.com/its-ash/bluetooth-finder/releases/download/v1.0.5/finder.apk.sha256"
       }
     },
     {
