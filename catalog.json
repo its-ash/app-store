@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-28T09:16:10Z",
+  "fetchedAt": "2026-12-28T09:21:56Z",
   "apps": [
     {
       "repo": "ad-blocker",
@@ -58,6 +58,35 @@
         "apkSize": 19629238,
         "apkSha256": "547df85e9de0cd5ac8379f0201a7d26831bd2ff1450458fe2ea8bc31160abf68",
         "sha256Url": "https://github.com/its-ash/anti-stalker/releases/download/v1.0.6/anti-stalker.apk.sha256"
+      }
+    },
+    {
+      "repo": "app-store",
+      "branch": "main",
+      "htmlUrl": "https://github.com/its-ash/app-store",
+      "stars": 0,
+      "manifest": {
+        "id": "app-store",
+        "name": "App Store",
+        "package": "com.itsash.store",
+        "tagline": "Install and update every its-ash Android app in one place.",
+        "description": "App Store lists every its-ash Android app, straight from GitHub releases. Install an app with one tap, see when an update is out, and update it in place. No account and no tracking: the store reads public GitHub data and downloads the APK the app's own repo published.",
+        "category": "Tools",
+        "icon": "assets/icon/logo-1024.png",
+        "homepage": "https://store.itsash.in/",
+        "screenshots": [],
+        "listed": true
+      },
+      "release": {
+        "tag": "v1.0.11",
+        "notes": "**Full Changelog**: https://github.com/its-ash/app-store/compare/v1.0.9...v1.0.11",
+        "publishedAt": "2026-12-28T09:21:17Z",
+        "htmlUrl": "https://github.com/its-ash/app-store/releases/tag/v1.0.11",
+        "apkName": "app-store.apk",
+        "apkUrl": "https://github.com/its-ash/app-store/releases/download/v1.0.11/app-store.apk",
+        "apkSize": 20180801,
+        "apkSha256": "b8f9de721d03524cbed432750e0dbd68ec2f5316c76ca12f84efdd0ae4994b0b",
+        "sha256Url": "https://github.com/its-ash/app-store/releases/download/v1.0.11/app-store.apk.sha256"
       }
     },
     {
@@ -696,35 +725,6 @@
         "apkSize": 54169820,
         "apkSha256": "64f6f5e4a893afc048328abd54fa388fccbb93ca1356682f925c6596311b2c2e",
         "sha256Url": "https://github.com/its-ash/scanner/releases/download/v1.0.13/scanner.apk.sha256"
-      }
-    },
-    {
-      "repo": "app-store",
-      "branch": "main",
-      "htmlUrl": "https://github.com/its-ash/app-store",
-      "stars": 0,
-      "manifest": {
-        "id": "shelf",
-        "name": "Shelf",
-        "package": "com.itsash.store",
-        "tagline": "Install and update every its-ash Android app in one place.",
-        "description": "Shelf lists every its-ash Android app, straight from GitHub releases. Install an app with one tap, see when an update is out, and update it in place. No account and no tracking: the store reads public GitHub data and downloads the APK the app's own repo published.",
-        "category": "Tools",
-        "icon": "assets/icon/logo-1024.png",
-        "homepage": "https://store.itsash.in/",
-        "screenshots": [],
-        "listed": true
-      },
-      "release": {
-        "tag": "v1.0.9",
-        "notes": "**Full Changelog**: https://github.com/its-ash/shelf/compare/v1.0.8...v1.0.9",
-        "publishedAt": "2026-12-27T18:28:56Z",
-        "htmlUrl": "https://github.com/its-ash/app-store/releases/tag/v1.0.9",
-        "apkName": "shelf.apk",
-        "apkUrl": "https://github.com/its-ash/app-store/releases/download/v1.0.9/shelf.apk",
-        "apkSize": 20180801,
-        "apkSha256": "d2c97b773008b1bc0ba26da4054ebe61c9b941e5113fe5cc5a57b3496e199317",
-        "sha256Url": "https://github.com/its-ash/app-store/releases/download/v1.0.9/shelf.apk.sha256"
       }
     },
     {
