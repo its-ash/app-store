@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-28T08:50:15Z",
+  "fetchedAt": "2026-12-28T08:54:36Z",
   "apps": [
     {
       "repo": "ad-blocker",
@@ -409,35 +409,6 @@
       }
     },
     {
-      "repo": "walkie-talkie",
-      "branch": "main",
-      "htmlUrl": "https://github.com/its-ash/walkie-talkie",
-      "stars": 1,
-      "manifest": {
-        "id": "intercom",
-        "name": "Intercom",
-        "package": "com.itsash.talkie",
-        "tagline": "Push-to-talk walkie-talkie between phones on the same Wi-Fi. No internet, no account.",
-        "description": "Intercom turns phones on the same Wi-Fi, or on one phone's hotspot, into walkie-talkies. Pick a channel from 1 to 16, add an optional private code, then hold the big button (or press volume-down) to talk. Everyone on the channel hears you, you see who is online and who is talking, and only one person talks at a time. Intercom keeps listening in the background with a notification. Voice stays on your local network: no internet, no account, no server.",
-        "category": "Communication",
-        "icon": "assets/icon/logo-1024.png",
-        "homepage": "https://intercom.itsash.in/",
-        "screenshots": [],
-        "listed": true
-      },
-      "release": {
-        "tag": "v1.0.5",
-        "notes": "**Full Changelog**: https://github.com/its-ash/intercom/compare/v1.0.4...v1.0.5",
-        "publishedAt": "2026-12-27T18:04:02Z",
-        "htmlUrl": "https://github.com/its-ash/walkie-talkie/releases/tag/v1.0.5",
-        "apkName": "intercom.apk",
-        "apkUrl": "https://github.com/its-ash/walkie-talkie/releases/download/v1.0.5/intercom.apk",
-        "apkSize": 18971091,
-        "apkSha256": "4dbbed4f607d3654b9d8007b7259948d12cbba21cb550de50557a94cc259d4c7",
-        "sha256Url": "https://github.com/its-ash/walkie-talkie/releases/download/v1.0.5/intercom.apk.sha256"
-      }
-    },
-    {
       "repo": "kaya",
       "branch": "main",
       "htmlUrl": "https://github.com/its-ash/kaya",
@@ -496,9 +467,9 @@
       }
     },
     {
-      "repo": "lunar",
+      "repo": "moon-finder",
       "branch": "main",
-      "htmlUrl": "https://github.com/its-ash/lunar",
+      "htmlUrl": "https://github.com/its-ash/moon-finder",
       "stars": 0,
       "manifest": {
         "id": "lunar",
@@ -516,12 +487,12 @@
         "tag": "v1.0.6",
         "notes": "**Full Changelog**: https://github.com/its-ash/lunar/compare/v1.0.5...v1.0.6",
         "publishedAt": "2026-12-27T17:43:56Z",
-        "htmlUrl": "https://github.com/its-ash/lunar/releases/tag/v1.0.6",
+        "htmlUrl": "https://github.com/its-ash/moon-finder/releases/tag/v1.0.6",
         "apkName": "lunar.apk",
-        "apkUrl": "https://github.com/its-ash/lunar/releases/download/v1.0.6/lunar.apk",
+        "apkUrl": "https://github.com/its-ash/moon-finder/releases/download/v1.0.6/lunar.apk",
         "apkSize": 20795738,
         "apkSha256": "1ddf80e9cc807f62916d42aa8d0a7f251ca90a38670bdf6e44c73c7c73fb03ed",
-        "sha256Url": "https://github.com/its-ash/lunar/releases/download/v1.0.6/lunar.apk.sha256"
+        "sha256Url": "https://github.com/its-ash/moon-finder/releases/download/v1.0.6/lunar.apk.sha256"
       }
     },
     {
@@ -986,6 +957,35 @@
         "apkSize": 24425658,
         "apkSha256": "b0cd480feea3d193575ee7f07947f5592592fe7a8fdc4aa209d34200c6e3ce6a",
         "sha256Url": "https://github.com/its-ash/vpn-client/releases/download/v1.0.6/vpn-client.apk.sha256"
+      }
+    },
+    {
+      "repo": "walkie-talkie",
+      "branch": "main",
+      "htmlUrl": "https://github.com/its-ash/walkie-talkie",
+      "stars": 1,
+      "manifest": {
+        "id": "walkie-talkie",
+        "name": "Walkie Talkie",
+        "package": "com.itsash.talkie",
+        "tagline": "Push-to-talk walkie-talkie between phones on the same Wi-Fi. No internet, no account.",
+        "description": "Walkie Talkie turns phones on the same Wi-Fi, or on one phone's hotspot, into walkie-talkies. Pick a channel from 1 to 16, add an optional private code, then hold the big button (or press volume-down) to talk. Everyone on the channel hears you, you see who is online and who is talking, and only one person talks at a time. Walkie Talkie keeps listening in the background with a notification. Voice stays on your local network: no internet, no account, no server.",
+        "category": "Communication",
+        "icon": "assets/icon/logo-1024.png",
+        "homepage": "https://walkie-talkie.itsash.in/",
+        "screenshots": [],
+        "listed": true
+      },
+      "release": {
+        "tag": "v1.0.6",
+        "notes": "**Full Changelog**: https://github.com/its-ash/walkie-talkie/compare/v1.0.5...v1.0.6",
+        "publishedAt": "2026-12-28T08:54:19Z",
+        "htmlUrl": "https://github.com/its-ash/walkie-talkie/releases/tag/v1.0.6",
+        "apkName": "walkie-talkie.apk",
+        "apkUrl": "https://github.com/its-ash/walkie-talkie/releases/download/v1.0.6/walkie-talkie.apk",
+        "apkSize": 18971091,
+        "apkSha256": "706119ff7e482c364c688888b9bfa095ee049e3d55616eb7c1d550fe17ac9127",
+        "sha256Url": "https://github.com/its-ash/walkie-talkie/releases/download/v1.0.6/walkie-talkie.apk.sha256"
       }
     },
     {
