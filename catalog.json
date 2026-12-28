@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-28T07:53:38Z",
+  "fetchedAt": "2026-12-28T07:57:08Z",
   "apps": [
     {
-      "repo": "almanac",
+      "repo": "panchang",
       "branch": "main",
-      "htmlUrl": "https://github.com/its-ash/almanac",
+      "htmlUrl": "https://github.com/its-ash/panchang",
       "stars": 0,
       "manifest": {
         "id": "almanac",
@@ -23,12 +23,12 @@
         "tag": "v1.0.8",
         "notes": "**Full Changelog**: https://github.com/its-ash/almanac/compare/v1.0.7...v1.0.8",
         "publishedAt": "2026-12-27T16:34:05Z",
-        "htmlUrl": "https://github.com/its-ash/almanac/releases/tag/v1.0.8",
+        "htmlUrl": "https://github.com/its-ash/panchang/releases/tag/v1.0.8",
         "apkName": "almanac.apk",
-        "apkUrl": "https://github.com/its-ash/almanac/releases/download/v1.0.8/almanac.apk",
+        "apkUrl": "https://github.com/its-ash/panchang/releases/download/v1.0.8/almanac.apk",
         "apkSize": 20383753,
         "apkSha256": "976c90b7a93945d8c02a2b5abd0174fee191c41f4bcdce9fce00c61fdd6fa3ad",
-        "sha256Url": "https://github.com/its-ash/almanac/releases/download/v1.0.8/almanac.apk.sha256"
+        "sha256Url": "https://github.com/its-ash/panchang/releases/download/v1.0.8/almanac.apk.sha256"
       }
     },
     {
@@ -467,35 +467,6 @@
       }
     },
     {
-      "repo": "udhaar",
-      "branch": "main",
-      "htmlUrl": "https://github.com/its-ash/udhaar",
-      "stars": 0,
-      "manifest": {
-        "id": "ledger",
-        "name": "Ledger",
-        "package": "com.itsash.udhaar",
-        "tagline": "Keep track of who owes you and whom you owe. Send a polite UPI reminder in one tap.",
-        "description": "Ledger is a simple lending ledger for money you give to or get from friends, family and colleagues. Add people, note what you gave or got with an amount, a note and a date, and see each person's balance and your totals at a glance. Set a due date to get a notification on the day. Send a polite reminder through WhatsApp or any app, with a UPI payment link that has your own UPI ID and the amount. When you owe someone whose UPI ID you saved, pay them with one tap. Settle up clears a balance, and you can export everything as a CSV file. It works fully offline and everything stays on your phone.",
-        "category": "Finance",
-        "icon": "assets/icon/logo-1024.png",
-        "homepage": "https://ledger.itsash.in/",
-        "screenshots": [],
-        "listed": true
-      },
-      "release": {
-        "tag": "v1.0.4",
-        "notes": "**Full Changelog**: https://github.com/its-ash/ledger/compare/v1.0.3...v1.0.4",
-        "publishedAt": "2026-12-27T17:07:35Z",
-        "htmlUrl": "https://github.com/its-ash/udhaar/releases/tag/v1.0.4",
-        "apkName": "ledger.apk",
-        "apkUrl": "https://github.com/its-ash/udhaar/releases/download/v1.0.4/ledger.apk",
-        "apkSize": 20137422,
-        "apkSha256": "c2dc556c9cfb2b68345cda4f76f2abdbba26b22a37f3347f01e3ad471876985e",
-        "sha256Url": "https://github.com/its-ash/udhaar/releases/download/v1.0.4/ledger.apk.sha256"
-      }
-    },
-    {
       "repo": "lunar",
       "branch": "main",
       "htmlUrl": "https://github.com/its-ash/lunar",
@@ -928,6 +899,35 @@
         "apkSize": 20109331,
         "apkSha256": "64ce601978dea52e2fb3586278fe1f4388032e04977cb7fb92df9e94e95c6cb6",
         "sha256Url": "https://github.com/its-ash/tools/releases/download/v1.0.8/tools.apk.sha256"
+      }
+    },
+    {
+      "repo": "udhaar",
+      "branch": "main",
+      "htmlUrl": "https://github.com/its-ash/udhaar",
+      "stars": 0,
+      "manifest": {
+        "id": "udhaar",
+        "name": "Udhaar",
+        "package": "com.itsash.udhaar",
+        "tagline": "Keep track of who owes you and whom you owe. Send a polite UPI reminder in one tap.",
+        "description": "Udhaar is a simple lending ledger for money you give to or get from friends, family and colleagues. Add people, note what you gave or got with an amount, a note and a date, and see each person's balance and your totals at a glance. Set a due date to get a notification on the day. Send a polite reminder through WhatsApp or any app, with a UPI payment link that has your own UPI ID and the amount. When you owe someone whose UPI ID you saved, pay them with one tap. Settle up clears a balance, and you can export everything as a CSV file. It works fully offline and everything stays on your phone.",
+        "category": "Finance",
+        "icon": "assets/icon/logo-1024.png",
+        "homepage": "https://udhaar.itsash.in/",
+        "screenshots": [],
+        "listed": true
+      },
+      "release": {
+        "tag": "v1.0.5",
+        "notes": "**Full Changelog**: https://github.com/its-ash/udhaar/compare/v1.0.4...v1.0.5",
+        "publishedAt": "2026-12-28T07:56:52Z",
+        "htmlUrl": "https://github.com/its-ash/udhaar/releases/tag/v1.0.5",
+        "apkName": "udhaar.apk",
+        "apkUrl": "https://github.com/its-ash/udhaar/releases/download/v1.0.5/udhaar.apk",
+        "apkSize": 20137418,
+        "apkSha256": "3fa333238c899fa33b22990ff888e57ad9a05e220c266fd2f49ddaf9cab0bd34",
+        "sha256Url": "https://github.com/its-ash/udhaar/releases/download/v1.0.5/udhaar.apk.sha256"
       }
     },
     {
