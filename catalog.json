@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-28T06:45:12Z",
+  "fetchedAt": "2026-12-28T06:53:15Z",
   "apps": [
     {
       "repo": "almanac",
@@ -87,6 +87,35 @@
         "apkSize": 19405163,
         "apkSha256": "9aa9829a76de574220f25c8a2feb32c603c28234b588d269c579bde3e14b72bf",
         "sha256Url": "https://github.com/its-ash/bastion/releases/download/v1.0.6/bastion.apk.sha256"
+      }
+    },
+    {
+      "repo": "card-wallet",
+      "branch": "main",
+      "htmlUrl": "https://github.com/its-ash/card-wallet",
+      "stars": 0,
+      "manifest": {
+        "id": "card-wallet",
+        "name": "Card Wallet",
+        "package": "com.itsash.card",
+        "tagline": "Offline encrypted wallet for credit cards, Aadhaar, and PAN with on-device OCR & 111 bank cards.",
+        "description": "Card Wallet is an offline, fingerprint-locked Android wallet for your credit cards, debit cards, Aadhaar, and PAN cards. Scan any card with your camera to auto-read the number, expiry, holder name, and official bank card image on-device, confirm before saving, and keep encrypted front and back photos inside the app. Scroll effortlessly through all your cards in a 3D cylindrical vertical roll with an A–Z alphabet rail or Card Wallet stack view, search instantly, copy numbers with sensitive clipboard auto-clear, and back up with passphrase-encrypted .cardvault files. No account, no cloud, no tracking.",
+        "category": "Security",
+        "icon": "assets/icon/logo-1024.png",
+        "homepage": "https://card-wallet.itsash.in/",
+        "screenshots": [],
+        "listed": true
+      },
+      "release": {
+        "tag": "v1.0.4",
+        "notes": "**Full Changelog**: https://github.com/its-ash/card-wallet/compare/v1.0.3...v1.0.4",
+        "publishedAt": "2026-12-28T06:52:58Z",
+        "htmlUrl": "https://github.com/its-ash/card-wallet/releases/tag/v1.0.4",
+        "apkName": "card-wallet.apk",
+        "apkUrl": "https://github.com/its-ash/card-wallet/releases/download/v1.0.4/card-wallet.apk",
+        "apkSize": 60875809,
+        "apkSha256": "93a2979f33a16b2714c0f2ce0ed5507ca24dcbebad87d3c856a998c8a02b1c8b",
+        "sha256Url": "https://github.com/its-ash/card-wallet/releases/download/v1.0.4/card-wallet.apk.sha256"
       }
     },
     {
@@ -1102,35 +1131,6 @@
         "apkSize": 18625779,
         "apkSha256": "6e4671ac63a065fed43b8c2f3893cf00d64d92f68d12aa6ff8af4f2e72fc3023",
         "sha256Url": "https://github.com/its-ash/velocity/releases/download/v1.0.6/velocity.apk.sha256"
-      }
-    },
-    {
-      "repo": "wallet",
-      "branch": "main",
-      "htmlUrl": "https://github.com/its-ash/wallet",
-      "stars": 0,
-      "manifest": {
-        "id": "wallet",
-        "name": "Wallet",
-        "package": "com.itsash.card",
-        "tagline": "Offline encrypted wallet for credit cards, Aadhaar, and PAN with on-device OCR & 111 bank cards.",
-        "description": "Wallet is an offline, fingerprint-locked Android wallet for your credit cards, debit cards, Aadhaar, and PAN cards. Scan any card with your camera to auto-read the number, expiry, holder name, and official bank card image on-device, confirm before saving, and keep encrypted front and back photos inside the app. Scroll effortlessly through all your cards in a 3D cylindrical vertical roll with an A–Z alphabet rail or Wallet stack view, search instantly, copy numbers with sensitive clipboard auto-clear, and back up with passphrase-encrypted .cardvault files. No account, no cloud, no tracking.",
-        "category": "Security",
-        "icon": "assets/icon/logo-1024.png",
-        "homepage": "https://wallet.itsash.in/",
-        "screenshots": [],
-        "listed": true
-      },
-      "release": {
-        "tag": "v1.0.3",
-        "notes": "**Full Changelog**: https://github.com/its-ash/wallet/compare/v1.0.2...v1.0.3",
-        "publishedAt": "2026-12-27T17:14:08Z",
-        "htmlUrl": "https://github.com/its-ash/wallet/releases/tag/v1.0.3",
-        "apkName": "wallet.apk",
-        "apkUrl": "https://github.com/its-ash/wallet/releases/download/v1.0.3/wallet.apk",
-        "apkSize": 60744609,
-        "apkSha256": "447869eb69e881e66bf04427101ccb7897fc5855b4fbf9f30d63d4f2913d30c1",
-        "sha256Url": "https://github.com/its-ash/wallet/releases/download/v1.0.3/wallet.apk.sha256"
       }
     },
     {
