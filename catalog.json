@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-28T08:38:07Z",
+  "fetchedAt": "2026-12-28T08:46:05Z",
   "apps": [
     {
       "repo": "ad-blocker",
@@ -232,6 +232,35 @@
         "apkSize": 18625779,
         "apkSha256": "cb158d92d407814a908e1e7bd821c002315f3ee3267c5534567125cc2eea0978",
         "sha256Url": "https://github.com/its-ash/dash/releases/download/v1.0.7/dash.apk.sha256"
+      }
+    },
+    {
+      "repo": "device-test",
+      "branch": "main",
+      "htmlUrl": "https://github.com/its-ash/device-test",
+      "stars": 0,
+      "manifest": {
+        "id": "device-test",
+        "name": "Device Test",
+        "package": "com.itsash.probe",
+        "tagline": "Complete mobile hardware and sensor diagnostic suite with guided Pass/Fail tests.",
+        "description": "Device Test tests every sensor and hardware subsystem on your Android phone with a clean guided checklist: dead pixels, full-screen touch grid, multi-touch, stereo speakers, call earpiece, live microphone dBFS, vibration motor, LED flashlight, volume keys, accelerometer, gyroscope, magnetometer, proximity, ambient light, barometer, Camera2 modules, battery health, NFC, GPS and Widevine L1 DRM.",
+        "category": "Tools",
+        "icon": "assets/icon/logo-1024.png",
+        "homepage": "https://device-test.itsash.in/",
+        "screenshots": [],
+        "listed": true
+      },
+      "release": {
+        "tag": "v1.0.2",
+        "notes": "**Full Changelog**: https://github.com/its-ash/device-test/compare/v1.0.1...v1.0.2",
+        "publishedAt": "2026-12-28T08:41:32Z",
+        "htmlUrl": "https://github.com/its-ash/device-test/releases/tag/v1.0.2",
+        "apkName": "device-test.apk",
+        "apkUrl": "https://github.com/its-ash/device-test/releases/download/v1.0.2/device-test.apk",
+        "apkSize": 18275199,
+        "apkSha256": "88349a88fd4367e177a52824f421fc1dbdd80361fb4a719915a13d121033ab49",
+        "sha256Url": "https://github.com/its-ash/device-test/releases/download/v1.0.2/device-test.apk.sha256"
       }
     },
     {
@@ -670,35 +699,6 @@
       }
     },
     {
-      "repo": "device-test",
-      "branch": "main",
-      "htmlUrl": "https://github.com/its-ash/device-test",
-      "stars": 0,
-      "manifest": {
-        "id": "probe",
-        "name": "Probe",
-        "package": "com.itsash.probe",
-        "tagline": "Complete mobile hardware and sensor diagnostic suite with guided Pass/Fail tests.",
-        "description": "Probe tests every sensor and hardware subsystem on your Android phone with a clean guided checklist: dead pixels, full-screen touch grid, multi-touch, stereo speakers, call earpiece, live microphone dBFS, vibration motor, LED flashlight, volume keys, accelerometer, gyroscope, magnetometer, proximity, ambient light, barometer, Camera2 modules, battery health, NFC, GPS and Widevine L1 DRM.",
-        "category": "Tools",
-        "icon": "assets/icon/logo-1024.png",
-        "homepage": "https://probe.itsash.in/",
-        "screenshots": [],
-        "listed": true
-      },
-      "release": {
-        "tag": "v1.0.1",
-        "notes": "**Full Changelog**: https://github.com/its-ash/probe/commits/v1.0.1",
-        "publishedAt": "2026-12-27T16:50:59Z",
-        "htmlUrl": "https://github.com/its-ash/device-test/releases/tag/v1.0.1",
-        "apkName": "probe.apk",
-        "apkUrl": "https://github.com/its-ash/device-test/releases/download/v1.0.1/probe.apk",
-        "apkSize": 18276959,
-        "apkSha256": "420da56a48969404e118fc395daca7ac4722583b94058d54eeb168619ff305e2",
-        "sha256Url": "https://github.com/its-ash/device-test/releases/download/v1.0.1/probe.apk.sha256"
-      }
-    },
-    {
       "repo": "radar",
       "branch": "main",
       "htmlUrl": "https://github.com/its-ash/radar",
@@ -783,35 +783,6 @@
         "apkSize": 54169820,
         "apkSha256": "64f6f5e4a893afc048328abd54fa388fccbb93ca1356682f925c6596311b2c2e",
         "sha256Url": "https://github.com/its-ash/scanner/releases/download/v1.0.13/scanner.apk.sha256"
-      }
-    },
-    {
-      "repo": "scribe",
-      "branch": "main",
-      "htmlUrl": "https://github.com/its-ash/scribe",
-      "stars": 0,
-      "manifest": {
-        "id": "scribe",
-        "name": "Scribe",
-        "package": "com.itsash.bolo",
-        "tagline": "Speak and it becomes searchable text. Voice notes in English and Hindi, on your phone.",
-        "description": "Scribe turns your voice into notes you can search. Tap the big button and talk: your words appear as text while you speak, using the speech recognizer on your phone, offline when a speech pack is installed. It keeps listening through pauses, so you can dictate a long note. Pick English (India), Hindi or your device language. Where the phone allows it, Scribe also keeps the audio so you can play it back. Search across every transcript, edit mistakes, pin important notes, and share the text or the audio. No account, nothing uploaded.",
-        "category": "Productivity",
-        "icon": "assets/icon/logo-1024.png",
-        "homepage": "https://scribe.itsash.in/",
-        "screenshots": [],
-        "listed": true
-      },
-      "release": {
-        "tag": "v1.0.4",
-        "notes": "**Full Changelog**: https://github.com/its-ash/scribe/compare/v1.0.3...v1.0.4",
-        "publishedAt": "2026-12-27T16:56:44Z",
-        "htmlUrl": "https://github.com/its-ash/scribe/releases/tag/v1.0.4",
-        "apkName": "scribe.apk",
-        "apkUrl": "https://github.com/its-ash/scribe/releases/download/v1.0.4/scribe.apk",
-        "apkSize": 19565927,
-        "apkSha256": "e26b0f57432cd0e67bbd9ae82d0e90f572e8c9e9046c5350957601bfa26822e2",
-        "sha256Url": "https://github.com/its-ash/scribe/releases/download/v1.0.4/scribe.apk.sha256"
       }
     },
     {
@@ -957,6 +928,35 @@
         "apkSize": 20509497,
         "apkSha256": "4b5553707cfdb12e063a280b2c89a4b4b9be82ad8b8a3397248780344e18a740",
         "sha256Url": "https://github.com/its-ash/vault/releases/download/v1.0.7/vault.apk.sha256"
+      }
+    },
+    {
+      "repo": "voice-notes",
+      "branch": "main",
+      "htmlUrl": "https://github.com/its-ash/voice-notes",
+      "stars": 0,
+      "manifest": {
+        "id": "voice-notes",
+        "name": "Voice Notes",
+        "package": "com.itsash.bolo",
+        "tagline": "Speak and it becomes searchable text. Voice notes in English and Hindi, on your phone.",
+        "description": "Voice Notes turns your voice into notes you can search. Tap the big button and talk: your words appear as text while you speak, using the speech recognizer on your phone, offline when a speech pack is installed. It keeps listening through pauses, so you can dictate a long note. Pick English (India), Hindi or your device language. Where the phone allows it, Voice Notes also keeps the audio so you can play it back. Search across every transcript, edit mistakes, pin important notes, and share the text or the audio. No account, nothing uploaded.",
+        "category": "Productivity",
+        "icon": "assets/icon/logo-1024.png",
+        "homepage": "https://voice-notes.itsash.in/",
+        "screenshots": [],
+        "listed": true
+      },
+      "release": {
+        "tag": "v1.0.5",
+        "notes": "**Full Changelog**: https://github.com/its-ash/voice-notes/compare/v1.0.4...v1.0.5",
+        "publishedAt": "2026-12-28T08:45:45Z",
+        "htmlUrl": "https://github.com/its-ash/voice-notes/releases/tag/v1.0.5",
+        "apkName": "voice-notes.apk",
+        "apkUrl": "https://github.com/its-ash/voice-notes/releases/download/v1.0.5/voice-notes.apk",
+        "apkSize": 19565947,
+        "apkSha256": "f9eff3ad3bdebb035acd5c38252fe7485c2eff830e80ce3140269e559d36ce20",
+        "sha256Url": "https://github.com/its-ash/voice-notes/releases/download/v1.0.5/voice-notes.apk.sha256"
       }
     },
     {
