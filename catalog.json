@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-28T08:11:58Z",
+  "fetchedAt": "2026-12-28T08:20:21Z",
   "apps": [
     {
       "repo": "anti-stalker",
@@ -261,6 +261,35 @@
         "apkSize": 21712729,
         "apkSha256": "f35d3a4c58a2959a5255270c1033a207d9d239c06de5aaed9e0600b203686f29",
         "sha256Url": "https://github.com/its-ash/downloader/releases/download/v1.0.12/downloader.apk.sha256"
+      }
+    },
+    {
+      "repo": "file-share",
+      "branch": "main",
+      "htmlUrl": "https://github.com/its-ash/file-share",
+      "stars": 0,
+      "manifest": {
+        "id": "file-share",
+        "name": "File Share",
+        "package": "com.itsash.filedrop",
+        "tagline": "Send files to nearby phones without the internet.",
+        "description": "File Share moves files straight between nearby Android devices over Wi-Fi. Devices on the same network find each other by themselves; with no network, File Share sets up a direct Wi-Fi Direct link. Transfers stream from disk, resume if interrupted and are checked with SHA-256. No cloud, no account.",
+        "category": "Tools",
+        "icon": "flutter/assets/icon/logo-1024.png",
+        "homepage": "https://file-share.itsash.in/",
+        "screenshots": [],
+        "listed": true
+      },
+      "release": {
+        "tag": "v0.1.10",
+        "notes": "**Full Changelog**: https://github.com/its-ash/file-share/compare/v0.1.9...v0.1.10",
+        "publishedAt": "2026-12-28T08:19:59Z",
+        "htmlUrl": "https://github.com/its-ash/file-share/releases/tag/v0.1.10",
+        "apkName": "file-share.apk",
+        "apkUrl": "https://github.com/its-ash/file-share/releases/download/v0.1.10/file-share.apk",
+        "apkSize": 47260038,
+        "apkSha256": "176214908de09dac81fbd862391c7c822f458a9af31cb6a18a9a955b2cc3f123",
+        "sha256Url": "https://github.com/its-ash/file-share/releases/download/v0.1.10/file-share.apk.sha256"
       }
     },
     {
@@ -728,9 +757,9 @@
       }
     },
     {
-      "repo": "salvage",
+      "repo": "file-recovery",
       "branch": "main",
-      "htmlUrl": "https://github.com/its-ash/salvage",
+      "htmlUrl": "https://github.com/its-ash/file-recovery",
       "stars": 0,
       "manifest": {
         "id": "salvage",
@@ -748,12 +777,12 @@
         "tag": "v1.0.10",
         "notes": "**Full Changelog**: https://github.com/its-ash/salvage/compare/v1.0.9...v1.0.10",
         "publishedAt": "2026-12-27T17:52:28Z",
-        "htmlUrl": "https://github.com/its-ash/salvage/releases/tag/v1.0.10",
+        "htmlUrl": "https://github.com/its-ash/file-recovery/releases/tag/v1.0.10",
         "apkName": "salvage.apk",
-        "apkUrl": "https://github.com/its-ash/salvage/releases/download/v1.0.10/salvage.apk",
+        "apkUrl": "https://github.com/its-ash/file-recovery/releases/download/v1.0.10/salvage.apk",
         "apkSize": 63396144,
         "apkSha256": "4748b303277881e4ac0bea57fdb451ea349fb647e7da6b3aca10966ed0b23bd8",
-        "sha256Url": "https://github.com/its-ash/salvage/releases/download/v1.0.10/salvage.apk.sha256"
+        "sha256Url": "https://github.com/its-ash/file-recovery/releases/download/v1.0.10/salvage.apk.sha256"
       }
     },
     {
