@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-28T06:38:36Z",
+  "fetchedAt": "2026-12-28T06:45:12Z",
   "apps": [
     {
       "repo": "almanac",
@@ -87,6 +87,35 @@
         "apkSize": 19405163,
         "apkSha256": "9aa9829a76de574220f25c8a2feb32c603c28234b588d269c579bde3e14b72bf",
         "sha256Url": "https://github.com/its-ash/bastion/releases/download/v1.0.6/bastion.apk.sha256"
+      }
+    },
+    {
+      "repo": "phone-cleaner",
+      "branch": "main",
+      "htmlUrl": "https://github.com/its-ash/phone-cleaner",
+      "stars": 0,
+      "manifest": {
+        "id": "phone-cleaner",
+        "name": "Cleaner",
+        "package": "com.itsash.sift",
+        "tagline": "All-in-one UFS storage optimizer, gallery photo cleaner, SMS inbox cleaner and RAM monitor.",
+        "description": "Cleaner combines UFS flash storage care, gallery decluttering, SMS inbox bulk cleanup and live RAM/zRAM monitoring in one fast offline app. Compact system caches for FTL over-provisioning headroom, clean leftover APKs and duplicate files, benchmark 4K random IOPS, remove duplicate/blurry photos and oversized videos, and sort or bulk-delete junk SMS categories. Everything stays 100% on your phone.",
+        "category": "Tools",
+        "icon": "assets/icon/logo-1024.png",
+        "homepage": "https://phone-cleaner.itsash.in/",
+        "screenshots": [],
+        "listed": true
+      },
+      "release": {
+        "tag": "v1.0.9",
+        "notes": "**Full Changelog**: https://github.com/its-ash/phone-cleaner/compare/v1.0.8...v1.0.9",
+        "publishedAt": "2026-12-28T06:44:53Z",
+        "htmlUrl": "https://github.com/its-ash/phone-cleaner/releases/tag/v1.0.9",
+        "apkName": "phone-cleaner.apk",
+        "apkUrl": "https://github.com/its-ash/phone-cleaner/releases/download/v1.0.9/phone-cleaner.apk",
+        "apkSize": 19059595,
+        "apkSha256": "4906648bad5568e8486afc3cb5309442614c0d623bb763c93a18113af9588557",
+        "sha256Url": "https://github.com/its-ash/phone-cleaner/releases/download/v1.0.9/phone-cleaner.apk.sha256"
       }
     },
     {
@@ -960,64 +989,6 @@
       }
     },
     {
-      "repo": "spruce",
-      "branch": "main",
-      "htmlUrl": "https://github.com/its-ash/spruce",
-      "stars": 0,
-      "manifest": {
-        "id": "spruce",
-        "name": "Spruce",
-        "package": "com.itsash.tidy",
-        "tagline": "Clean your gallery: duplicates, similar shots, blurry photos, screenshots and big videos.",
-        "description": "Spruce scans your photos and videos on the phone and groups the clutter: exact duplicates, similar burst shots (it keeps the best one), blurry photos, screenshots, WhatsApp and Telegram media, large videos and old downloads. Review each group, pick what to remove and delete it in one step, or move it to the trash. Everything is analysed on your phone and nothing is uploaded.",
-        "category": "Tools",
-        "icon": "assets/icon/logo-1024.png",
-        "homepage": "https://spruce.itsash.in/",
-        "screenshots": [],
-        "listed": true
-      },
-      "release": {
-        "tag": "v1.0.7",
-        "notes": "**Full Changelog**: https://github.com/its-ash/spruce/compare/v1.0.6...v1.0.7",
-        "publishedAt": "2026-12-27T18:05:33Z",
-        "htmlUrl": "https://github.com/its-ash/spruce/releases/tag/v1.0.7",
-        "apkName": "spruce.apk",
-        "apkUrl": "https://github.com/its-ash/spruce/releases/download/v1.0.7/spruce.apk",
-        "apkSize": 18646643,
-        "apkSha256": "b7e16f57908106549b8cc876c6bbffb811a40262c082b294c72bb4b03da25458",
-        "sha256Url": "https://github.com/its-ash/spruce/releases/download/v1.0.7/spruce.apk.sha256"
-      }
-    },
-    {
-      "repo": "sweep",
-      "branch": "main",
-      "htmlUrl": "https://github.com/its-ash/sweep",
-      "stars": 0,
-      "manifest": {
-        "id": "sweep",
-        "name": "Sweep",
-        "package": "com.itsash.sift",
-        "tagline": "Sort your SMS inbox into categories and delete them in bulk.",
-        "description": "Sweep sorts your SMS inbox into OTPs, bank and payments, orders and deliveries, promotions, alerts and personal messages. Delete a whole category, pick single messages, or select everything and clear it in one go. Sorting happens on your phone and your messages never leave it.",
-        "category": "Utilities",
-        "icon": "assets/icon/logo-1024.png",
-        "homepage": "https://sweep.itsash.in/",
-        "screenshots": [],
-        "listed": true
-      },
-      "release": {
-        "tag": "v1.0.8",
-        "notes": "**Full Changelog**: https://github.com/its-ash/sweep/compare/v1.0.7...v1.0.8",
-        "publishedAt": "2026-12-27T18:00:32Z",
-        "htmlUrl": "https://github.com/its-ash/sweep/releases/tag/v1.0.8",
-        "apkName": "sweep.apk",
-        "apkUrl": "https://github.com/its-ash/sweep/releases/download/v1.0.8/sweep.apk",
-        "apkSize": 18375103,
-        "apkSha256": "01d4e6bda0fc4fe5d5bf4ddcf6c9dece81e45b2f5d1ac35a382025d30a48e61f",
-        "sha256Url": "https://github.com/its-ash/sweep/releases/download/v1.0.8/sweep.apk.sha256"
-      }
-    },
-    {
       "repo": "tremor",
       "branch": "main",
       "htmlUrl": "https://github.com/its-ash/tremor",
@@ -1073,35 +1044,6 @@
         "apkSize": 20872859,
         "apkSha256": "03d51c144251d3d03548e915f57796e2dcec7ac42d29e389b7a5b44fea6593f7",
         "sha256Url": "https://github.com/its-ash/triage/releases/download/v1.0.2/triage.apk.sha256"
-      }
-    },
-    {
-      "repo": "trim",
-      "branch": "main",
-      "htmlUrl": "https://github.com/its-ash/trim",
-      "stars": 0,
-      "manifest": {
-        "id": "trim",
-        "name": "Trim",
-        "package": "com.itsash.trim",
-        "tagline": "UFS flash storage optimizer, cache compactor, duplicate cleaner, 4K IOPS benchmark and RAM monitor.",
-        "description": "Trim keeps your phone's UFS storage fast without burning flash write life. It monitors FTL over-provisioning headroom, triggers system-wide cache eviction, cleans leftover APK packages, duplicate downloads, empty directories and temp caches, benchmarks real hardware-synced sequential and 4K random IOPS, and shows live RAM and zRAM swap pressure.",
-        "category": "Tools",
-        "icon": "assets/icon/logo-1024.png",
-        "homepage": "https://trim.itsash.in/",
-        "screenshots": [],
-        "listed": true
-      },
-      "release": {
-        "tag": "v1.0.1",
-        "notes": "**Full Changelog**: https://github.com/its-ash/trim/commits/v1.0.1",
-        "publishedAt": "2026-12-27T16:45:36Z",
-        "htmlUrl": "https://github.com/its-ash/trim/releases/tag/v1.0.1",
-        "apkName": "trim.apk",
-        "apkUrl": "https://github.com/its-ash/trim/releases/download/v1.0.1/trim.apk",
-        "apkSize": 18462635,
-        "apkSha256": "d772cb20036b19f12c35fe4ddcfda8b29459f34741dfd0a9ba4b3bc86f8f885f",
-        "sha256Url": "https://github.com/its-ash/trim/releases/download/v1.0.1/trim.apk.sha256"
       }
     },
     {
