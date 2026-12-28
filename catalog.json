@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-28T08:54:36Z",
+  "fetchedAt": "2026-12-28T09:00:27Z",
   "apps": [
     {
       "repo": "ad-blocker",
@@ -467,35 +467,6 @@
       }
     },
     {
-      "repo": "moon-finder",
-      "branch": "main",
-      "htmlUrl": "https://github.com/its-ash/moon-finder",
-      "stars": 0,
-      "manifest": {
-        "id": "lunar",
-        "name": "Lunar",
-        "package": "com.itsash.moon_locator",
-        "tagline": "Point your phone at the sky and find the moon. Slide through time to see when you can see it.",
-        "description": "Lunar shows where the moon is on your live camera view, from your GPS position and the time. When the moon is off screen, an arrow and a compass strip tell you which way to turn. Move the time slider from 12 hours back to 48 hours ahead, or pick any date, to see the moon's height over the day and night, moonrise, moonset and the best time to look. A realistic moon image shows the phase, percent lit and distance. All calculations run on the phone.",
-        "category": "Tools",
-        "icon": "assets/icon/logo-1024.png",
-        "homepage": "https://lunar.itsash.in/",
-        "screenshots": [],
-        "listed": true
-      },
-      "release": {
-        "tag": "v1.0.6",
-        "notes": "**Full Changelog**: https://github.com/its-ash/lunar/compare/v1.0.5...v1.0.6",
-        "publishedAt": "2026-12-27T17:43:56Z",
-        "htmlUrl": "https://github.com/its-ash/moon-finder/releases/tag/v1.0.6",
-        "apkName": "lunar.apk",
-        "apkUrl": "https://github.com/its-ash/moon-finder/releases/download/v1.0.6/lunar.apk",
-        "apkSize": 20795738,
-        "apkSha256": "1ddf80e9cc807f62916d42aa8d0a7f251ca90a38670bdf6e44c73c7c73fb03ed",
-        "sha256Url": "https://github.com/its-ash/moon-finder/releases/download/v1.0.6/lunar.apk.sha256"
-      }
-    },
-    {
       "repo": "milestone",
       "branch": "main",
       "htmlUrl": "https://github.com/its-ash/milestone",
@@ -522,6 +493,35 @@
         "apkSize": 19578243,
         "apkSha256": "021440b7c19f419ff1d55a935cdd57015fe6a723a9ffc3799953f88c1b937e5d",
         "sha256Url": "https://github.com/its-ash/milestone/releases/download/v1.0.4/milestone.apk.sha256"
+      }
+    },
+    {
+      "repo": "moon-finder",
+      "branch": "main",
+      "htmlUrl": "https://github.com/its-ash/moon-finder",
+      "stars": 0,
+      "manifest": {
+        "id": "moon-finder",
+        "name": "Moon Finder",
+        "package": "com.itsash.moon_locator",
+        "tagline": "Point your phone at the sky and find the moon. Slide through time to see when you can see it.",
+        "description": "Moon Finder shows where the moon is on your live camera view, from your GPS position and the time. When the moon is off screen, an arrow and a compass strip tell you which way to turn. Move the time slider from 12 hours back to 48 hours ahead, or pick any date, to see the moon's height over the day and night, moonrise, moonset and the best time to look. A realistic moon image shows the phase, percent lit and distance. All calculations run on the phone.",
+        "category": "Tools",
+        "icon": "assets/icon/logo-1024.png",
+        "homepage": "https://moon-finder.itsash.in/",
+        "screenshots": [],
+        "listed": true
+      },
+      "release": {
+        "tag": "v1.0.7",
+        "notes": "**Full Changelog**: https://github.com/its-ash/moon-finder/compare/v1.0.6...v1.0.7",
+        "publishedAt": "2026-12-28T09:00:01Z",
+        "htmlUrl": "https://github.com/its-ash/moon-finder/releases/tag/v1.0.7",
+        "apkName": "moon-finder.apk",
+        "apkUrl": "https://github.com/its-ash/moon-finder/releases/download/v1.0.7/moon-finder.apk",
+        "apkSize": 20795750,
+        "apkSha256": "77566ca255ff262981506fec233f2743891fbaa9ecbbd18ffb03fa527d27cc2a",
+        "sha256Url": "https://github.com/its-ash/moon-finder/releases/download/v1.0.7/moon-finder.apk.sha256"
       }
     },
     {
