@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-28T08:46:05Z",
+  "fetchedAt": "2026-12-28T08:50:15Z",
   "apps": [
     {
       "repo": "ad-blocker",
@@ -409,9 +409,9 @@
       }
     },
     {
-      "repo": "intercom",
+      "repo": "walkie-talkie",
       "branch": "main",
-      "htmlUrl": "https://github.com/its-ash/intercom",
+      "htmlUrl": "https://github.com/its-ash/walkie-talkie",
       "stars": 1,
       "manifest": {
         "id": "intercom",
@@ -429,12 +429,12 @@
         "tag": "v1.0.5",
         "notes": "**Full Changelog**: https://github.com/its-ash/intercom/compare/v1.0.4...v1.0.5",
         "publishedAt": "2026-12-27T18:04:02Z",
-        "htmlUrl": "https://github.com/its-ash/intercom/releases/tag/v1.0.5",
+        "htmlUrl": "https://github.com/its-ash/walkie-talkie/releases/tag/v1.0.5",
         "apkName": "intercom.apk",
-        "apkUrl": "https://github.com/its-ash/intercom/releases/download/v1.0.5/intercom.apk",
+        "apkUrl": "https://github.com/its-ash/walkie-talkie/releases/download/v1.0.5/intercom.apk",
         "apkSize": 18971091,
         "apkSha256": "4dbbed4f607d3654b9d8007b7259948d12cbba21cb550de50557a94cc259d4c7",
-        "sha256Url": "https://github.com/its-ash/intercom/releases/download/v1.0.5/intercom.apk.sha256"
+        "sha256Url": "https://github.com/its-ash/walkie-talkie/releases/download/v1.0.5/intercom.apk.sha256"
       }
     },
     {
@@ -670,35 +670,6 @@
       }
     },
     {
-      "repo": "pitch",
-      "branch": "main",
-      "htmlUrl": "https://github.com/its-ash/pitch",
-      "stars": 1,
-      "manifest": {
-        "id": "pitch",
-        "name": "Pitch",
-        "package": "com.itsash.sruti",
-        "tagline": "Guitar and Indian classical tuner with a tanpura drone. Works offline.",
-        "description": "Pitch is an instrument tuner and sruti box. Tune a guitar, bass or ukulele in many tunings, read any note in chromatic mode, or sing and play against your own Sa and see the swara (Sa Re Ga Ma Pa Dha Ni, komal and tivra, mandra and taar) with the deviation in cents. A synthesized tanpura drone plays Pa, Ma or Ni with Sa, or a steady sruti, tuned to your Sa. Everything runs on your phone, with no ads and no tracking.",
-        "category": "Tools",
-        "icon": "assets/icon/logo-1024.png",
-        "homepage": "https://pitch.itsash.in/",
-        "screenshots": [],
-        "listed": true
-      },
-      "release": {
-        "tag": "v1.0.5",
-        "notes": "**Full Changelog**: https://github.com/its-ash/pitch/compare/v1.0.4...v1.0.5",
-        "publishedAt": "2026-12-27T17:05:41Z",
-        "htmlUrl": "https://github.com/its-ash/pitch/releases/tag/v1.0.5",
-        "apkName": "pitch.apk",
-        "apkUrl": "https://github.com/its-ash/pitch/releases/download/v1.0.5/pitch.apk",
-        "apkSize": 18646343,
-        "apkSha256": "b1460134b07d84146dbd784c809182fa9430919abced491d643c274fbc7a40a8",
-        "sha256Url": "https://github.com/its-ash/pitch/releases/download/v1.0.5/pitch.apk.sha256"
-      }
-    },
-    {
       "repo": "radar",
       "branch": "main",
       "htmlUrl": "https://github.com/its-ash/radar",
@@ -870,6 +841,35 @@
         "apkSize": 20109331,
         "apkSha256": "64ce601978dea52e2fb3586278fe1f4388032e04977cb7fb92df9e94e95c6cb6",
         "sha256Url": "https://github.com/its-ash/tools/releases/download/v1.0.8/tools.apk.sha256"
+      }
+    },
+    {
+      "repo": "tuner",
+      "branch": "main",
+      "htmlUrl": "https://github.com/its-ash/tuner",
+      "stars": 1,
+      "manifest": {
+        "id": "tuner",
+        "name": "Tuner",
+        "package": "com.itsash.sruti",
+        "tagline": "Guitar and Indian classical tuner with a tanpura drone. Works offline.",
+        "description": "Tuner is an instrument tuner and sruti box. Tune a guitar, bass or ukulele in many tunings, read any note in chromatic mode, or sing and play against your own Sa and see the swara (Sa Re Ga Ma Pa Dha Ni, komal and tivra, mandra and taar) with the deviation in cents. A synthesized tanpura drone plays Pa, Ma or Ni with Sa, or a steady sruti, tuned to your Sa. Everything runs on your phone, with no ads and no tracking.",
+        "category": "Tools",
+        "icon": "assets/icon/logo-1024.png",
+        "homepage": "https://tuner.itsash.in/",
+        "screenshots": [],
+        "listed": true
+      },
+      "release": {
+        "tag": "v1.0.6",
+        "notes": "**Full Changelog**: https://github.com/its-ash/tuner/compare/v1.0.5...v1.0.6",
+        "publishedAt": "2026-12-28T08:49:49Z",
+        "htmlUrl": "https://github.com/its-ash/tuner/releases/tag/v1.0.6",
+        "apkName": "tuner.apk",
+        "apkUrl": "https://github.com/its-ash/tuner/releases/download/v1.0.6/tuner.apk",
+        "apkSize": 18646343,
+        "apkSha256": "90da950cabc594b7668ab843b70d5ffe5f907e42779a2d1fb0955bd26cd6ee44",
+        "sha256Url": "https://github.com/its-ash/tuner/releases/download/v1.0.6/tuner.apk.sha256"
       }
     },
     {
