@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-28T06:53:15Z",
+  "fetchedAt": "2026-12-28T07:02:43Z",
   "apps": [
     {
       "repo": "almanac",
@@ -612,6 +612,35 @@
       }
     },
     {
+      "repo": "otp",
+      "branch": "main",
+      "htmlUrl": "https://github.com/its-ash/otp",
+      "stars": 0,
+      "manifest": {
+        "id": "otp",
+        "name": "OTP",
+        "package": "com.itsash.clipotp.clipotp",
+        "tagline": "Smart keyword OTP detector with instant auto-copy to clipboard and floating pill.",
+        "description": "OTP detects one-time verification codes in incoming SMS and notifications using smart keyword context, automatically copies the code to your clipboard (marked sensitive on Android 13+), and ignores masked bank account or card numbers such as 123xxx and XX4521. Everything runs 100% offline on your phone and history expires after 24 hours.",
+        "category": "Utilities",
+        "icon": "assets/icon/logo-1024.png",
+        "homepage": "https://otp.itsash.in/",
+        "screenshots": [],
+        "listed": true
+      },
+      "release": {
+        "tag": "v1.0.10",
+        "notes": "**Full Changelog**: https://github.com/its-ash/otp/compare/v1.0.9...v1.0.10",
+        "publishedAt": "2026-12-28T07:02:24Z",
+        "htmlUrl": "https://github.com/its-ash/otp/releases/tag/v1.0.10",
+        "apkName": "otp.apk",
+        "apkUrl": "https://github.com/its-ash/otp/releases/download/v1.0.10/otp.apk",
+        "apkSize": 19199195,
+        "apkSha256": "3b379427a60a255a3c32a18e124bef515a8123feef29ffe49424a27c23b06272",
+        "sha256Url": "https://github.com/its-ash/otp/releases/download/v1.0.10/otp.apk.sha256"
+      }
+    },
+    {
       "repo": "palmistry",
       "branch": "main",
       "htmlUrl": "https://github.com/its-ash/palmistry",
@@ -667,35 +696,6 @@
         "apkSize": 47260030,
         "apkSha256": "4df052b68cae31faa27e08ee815add00ad5d2f1dcf5cdf342a8ad0b2c1db4493",
         "sha256Url": "https://github.com/its-ash/parcel/releases/download/v0.1.9/parcel.apk.sha256"
-      }
-    },
-    {
-      "repo": "passcode",
-      "branch": "main",
-      "htmlUrl": "https://github.com/its-ash/passcode",
-      "stars": 0,
-      "manifest": {
-        "id": "passcode",
-        "name": "Passcode",
-        "package": "com.itsash.clipotp.clipotp",
-        "tagline": "One-tap copy for OTP codes from SMS and notifications.",
-        "description": "Passcode spots one-time codes in incoming SMS and notifications and shows a small floating pill so you can copy the code with one tap. Everything happens on your phone: no network calls and no telemetry. Code history is kept for 24 hours only.",
-        "category": "Utilities",
-        "icon": "assets/icon/logo-1024.png",
-        "homepage": "https://passcode.itsash.in/",
-        "screenshots": [],
-        "listed": true
-      },
-      "release": {
-        "tag": "v1.0.9",
-        "notes": "**Full Changelog**: https://github.com/its-ash/passcode/compare/v1.0.8...v1.0.9",
-        "publishedAt": "2026-12-27T17:18:58Z",
-        "htmlUrl": "https://github.com/its-ash/passcode/releases/tag/v1.0.9",
-        "apkName": "passcode.apk",
-        "apkUrl": "https://github.com/its-ash/passcode/releases/download/v1.0.9/passcode.apk",
-        "apkSize": 19198723,
-        "apkSha256": "164a5cd63084e2273cfbfa7ab7686380da7b6c167c13dc43ad3aa7cc3678eda2",
-        "sha256Url": "https://github.com/its-ash/passcode/releases/download/v1.0.9/passcode.apk.sha256"
       }
     },
     {
