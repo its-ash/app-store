@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-28T07:02:43Z",
+  "fetchedAt": "2026-12-28T07:09:59Z",
   "apps": [
     {
       "repo": "almanac",
@@ -29,6 +29,35 @@
         "apkSize": 20383753,
         "apkSha256": "976c90b7a93945d8c02a2b5abd0174fee191c41f4bcdce9fce00c61fdd6fa3ad",
         "sha256Url": "https://github.com/its-ash/almanac/releases/download/v1.0.8/almanac.apk.sha256"
+      }
+    },
+    {
+      "repo": "anti-stalker",
+      "branch": "main",
+      "htmlUrl": "https://github.com/its-ash/anti-stalker",
+      "stars": 0,
+      "manifest": {
+        "id": "anti-stalker",
+        "name": "Anti Stalker",
+        "package": "com.itsash.shadow",
+        "tagline": "Bluetooth tracker stalking alerts and 5-step hidden spy camera room detector.",
+        "description": "Anti Stalker combines Bluetooth tracker stalking protection with a guided 5-step hidden camera room sweep. Watch for unknown Apple AirTag, Find My, SmartTag, Tile, Chipolo, and Google Find My Device trackers moving with you in the background, locate nearby trackers with a hot/cold signal meter, and sweep hotel rooms or rentals for hidden spy cameras via Wi-Fi ONVIF/RTSP scanning, IR night-vision detection, lens glint reflection, magnetic field sweep, and Bluetooth inspection. Everything runs locally on your phone with no account or analytics.",
+        "category": "Safety",
+        "icon": "assets/icon/logo-1024.png",
+        "homepage": "https://anti-stalker.itsash.in/",
+        "screenshots": [],
+        "listed": true
+      },
+      "release": {
+        "tag": "v1.0.6",
+        "notes": "**Full Changelog**: https://github.com/its-ash/anti-stalker/compare/v1.0.5...v1.0.6",
+        "publishedAt": "2026-12-28T07:09:41Z",
+        "htmlUrl": "https://github.com/its-ash/anti-stalker/releases/tag/v1.0.6",
+        "apkName": "anti-stalker.apk",
+        "apkUrl": "https://github.com/its-ash/anti-stalker/releases/download/v1.0.6/anti-stalker.apk",
+        "apkSize": 19629238,
+        "apkSha256": "547df85e9de0cd5ac8379f0201a7d26831bd2ff1450458fe2ea8bc31160abf68",
+        "sha256Url": "https://github.com/its-ash/anti-stalker/releases/download/v1.0.6/anti-stalker.apk.sha256"
       }
     },
     {
@@ -351,35 +380,6 @@
       }
     },
     {
-      "repo": "glint",
-      "branch": "main",
-      "htmlUrl": "https://github.com/its-ash/glint",
-      "stars": 0,
-      "manifest": {
-        "id": "glint",
-        "name": "Glint",
-        "package": "com.itsash.snoop",
-        "tagline": "Hidden camera detector: a guided check of hotel rooms, rentals and changing rooms.",
-        "description": "Glint walks you through five quick checks for hidden cameras: a Wi-Fi network scan for IP cameras (open video ports, ONVIF, camera makers), an infrared LED finder, a lens glint finder with the torch, a magnet sweep for hidden electronics, and a Bluetooth scan. A where-to-look guide covers smoke detectors, chargers, clocks and mirrors. Glint helps you look but cannot guarantee a room is clear. Everything runs on your phone, with no ads and no tracking.",
-        "category": "Tools",
-        "icon": "assets/icon/logo-1024.png",
-        "homepage": "https://glint.itsash.in/",
-        "screenshots": [],
-        "listed": true
-      },
-      "release": {
-        "tag": "v1.0.5",
-        "notes": "**Full Changelog**: https://github.com/its-ash/glint/compare/v1.0.4...v1.0.5",
-        "publishedAt": "2026-12-27T18:02:29Z",
-        "htmlUrl": "https://github.com/its-ash/glint/releases/tag/v1.0.5",
-        "apkName": "glint.apk",
-        "apkUrl": "https://github.com/its-ash/glint/releases/download/v1.0.5/glint.apk",
-        "apkSize": 19221734,
-        "apkSha256": "14fc1243a7520d5cb0ee3ca2c6156fa6897001bcceab3387d564c3bf6d8d674c",
-        "sha256Url": "https://github.com/its-ash/glint/releases/download/v1.0.5/glint.apk.sha256"
-      }
-    },
-    {
       "repo": "hush",
       "branch": "main",
       "htmlUrl": "https://github.com/its-ash/hush",
@@ -464,35 +464,6 @@
         "apkSize": 20137422,
         "apkSha256": "c2dc556c9cfb2b68345cda4f76f2abdbba26b22a37f3347f01e3ad471876985e",
         "sha256Url": "https://github.com/its-ash/ledger/releases/download/v1.0.4/ledger.apk.sha256"
-      }
-    },
-    {
-      "repo": "lookout",
-      "branch": "main",
-      "htmlUrl": "https://github.com/its-ash/lookout",
-      "stars": 0,
-      "manifest": {
-        "id": "lookout",
-        "name": "Lookout",
-        "package": "com.itsash.shadow",
-        "tagline": "Warns when an unknown Bluetooth tracker, such as an AirTag, seems to travel with you.",
-        "description": "Lookout is an anti-stalking helper. It listens for Bluetooth item trackers (Apple AirTag and Find My accessories, Samsung SmartTag, Tile, Chipolo and Google Find My Device trackers) and warns you when the same one keeps showing up near you across time and places. Scan now lists the trackers around you and a hot/cold finder helps you locate one. Optional background protection scans quietly every few minutes and sends an alert when a tracker has been with you for about half an hour and at least two places. You can ignore your own trackers. Everything stays on your phone; no account, no analytics.",
-        "category": "Safety",
-        "icon": "assets/icon/logo-1024.png",
-        "homepage": "https://lookout.itsash.in/",
-        "screenshots": [],
-        "listed": true
-      },
-      "release": {
-        "tag": "v1.0.5",
-        "notes": "**Full Changelog**: https://github.com/its-ash/lookout/compare/v1.0.4...v1.0.5",
-        "publishedAt": "2026-12-27T17:58:06Z",
-        "htmlUrl": "https://github.com/its-ash/lookout/releases/tag/v1.0.5",
-        "apkName": "lookout.apk",
-        "apkUrl": "https://github.com/its-ash/lookout/releases/download/v1.0.5/lookout.apk",
-        "apkSize": 18256499,
-        "apkSha256": "760ef7e80c01f14fc38c795fe6a3fb5a691ede493e3bb6c59625646f6617fc66",
-        "sha256Url": "https://github.com/its-ash/lookout/releases/download/v1.0.5/lookout.apk.sha256"
       }
     },
     {
