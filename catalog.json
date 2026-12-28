@@ -1,36 +1,7 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-28T07:57:08Z",
+  "fetchedAt": "2026-12-28T08:01:20Z",
   "apps": [
-    {
-      "repo": "panchang",
-      "branch": "main",
-      "htmlUrl": "https://github.com/its-ash/panchang",
-      "stars": 0,
-      "manifest": {
-        "id": "almanac",
-        "name": "Almanac",
-        "package": "com.itsash.panchang",
-        "tagline": "Offline Hindu lunar calendar, daily panchang, muhurat, fasting dates and festival reminders.",
-        "description": "Almanac combines the daily Hindu panchang and fasting/festival calendar in one offline app: tithi with end times, nakshatra, yoga, karana, sunrise, sunset, moonrise, Rahu Kaal, Abhijit and Choghadiya muhurats, plus Ekadashi (with Hari Vasara and parana window), Pradosh, Sankashti, Purnima, Amavasya and 44 Hindu festivals with customizable evening and morning reminders and two home-screen widgets. Calculated entirely on your phone in English and Hindi.",
-        "category": "Lifestyle",
-        "icon": "assets/icon/logo-1024.png",
-        "homepage": "https://almanac.itsash.in/",
-        "screenshots": [],
-        "listed": true
-      },
-      "release": {
-        "tag": "v1.0.8",
-        "notes": "**Full Changelog**: https://github.com/its-ash/almanac/compare/v1.0.7...v1.0.8",
-        "publishedAt": "2026-12-27T16:34:05Z",
-        "htmlUrl": "https://github.com/its-ash/panchang/releases/tag/v1.0.8",
-        "apkName": "almanac.apk",
-        "apkUrl": "https://github.com/its-ash/panchang/releases/download/v1.0.8/almanac.apk",
-        "apkSize": 20383753,
-        "apkSha256": "976c90b7a93945d8c02a2b5abd0174fee191c41f4bcdce9fce00c61fdd6fa3ad",
-        "sha256Url": "https://github.com/its-ash/panchang/releases/download/v1.0.8/almanac.apk.sha256"
-      }
-    },
     {
       "repo": "anti-stalker",
       "branch": "main",
@@ -612,6 +583,35 @@
       }
     },
     {
+      "repo": "panchang",
+      "branch": "main",
+      "htmlUrl": "https://github.com/its-ash/panchang",
+      "stars": 0,
+      "manifest": {
+        "id": "panchang",
+        "name": "Panchang",
+        "package": "com.itsash.panchang",
+        "tagline": "Offline Hindu lunar calendar, daily panchang, muhurat, fasting dates and festival reminders.",
+        "description": "Panchang combines the daily Hindu panchang and fasting/festival calendar in one offline app: tithi with end times, nakshatra, yoga, karana, sunrise, sunset, moonrise, Rahu Kaal, Abhijit and Choghadiya muhurats, plus Ekadashi (with Hari Vasara and parana window), Pradosh, Sankashti, Purnima, Amavasya and 44 Hindu festivals with customizable evening and morning reminders and two home-screen widgets. Calculated entirely on your phone in English and Hindi.",
+        "category": "Lifestyle",
+        "icon": "assets/icon/logo-1024.png",
+        "homepage": "https://panchang.itsash.in/",
+        "screenshots": [],
+        "listed": true
+      },
+      "release": {
+        "tag": "v1.0.9",
+        "notes": "**Full Changelog**: https://github.com/its-ash/panchang/compare/v1.0.8...v1.0.9",
+        "publishedAt": "2026-12-28T08:00:47Z",
+        "htmlUrl": "https://github.com/its-ash/panchang/releases/tag/v1.0.9",
+        "apkName": "panchang.apk",
+        "apkUrl": "https://github.com/its-ash/panchang/releases/download/v1.0.9/panchang.apk",
+        "apkSize": 20379693,
+        "apkSha256": "2dd6a27ba4676f00676aa11987158dd2f64fbb413bdd4f262fa49490c7572e2c",
+        "sha256Url": "https://github.com/its-ash/panchang/releases/download/v1.0.9/panchang.apk.sha256"
+      }
+    },
+    {
       "repo": "parcel",
       "branch": "main",
       "htmlUrl": "https://github.com/its-ash/parcel",
@@ -1018,9 +1018,9 @@
       }
     },
     {
-      "repo": "zodiac",
+      "repo": "kundli",
       "branch": "main",
-      "htmlUrl": "https://github.com/its-ash/zodiac",
+      "htmlUrl": "https://github.com/its-ash/kundli",
       "stars": 0,
       "manifest": {
         "id": "zodiac",
@@ -1038,12 +1038,12 @@
         "tag": "v1.0.4",
         "notes": "**Full Changelog**: https://github.com/its-ash/zodiac/compare/v1.0.3...v1.0.4",
         "publishedAt": "2026-12-27T17:04:04Z",
-        "htmlUrl": "https://github.com/its-ash/zodiac/releases/tag/v1.0.4",
+        "htmlUrl": "https://github.com/its-ash/kundli/releases/tag/v1.0.4",
         "apkName": "zodiac.apk",
-        "apkUrl": "https://github.com/its-ash/zodiac/releases/download/v1.0.4/zodiac.apk",
+        "apkUrl": "https://github.com/its-ash/kundli/releases/download/v1.0.4/zodiac.apk",
         "apkSize": 19874353,
         "apkSha256": "1199779fe60fc87fca65f449f62736a52ebdfa48f1430877a08218a3f342ea7f",
-        "sha256Url": "https://github.com/its-ash/zodiac/releases/download/v1.0.4/zodiac.apk.sha256"
+        "sha256Url": "https://github.com/its-ash/kundli/releases/download/v1.0.4/zodiac.apk.sha256"
       }
     }
   ]
