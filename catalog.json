@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-28T07:41:14Z",
+  "fetchedAt": "2026-12-28T07:43:25Z",
   "apps": [
     {
       "repo": "almanac",
@@ -119,6 +119,35 @@
       }
     },
     {
+      "repo": "batterly",
+      "branch": "main",
+      "htmlUrl": "https://github.com/its-ash/batterly",
+      "stars": 0,
+      "manifest": {
+        "id": "batterly",
+        "name": "Batterly",
+        "package": "com.itsash.batterly",
+        "tagline": "Live charging watts and amps, battery drain history and a charge alarm.",
+        "description": "Batterly shows what your battery is really doing. See the live charging current in mA, voltage, power in watts, temperature, charger type, health and the time to full. A background monitor logs your battery every minute for seven days, so you can see which hours drain the most, how much the screen costs you, and how each charge session went: start and end level, duration, average and peak watts. Set a charge limit and get an alarm when the battery reaches it. Batterly also measures your battery's real capacity to show its health, counts charge cycles, shows the battery of your Bluetooth earbuds and watch, and puts the percent or live watts in the status bar and on three home-screen widgets. Everything stays on your phone.",
+        "category": "Utilities",
+        "icon": "assets/icon/logo-1024.png",
+        "homepage": "https://batterly.itsash.in/",
+        "screenshots": [],
+        "listed": true
+      },
+      "release": {
+        "tag": "v1.0.9",
+        "notes": "**Full Changelog**: https://github.com/its-ash/batterly/compare/v1.0.8...v1.0.9",
+        "publishedAt": "2026-12-28T07:43:06Z",
+        "htmlUrl": "https://github.com/its-ash/batterly/releases/tag/v1.0.9",
+        "apkName": "batterly.apk",
+        "apkUrl": "https://github.com/its-ash/batterly/releases/download/v1.0.9/batterly.apk",
+        "apkSize": 18462559,
+        "apkSha256": "ca4853e835e8601a37d3e8062c09d923f08f3d2cefb0ad9b85d9cf9e561dfc21",
+        "sha256Url": "https://github.com/its-ash/batterly/releases/download/v1.0.9/batterly.apk.sha256"
+      }
+    },
+    {
       "repo": "card-wallet",
       "branch": "main",
       "htmlUrl": "https://github.com/its-ash/card-wallet",
@@ -203,35 +232,6 @@
         "apkSize": 24425658,
         "apkSha256": "76d7bcfb40b29deab948fcc855208b873b57c58d27c9db38051f0eae76d5957d",
         "sha256Url": "https://github.com/its-ash/conduit/releases/download/v1.0.5/conduit.apk.sha256"
-      }
-    },
-    {
-      "repo": "batterly",
-      "branch": "main",
-      "htmlUrl": "https://github.com/its-ash/batterly",
-      "stars": 0,
-      "manifest": {
-        "id": "current",
-        "name": "Current",
-        "package": "com.itsash.batterly",
-        "tagline": "Live charging watts and amps, battery drain history and a charge alarm.",
-        "description": "Current shows what your battery is really doing. See the live charging current in mA, voltage, power in watts, temperature, charger type, health and the time to full. A background monitor logs your battery every minute for seven days, so you can see which hours drain the most, how much the screen costs you, and how each charge session went: start and end level, duration, average and peak watts. Set a charge limit and get an alarm when the battery reaches it. Current also measures your battery's real capacity to show its health, counts charge cycles, shows the battery of your Bluetooth earbuds and watch, and puts the percent or live watts in the status bar and on three home-screen widgets. Everything stays on your phone.",
-        "category": "Utilities",
-        "icon": "assets/icon/logo-1024.png",
-        "homepage": "https://current.itsash.in/",
-        "screenshots": [],
-        "listed": true
-      },
-      "release": {
-        "tag": "v1.0.8",
-        "notes": "**Full Changelog**: https://github.com/its-ash/current/compare/v1.0.7...v1.0.8",
-        "publishedAt": "2026-12-27T17:11:28Z",
-        "htmlUrl": "https://github.com/its-ash/batterly/releases/tag/v1.0.8",
-        "apkName": "current.apk",
-        "apkUrl": "https://github.com/its-ash/batterly/releases/download/v1.0.8/current.apk",
-        "apkSize": 18462555,
-        "apkSha256": "7ac80ec32ed8da1945f5c0ab91d289a6c49267c74519fd7abdc5b52358e1effd",
-        "sha256Url": "https://github.com/its-ash/batterly/releases/download/v1.0.8/current.apk.sha256"
       }
     },
     {
@@ -960,9 +960,9 @@
       }
     },
     {
-      "repo": "velocity",
+      "repo": "dash",
       "branch": "main",
-      "htmlUrl": "https://github.com/its-ash/velocity",
+      "htmlUrl": "https://github.com/its-ash/dash",
       "stars": 0,
       "manifest": {
         "id": "velocity",
@@ -980,12 +980,12 @@
         "tag": "v1.0.6",
         "notes": "**Full Changelog**: https://github.com/its-ash/velocity/compare/v1.0.5...v1.0.6",
         "publishedAt": "2026-12-27T17:23:28Z",
-        "htmlUrl": "https://github.com/its-ash/velocity/releases/tag/v1.0.6",
+        "htmlUrl": "https://github.com/its-ash/dash/releases/tag/v1.0.6",
         "apkName": "velocity.apk",
-        "apkUrl": "https://github.com/its-ash/velocity/releases/download/v1.0.6/velocity.apk",
+        "apkUrl": "https://github.com/its-ash/dash/releases/download/v1.0.6/velocity.apk",
         "apkSize": 18625779,
         "apkSha256": "6e4671ac63a065fed43b8c2f3893cf00d64d92f68d12aa6ff8af4f2e72fc3023",
-        "sha256Url": "https://github.com/its-ash/velocity/releases/download/v1.0.6/velocity.apk.sha256"
+        "sha256Url": "https://github.com/its-ash/dash/releases/download/v1.0.6/velocity.apk.sha256"
       }
     },
     {
