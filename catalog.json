@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-28T09:05:59Z",
+  "fetchedAt": "2026-12-28T09:08:36Z",
   "apps": [
     {
       "repo": "ad-blocker",
@@ -368,15 +368,15 @@
         "listed": true
       },
       "release": {
-        "tag": "v1.0.7",
-        "notes": "**Full Changelog**: https://github.com/its-ash/hush/compare/v1.0.6...v1.0.7",
-        "publishedAt": "2026-12-27T17:49:54Z",
-        "htmlUrl": "https://github.com/its-ash/auto-silent/releases/tag/v1.0.7",
+        "tag": "v1.0.8",
+        "notes": "**Full Changelog**: https://github.com/its-ash/auto-silent/compare/v1.0.7...v1.0.8",
+        "publishedAt": "2026-12-28T09:08:09Z",
+        "htmlUrl": "https://github.com/its-ash/auto-silent/releases/tag/v1.0.8",
         "apkName": "hush.apk",
-        "apkUrl": "https://github.com/its-ash/auto-silent/releases/download/v1.0.7/hush.apk",
-        "apkSize": 19826543,
-        "apkSha256": "48ea19d52c04960b53625b43464fd65bcd05847f645716797ad1065d9a4bb737",
-        "sha256Url": "https://github.com/its-ash/auto-silent/releases/download/v1.0.7/hush.apk.sha256"
+        "apkUrl": "https://github.com/its-ash/auto-silent/releases/download/v1.0.8/hush.apk",
+        "apkSize": 19826551,
+        "apkSha256": null,
+        "sha256Url": null
       }
     },
     {
@@ -438,9 +438,9 @@
       }
     },
     {
-      "repo": "milestone",
+      "repo": "countdown",
       "branch": "main",
-      "htmlUrl": "https://github.com/its-ash/milestone",
+      "htmlUrl": "https://github.com/its-ash/countdown",
       "stars": 0,
       "manifest": {
         "id": "milestone",
@@ -458,12 +458,12 @@
         "tag": "v1.0.4",
         "notes": "**Full Changelog**: https://github.com/its-ash/milestone/compare/v1.0.3...v1.0.4",
         "publishedAt": "2026-12-27T17:21:13Z",
-        "htmlUrl": "https://github.com/its-ash/milestone/releases/tag/v1.0.4",
+        "htmlUrl": "https://github.com/its-ash/countdown/releases/tag/v1.0.4",
         "apkName": "milestone.apk",
-        "apkUrl": "https://github.com/its-ash/milestone/releases/download/v1.0.4/milestone.apk",
+        "apkUrl": "https://github.com/its-ash/countdown/releases/download/v1.0.4/milestone.apk",
         "apkSize": 19578243,
         "apkSha256": "021440b7c19f419ff1d55a935cdd57015fe6a723a9ffc3799953f88c1b937e5d",
-        "sha256Url": "https://github.com/its-ash/milestone/releases/download/v1.0.4/milestone.apk.sha256"
+        "sha256Url": "https://github.com/its-ash/countdown/releases/download/v1.0.4/milestone.apk.sha256"
       }
     },
     {
