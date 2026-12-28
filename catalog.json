@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-28T07:25:49Z",
+  "fetchedAt": "2026-12-28T07:38:01Z",
   "apps": [
     {
       "repo": "almanac",
@@ -406,6 +406,35 @@
         "apkSize": 18971091,
         "apkSha256": "4dbbed4f607d3654b9d8007b7259948d12cbba21cb550de50557a94cc259d4c7",
         "sha256Url": "https://github.com/its-ash/intercom/releases/download/v1.0.5/intercom.apk.sha256"
+      }
+    },
+    {
+      "repo": "kaya",
+      "branch": "main",
+      "htmlUrl": "https://github.com/its-ash/kaya",
+      "stars": 0,
+      "manifest": {
+        "id": "kaya",
+        "name": "Kaya",
+        "package": "com.itsash.kaya",
+        "tagline": "Interactive 360° 3D body symptom checker with X-Ray organs, 60 sub-parts, and bilingual EN/HI clinical guidance.",
+        "description": "Kaya is an offline bilingual (English & Hindi) 3D human body symptom checker. Rotate the volumetric 3D body 360° with X-Ray organ view, tap any region to zoom into 60 granular anatomical sub-parts, answer multi-step clinical questions and a 5-dimension symptom profile (1–10 pain scale, duration, onset, character, triggers & associated signs), and get clear urgency guidance, medicines reference, homemade remedies, warning signs, and a copyable doctor summary—100% offline and private.",
+        "category": "Health",
+        "icon": "assets/icon/logo-1024.png",
+        "homepage": "https://kaya.itsash.in/",
+        "screenshots": [],
+        "listed": true
+      },
+      "release": {
+        "tag": "v1.0.3",
+        "notes": "**Full Changelog**: https://github.com/its-ash/kaya/compare/v1.0.2...v1.0.3",
+        "publishedAt": "2026-12-28T07:37:42Z",
+        "htmlUrl": "https://github.com/its-ash/kaya/releases/tag/v1.0.3",
+        "apkName": "kaya.apk",
+        "apkUrl": "https://github.com/its-ash/kaya/releases/download/v1.0.3/kaya.apk",
+        "apkSize": 21097439,
+        "apkSha256": "8814a0575844491ee966ea92f1f459fb89bf56ec42a017bcf0dc15b1b9588aef",
+        "sha256Url": "https://github.com/its-ash/kaya/releases/download/v1.0.3/kaya.apk.sha256"
       }
     },
     {
@@ -957,35 +986,6 @@
         "apkSize": 20109331,
         "apkSha256": "64ce601978dea52e2fb3586278fe1f4388032e04977cb7fb92df9e94e95c6cb6",
         "sha256Url": "https://github.com/its-ash/tools/releases/download/v1.0.8/tools.apk.sha256"
-      }
-    },
-    {
-      "repo": "triage",
-      "branch": "main",
-      "htmlUrl": "https://github.com/its-ash/triage",
-      "stars": 0,
-      "manifest": {
-        "id": "triage",
-        "name": "Triage",
-        "package": "com.itsash.kaya",
-        "tagline": "Interactive human body symptom checker with visual zoom and offline English & Hindi decision trees.",
-        "description": "Triage is an offline-first interactive symptom checker in English and Hindi. Tap any region on the 3D human body (front or back) to zoom smoothly into sub-parts, answer guided visual symptom questions through a structured decision tree, and view clear explanations, safe home care tips, specialist recommendations, and emergency red-flag alerts. All checks stay private on your device.",
-        "category": "Health",
-        "icon": "assets/icon/logo-1024.png",
-        "homepage": "https://triage.itsash.in/",
-        "screenshots": [],
-        "listed": true
-      },
-      "release": {
-        "tag": "v1.0.2",
-        "notes": "**Full Changelog**: https://github.com/its-ash/triage/compare/v1.0.1...v1.0.2",
-        "publishedAt": "2026-12-27T17:02:28Z",
-        "htmlUrl": "https://github.com/its-ash/triage/releases/tag/v1.0.2",
-        "apkName": "triage.apk",
-        "apkUrl": "https://github.com/its-ash/triage/releases/download/v1.0.2/triage.apk",
-        "apkSize": 20872859,
-        "apkSha256": "03d51c144251d3d03548e915f57796e2dcec7ac42d29e389b7a5b44fea6593f7",
-        "sha256Url": "https://github.com/its-ash/triage/releases/download/v1.0.2/triage.apk.sha256"
       }
     },
     {
