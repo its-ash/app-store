@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-28T09:45:13Z",
+  "fetchedAt": "2026-12-28T16:37:25Z",
   "apps": [
     {
       "repo": "ad-blocker",
@@ -194,15 +194,15 @@
         "listed": true
       },
       "release": {
-        "tag": "v1.0.5",
-        "notes": "**Full Changelog**: https://github.com/its-ash/card-wallet/compare/v1.0.4...v1.0.5",
-        "publishedAt": "2026-12-28T09:44:56Z",
-        "htmlUrl": "https://github.com/its-ash/card-wallet/releases/tag/v1.0.5",
+        "tag": "v1.0.6",
+        "notes": "**Full Changelog**: https://github.com/its-ash/card-wallet/compare/v1.0.5...v1.0.6",
+        "publishedAt": "2026-12-28T16:36:52Z",
+        "htmlUrl": "https://github.com/its-ash/card-wallet/releases/tag/v1.0.6",
         "apkName": "card-wallet.apk",
-        "apkUrl": "https://github.com/its-ash/card-wallet/releases/download/v1.0.5/card-wallet.apk",
-        "apkSize": 61007317,
-        "apkSha256": "5d73e4c97a0bbc83225c4811aaf6112d11ccae5bb4bf14d695dc6fe188968460",
-        "sha256Url": "https://github.com/its-ash/card-wallet/releases/download/v1.0.5/card-wallet.apk.sha256"
+        "apkUrl": "https://github.com/its-ash/card-wallet/releases/download/v1.0.6/card-wallet.apk",
+        "apkSize": 61204689,
+        "apkSha256": "01881873058d5c7dfa1eb27ac9e61c97e6799d1af262072a57d76dc8e2a0e7a6",
+        "sha256Url": "https://github.com/its-ash/card-wallet/releases/download/v1.0.6/card-wallet.apk.sha256"
       }
     },
     {
