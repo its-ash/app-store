@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-28T09:00:27Z",
+  "fetchedAt": "2026-12-28T09:05:59Z",
   "apps": [
     {
       "repo": "ad-blocker",
@@ -58,35 +58,6 @@
         "apkSize": 19629238,
         "apkSha256": "547df85e9de0cd5ac8379f0201a7d26831bd2ff1450458fe2ea8bc31160abf68",
         "sha256Url": "https://github.com/its-ash/anti-stalker/releases/download/v1.0.6/anti-stalker.apk.sha256"
-      }
-    },
-    {
-      "repo": "awake",
-      "branch": "main",
-      "htmlUrl": "https://github.com/its-ash/awake",
-      "stars": 0,
-      "manifest": {
-        "id": "awake",
-        "name": "Awake",
-        "package": "com.itsash.uth",
-        "tagline": "An alarm clock you cannot switch off half asleep. Solve math, shake, scan a code or retype a sentence.",
-        "description": "Awake is an alarm clock that makes you wake up. Set alarms with repeat days, a label, any alarm sound, vibration and a volume that rises slowly. To switch an alarm off you must finish a challenge: solve math problems (easy, medium or hard), shake the phone, scan a QR code or barcode you stuck somewhere you have to walk to, like the bathroom, or retype a sentence. Snoozes are limited per alarm. Alarms ring on time even when the phone is locked or restarted, and the ring screen opens over the lock screen. Test any alarm with one tap, and see how long until the next one on the home screen. Works fully offline, no account.",
-        "category": "Tools",
-        "icon": "assets/icon/logo-1024.png",
-        "homepage": "https://awake.itsash.in/",
-        "screenshots": [],
-        "listed": true
-      },
-      "release": {
-        "tag": "v1.0.4",
-        "notes": "**Full Changelog**: https://github.com/its-ash/awake/compare/v1.0.3...v1.0.4",
-        "publishedAt": "2026-12-27T17:09:26Z",
-        "htmlUrl": "https://github.com/its-ash/awake/releases/tag/v1.0.4",
-        "apkName": "awake.apk",
-        "apkUrl": "https://github.com/its-ash/awake/releases/download/v1.0.4/awake.apk",
-        "apkSize": 35528045,
-        "apkSha256": "1e4254d0151fe47371cc4aedc5e10b3085b14315335c289745f7e69a035c16db",
-        "sha256Url": "https://github.com/its-ash/awake/releases/download/v1.0.4/awake.apk.sha256"
       }
     },
     {
@@ -380,9 +351,9 @@
       }
     },
     {
-      "repo": "hush",
+      "repo": "auto-silent",
       "branch": "main",
-      "htmlUrl": "https://github.com/its-ash/hush",
+      "htmlUrl": "https://github.com/its-ash/auto-silent",
       "stars": 0,
       "manifest": {
         "id": "hush",
@@ -400,12 +371,12 @@
         "tag": "v1.0.7",
         "notes": "**Full Changelog**: https://github.com/its-ash/hush/compare/v1.0.6...v1.0.7",
         "publishedAt": "2026-12-27T17:49:54Z",
-        "htmlUrl": "https://github.com/its-ash/hush/releases/tag/v1.0.7",
+        "htmlUrl": "https://github.com/its-ash/auto-silent/releases/tag/v1.0.7",
         "apkName": "hush.apk",
-        "apkUrl": "https://github.com/its-ash/hush/releases/download/v1.0.7/hush.apk",
+        "apkUrl": "https://github.com/its-ash/auto-silent/releases/download/v1.0.7/hush.apk",
         "apkSize": 19826543,
         "apkSha256": "48ea19d52c04960b53625b43464fd65bcd05847f645716797ad1065d9a4bb737",
-        "sha256Url": "https://github.com/its-ash/hush/releases/download/v1.0.7/hush.apk.sha256"
+        "sha256Url": "https://github.com/its-ash/auto-silent/releases/download/v1.0.7/hush.apk.sha256"
       }
     },
     {
@@ -783,6 +754,35 @@
         "apkSize": 22419936,
         "apkSha256": "cf7263335a7934947204382265032bd7217ce461d934bb1e96e87815e5a4b9d5",
         "sha256Url": "https://github.com/its-ash/shutter/releases/download/v1.0.9/shutter.apk.sha256"
+      }
+    },
+    {
+      "repo": "smart-alarm",
+      "branch": "main",
+      "htmlUrl": "https://github.com/its-ash/smart-alarm",
+      "stars": 0,
+      "manifest": {
+        "id": "smart-alarm",
+        "name": "Smart Alarm",
+        "package": "com.itsash.uth",
+        "tagline": "An alarm clock you cannot switch off half asleep. Solve math, shake, scan a code or retype a sentence.",
+        "description": "Smart Alarm is an alarm clock that makes you wake up. Set alarms with repeat days, a label, any alarm sound, vibration and a volume that rises slowly. To switch an alarm off you must finish a challenge: solve math problems (easy, medium or hard), shake the phone, scan a QR code or barcode you stuck somewhere you have to walk to, like the bathroom, or retype a sentence. Snoozes are limited per alarm. Alarms ring on time even when the phone is locked or restarted, and the ring screen opens over the lock screen. Test any alarm with one tap, and see how long until the next one on the home screen. Works fully offline, no account.",
+        "category": "Tools",
+        "icon": "assets/icon/logo-1024.png",
+        "homepage": "https://smart-alarm.itsash.in/",
+        "screenshots": [],
+        "listed": true
+      },
+      "release": {
+        "tag": "v1.0.5",
+        "notes": "**Full Changelog**: https://github.com/its-ash/smart-alarm/compare/v1.0.4...v1.0.5",
+        "publishedAt": "2026-12-28T09:05:38Z",
+        "htmlUrl": "https://github.com/its-ash/smart-alarm/releases/tag/v1.0.5",
+        "apkName": "smart-alarm.apk",
+        "apkUrl": "https://github.com/its-ash/smart-alarm/releases/download/v1.0.5/smart-alarm.apk",
+        "apkSize": 35528045,
+        "apkSha256": "11eea59809a452235860b537a894b29acedf1641407649b5776dcb440501b989",
+        "sha256Url": "https://github.com/its-ash/smart-alarm/releases/download/v1.0.5/smart-alarm.apk.sha256"
       }
     },
     {
