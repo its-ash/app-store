@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-28T08:34:09Z",
+  "fetchedAt": "2026-12-28T08:38:07Z",
   "apps": [
     {
       "repo": "ad-blocker",
@@ -119,6 +119,35 @@
       }
     },
     {
+      "repo": "bluetooth-finder",
+      "branch": "main",
+      "htmlUrl": "https://github.com/its-ash/bluetooth-finder",
+      "stars": 0,
+      "manifest": {
+        "id": "bluetooth-finder",
+        "name": "Bluetooth Finder",
+        "package": "com.itsash.seek",
+        "tagline": "Find lost earbuds, watches and Bluetooth tags with a hot and cold meter.",
+        "description": "Bluetooth Finder finds the Bluetooth things you lost. Pick your earbuds, watch, fitness band, speaker or BLE tag from the list of paired and nearby devices, then walk around: a big hot and cold meter, a rough distance, a closer or farther arrow, and a beep or vibration that speeds up as you get near guide you to it. For connected earbuds, a Play sound button plays a loud tone through them. No account, no location tracking. The only network use is the update check in Settings.",
+        "category": "Utilities",
+        "icon": "assets/icon/logo-1024.png",
+        "homepage": "https://bluetooth-finder.itsash.in/",
+        "screenshots": [],
+        "listed": true
+      },
+      "release": {
+        "tag": "v1.0.6",
+        "notes": "**Full Changelog**: https://github.com/its-ash/bluetooth-finder/compare/v1.0.5...v1.0.6",
+        "publishedAt": "2026-12-28T08:37:48Z",
+        "htmlUrl": "https://github.com/its-ash/bluetooth-finder/releases/tag/v1.0.6",
+        "apkName": "bluetooth-finder.apk",
+        "apkUrl": "https://github.com/its-ash/bluetooth-finder/releases/download/v1.0.6/bluetooth-finder.apk",
+        "apkSize": 18076955,
+        "apkSha256": "d9e5f9a630740aa2e85efed563a802bff006b0491c36a2df7d1672bb6ce79089",
+        "sha256Url": "https://github.com/its-ash/bluetooth-finder/releases/download/v1.0.6/bluetooth-finder.apk.sha256"
+      }
+    },
+    {
       "repo": "card-wallet",
       "branch": "main",
       "htmlUrl": "https://github.com/its-ash/card-wallet",
@@ -174,35 +203,6 @@
         "apkSize": 19059595,
         "apkSha256": "4906648bad5568e8486afc3cb5309442614c0d623bb763c93a18113af9588557",
         "sha256Url": "https://github.com/its-ash/phone-cleaner/releases/download/v1.0.9/phone-cleaner.apk.sha256"
-      }
-    },
-    {
-      "repo": "vpn-client",
-      "branch": "main",
-      "htmlUrl": "https://github.com/its-ash/vpn-client",
-      "stars": 1,
-      "manifest": {
-        "id": "conduit",
-        "name": "Conduit",
-        "package": "com.itsash.tunnl",
-        "tagline": "Fast, light OpenVPN client. Import any .ovpn profile and pick which apps use the VPN.",
-        "description": "Conduit connects to any OpenVPN server with the official OpenVPN 3 core, compiled to native code for 64-bit ARM. Import a .ovpn profile from your provider or your own server, or open one from Files, mail or chat. Send all your traffic through the VPN, only the apps you pick, or every app except the ones you pick. Packets go straight from Android's VPN interface to the native engine, so it is fast and uses little battery and memory, and nothing runs in Flutter while the VPN is on. It supports username and password logins, static and dynamic challenges, encrypted private keys, web sign-in, UDP and TCP, IPv6, the local network while connected, Android's Always-on VPN and kill switch, and a Quick Settings tile. Passwords are encrypted with a key from Android's key store. No account, no tracking, no ads.",
-        "category": "Privacy",
-        "icon": "assets/icon/logo-1024.png",
-        "homepage": "https://conduit.itsash.in/",
-        "screenshots": [],
-        "listed": true
-      },
-      "release": {
-        "tag": "v1.0.6",
-        "notes": "**Full Changelog**: https://github.com/its-ash/vpn-client/compare/v1.0.5...v1.0.6",
-        "publishedAt": "2026-12-28T08:33:49Z",
-        "htmlUrl": "https://github.com/its-ash/vpn-client/releases/tag/v1.0.6",
-        "apkName": "conduit.apk",
-        "apkUrl": "https://github.com/its-ash/vpn-client/releases/download/v1.0.6/conduit.apk",
-        "apkSize": 24425658,
-        "apkSha256": null,
-        "sha256Url": null
       }
     },
     {
@@ -319,35 +319,6 @@
         "apkSize": 47260038,
         "apkSha256": "176214908de09dac81fbd862391c7c822f458a9af31cb6a18a9a955b2cc3f123",
         "sha256Url": "https://github.com/its-ash/file-share/releases/download/v0.1.10/file-share.apk.sha256"
-      }
-    },
-    {
-      "repo": "bluetooth-finder",
-      "branch": "main",
-      "htmlUrl": "https://github.com/its-ash/bluetooth-finder",
-      "stars": 0,
-      "manifest": {
-        "id": "finder",
-        "name": "Finder",
-        "package": "com.itsash.seek",
-        "tagline": "Find lost earbuds, watches and Bluetooth tags with a hot and cold meter.",
-        "description": "Finder finds the Bluetooth things you lost. Pick your earbuds, watch, fitness band, speaker or BLE tag from the list of paired and nearby devices, then walk around: a big hot and cold meter, a rough distance, a closer or farther arrow, and a beep or vibration that speeds up as you get near guide you to it. For connected earbuds, a Play sound button plays a loud tone through them. No account, no location tracking. The only network use is the update check in Settings.",
-        "category": "Utilities",
-        "icon": "assets/icon/logo-1024.png",
-        "homepage": "https://finder.itsash.in/",
-        "screenshots": [],
-        "listed": true
-      },
-      "release": {
-        "tag": "v1.0.5",
-        "notes": "**Full Changelog**: https://github.com/its-ash/finder/compare/v1.0.4...v1.0.5",
-        "publishedAt": "2026-12-27T17:56:37Z",
-        "htmlUrl": "https://github.com/its-ash/bluetooth-finder/releases/tag/v1.0.5",
-        "apkName": "finder.apk",
-        "apkUrl": "https://github.com/its-ash/bluetooth-finder/releases/download/v1.0.5/finder.apk",
-        "apkSize": 18076947,
-        "apkSha256": "8f75c13c23025f2d1bed49cd1cd758517dae1f238d18884d8821993208028e26",
-        "sha256Url": "https://github.com/its-ash/bluetooth-finder/releases/download/v1.0.5/finder.apk.sha256"
       }
     },
     {
@@ -699,9 +670,9 @@
       }
     },
     {
-      "repo": "probe",
+      "repo": "device-test",
       "branch": "main",
-      "htmlUrl": "https://github.com/its-ash/probe",
+      "htmlUrl": "https://github.com/its-ash/device-test",
       "stars": 0,
       "manifest": {
         "id": "probe",
@@ -719,12 +690,12 @@
         "tag": "v1.0.1",
         "notes": "**Full Changelog**: https://github.com/its-ash/probe/commits/v1.0.1",
         "publishedAt": "2026-12-27T16:50:59Z",
-        "htmlUrl": "https://github.com/its-ash/probe/releases/tag/v1.0.1",
+        "htmlUrl": "https://github.com/its-ash/device-test/releases/tag/v1.0.1",
         "apkName": "probe.apk",
-        "apkUrl": "https://github.com/its-ash/probe/releases/download/v1.0.1/probe.apk",
+        "apkUrl": "https://github.com/its-ash/device-test/releases/download/v1.0.1/probe.apk",
         "apkSize": 18276959,
         "apkSha256": "420da56a48969404e118fc395daca7ac4722583b94058d54eeb168619ff305e2",
-        "sha256Url": "https://github.com/its-ash/probe/releases/download/v1.0.1/probe.apk.sha256"
+        "sha256Url": "https://github.com/its-ash/device-test/releases/download/v1.0.1/probe.apk.sha256"
       }
     },
     {
@@ -986,6 +957,35 @@
         "apkSize": 20509497,
         "apkSha256": "4b5553707cfdb12e063a280b2c89a4b4b9be82ad8b8a3397248780344e18a740",
         "sha256Url": "https://github.com/its-ash/vault/releases/download/v1.0.7/vault.apk.sha256"
+      }
+    },
+    {
+      "repo": "vpn-client",
+      "branch": "main",
+      "htmlUrl": "https://github.com/its-ash/vpn-client",
+      "stars": 1,
+      "manifest": {
+        "id": "vpn-client",
+        "name": "VPN Client",
+        "package": "com.itsash.tunnl",
+        "tagline": "Fast, light OpenVPN client. Import any .ovpn profile and pick which apps use the VPN.",
+        "description": "VPN Client connects to any OpenVPN server with the official OpenVPN 3 core, compiled to native code for 64-bit ARM. Import a .ovpn profile from your provider or your own server, or open one from Files, mail or chat. Send all your traffic through the VPN, only the apps you pick, or every app except the ones you pick. Packets go straight from Android's VPN interface to the native engine, so it is fast and uses little battery and memory, and nothing runs in Flutter while the VPN is on. It supports username and password logins, static and dynamic challenges, encrypted private keys, web sign-in, UDP and TCP, IPv6, the local network while connected, Android's Always-on VPN and kill switch, and a Quick Settings tile. Passwords are encrypted with a key from Android's key store. No account, no tracking, no ads.",
+        "category": "Privacy",
+        "icon": "assets/icon/logo-1024.png",
+        "homepage": "https://vpn-client.itsash.in/",
+        "screenshots": [],
+        "listed": true
+      },
+      "release": {
+        "tag": "v1.0.6",
+        "notes": "**Full Changelog**: https://github.com/its-ash/vpn-client/compare/v1.0.5...v1.0.6",
+        "publishedAt": "2026-12-28T08:33:49Z",
+        "htmlUrl": "https://github.com/its-ash/vpn-client/releases/tag/v1.0.6",
+        "apkName": "vpn-client.apk",
+        "apkUrl": "https://github.com/its-ash/vpn-client/releases/download/v1.0.6/vpn-client.apk",
+        "apkSize": 24425658,
+        "apkSha256": "b0cd480feea3d193575ee7f07947f5592592fe7a8fdc4aa209d34200c6e3ce6a",
+        "sha256Url": "https://github.com/its-ash/vpn-client/releases/download/v1.0.6/vpn-client.apk.sha256"
       }
     },
     {
