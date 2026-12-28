@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-27T18:29:14Z",
+  "fetchedAt": "2026-12-28T06:38:36Z",
   "apps": [
     {
       "repo": "almanac",
@@ -148,32 +148,32 @@
       }
     },
     {
-      "repo": "fetch",
+      "repo": "downloader",
       "branch": "main",
-      "htmlUrl": "https://github.com/its-ash/fetch",
+      "htmlUrl": "https://github.com/its-ash/downloader",
       "stars": 0,
       "manifest": {
-        "id": "fetch",
-        "name": "Fetch",
+        "id": "downloader",
+        "name": "Downloader",
         "package": "com.itsash.linkdrop",
         "tagline": "Share any link. Download any video or file fast.",
         "description": "A multi-platform, multi-threaded download manager for Android. Share or paste a link from YouTube, Instagram, Facebook, TikTok, X, Reddit, Pinterest, Vimeo, Threads, Dailymotion, HLS streams, or any website with video or direct files. Pick video quality (up to 4K with lossless audio merging) or audio-only, pause and resume across up to 16 parallel connections, and access saved files directly in Downloads and Gallery. No account, no cloud.",
         "category": "Tools",
         "icon": "assets/icon/logo-1024.png",
-        "homepage": "https://fetch.itsash.in/",
+        "homepage": "https://downloader.itsash.in/",
         "screenshots": [],
         "listed": true
       },
       "release": {
-        "tag": "v1.0.11",
-        "notes": "**Full Changelog**: https://github.com/its-ash/fetch/compare/v1.0.10...v1.0.11",
-        "publishedAt": "2026-12-27T17:37:30Z",
-        "htmlUrl": "https://github.com/its-ash/fetch/releases/tag/v1.0.11",
-        "apkName": "fetch.apk",
-        "apkUrl": "https://github.com/its-ash/fetch/releases/download/v1.0.11/fetch.apk",
-        "apkSize": 21712613,
-        "apkSha256": "4589f702d0377d6ac331308ed34a1efb8a20c2a937cd85d1ce6cbbbd5c078acd",
-        "sha256Url": "https://github.com/its-ash/fetch/releases/download/v1.0.11/fetch.apk.sha256"
+        "tag": "v1.0.12",
+        "notes": "**Full Changelog**: https://github.com/its-ash/downloader/compare/v1.0.11...v1.0.12",
+        "publishedAt": "2026-12-28T06:38:16Z",
+        "htmlUrl": "https://github.com/its-ash/downloader/releases/tag/v1.0.12",
+        "apkName": "downloader.apk",
+        "apkUrl": "https://github.com/its-ash/downloader/releases/download/v1.0.12/downloader.apk",
+        "apkSize": 21712729,
+        "apkSha256": "f35d3a4c58a2959a5255270c1033a207d9d239c06de5aaed9e0600b203686f29",
+        "sha256Url": "https://github.com/its-ash/downloader/releases/download/v1.0.12/downloader.apk.sha256"
       }
     },
     {
