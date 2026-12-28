@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-28T09:08:36Z",
+  "fetchedAt": "2026-12-28T09:10:08Z",
   "apps": [
     {
       "repo": "ad-blocker",
@@ -455,15 +455,15 @@
         "listed": true
       },
       "release": {
-        "tag": "v1.0.4",
-        "notes": "**Full Changelog**: https://github.com/its-ash/milestone/compare/v1.0.3...v1.0.4",
-        "publishedAt": "2026-12-27T17:21:13Z",
-        "htmlUrl": "https://github.com/its-ash/countdown/releases/tag/v1.0.4",
+        "tag": "v1.0.5",
+        "notes": "**Full Changelog**: https://github.com/its-ash/countdown/compare/v1.0.4...v1.0.5",
+        "publishedAt": "2026-12-28T09:09:48Z",
+        "htmlUrl": "https://github.com/its-ash/countdown/releases/tag/v1.0.5",
         "apkName": "milestone.apk",
-        "apkUrl": "https://github.com/its-ash/countdown/releases/download/v1.0.4/milestone.apk",
-        "apkSize": 19578243,
-        "apkSha256": "021440b7c19f419ff1d55a935cdd57015fe6a723a9ffc3799953f88c1b937e5d",
-        "sha256Url": "https://github.com/its-ash/countdown/releases/download/v1.0.4/milestone.apk.sha256"
+        "apkUrl": "https://github.com/its-ash/countdown/releases/download/v1.0.5/milestone.apk",
+        "apkSize": 19578239,
+        "apkSha256": null,
+        "sha256Url": null
       }
     },
     {
@@ -496,9 +496,9 @@
       }
     },
     {
-      "repo": "mosaic",
+      "repo": "icon-pack",
       "branch": "main",
-      "htmlUrl": "https://github.com/its-ash/mosaic",
+      "htmlUrl": "https://github.com/its-ash/icon-pack",
       "stars": 0,
       "manifest": {
         "id": "mosaic",
@@ -516,12 +516,12 @@
         "tag": "v1.0.5",
         "notes": "**Full Changelog**: https://github.com/its-ash/mosaic/compare/v1.0.4...v1.0.5",
         "publishedAt": "2026-12-27T17:32:02Z",
-        "htmlUrl": "https://github.com/its-ash/mosaic/releases/tag/v1.0.5",
+        "htmlUrl": "https://github.com/its-ash/icon-pack/releases/tag/v1.0.5",
         "apkName": "mosaic.apk",
-        "apkUrl": "https://github.com/its-ash/mosaic/releases/download/v1.0.5/mosaic.apk",
+        "apkUrl": "https://github.com/its-ash/icon-pack/releases/download/v1.0.5/mosaic.apk",
         "apkSize": 19498589,
         "apkSha256": "62df9ae9c8cf3c740c966f6142d309cece00d13a3476a8f15ace2af3bc32aa37",
-        "sha256Url": "https://github.com/its-ash/mosaic/releases/download/v1.0.5/mosaic.apk.sha256"
+        "sha256Url": "https://github.com/its-ash/icon-pack/releases/download/v1.0.5/mosaic.apk.sha256"
       }
     },
     {
