@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-28T09:10:08Z",
+  "fetchedAt": "2026-12-28T09:12:13Z",
   "apps": [
     {
       "repo": "ad-blocker",
@@ -58,6 +58,35 @@
         "apkSize": 19629238,
         "apkSha256": "547df85e9de0cd5ac8379f0201a7d26831bd2ff1450458fe2ea8bc31160abf68",
         "sha256Url": "https://github.com/its-ash/anti-stalker/releases/download/v1.0.6/anti-stalker.apk.sha256"
+      }
+    },
+    {
+      "repo": "auto-silent",
+      "branch": "main",
+      "htmlUrl": "https://github.com/its-ash/auto-silent",
+      "stars": 0,
+      "manifest": {
+        "id": "auto-silent",
+        "name": "Auto Silent",
+        "package": "com.itsash.quietly",
+        "tagline": "Automatic phone profiles: when you reach the office, go silent. At night, Do Not Disturb.",
+        "description": "Auto Silent changes your phone's settings for you. Make rules like \"when I'm on the office Wi-Fi, set the ringer to vibrate\", \"from 23:00 to 07:00, turn on Do Not Disturb\" or \"when my car's Bluetooth connects, set media volume to 70%\". Conditions: Wi-Fi network, time and weekdays, headphones, a Bluetooth device, charging and low battery. Actions: ringer mode, Do Not Disturb, media and ring volume, screen brightness, open an app, or show a notification. When two rules clash, the one higher in your list wins, and Auto Silent puts your old settings back when a rule stops. It runs in the background, starts after a reboot, and has a Quick Settings tile to pause everything. Everything stays on your phone.",
+        "category": "Utilities",
+        "icon": "assets/icon/logo-1024.png",
+        "homepage": "https://auto-silent.itsash.in/",
+        "screenshots": [],
+        "listed": true
+      },
+      "release": {
+        "tag": "v1.0.8",
+        "notes": "**Full Changelog**: https://github.com/its-ash/auto-silent/compare/v1.0.7...v1.0.8",
+        "publishedAt": "2026-12-28T09:08:09Z",
+        "htmlUrl": "https://github.com/its-ash/auto-silent/releases/tag/v1.0.8",
+        "apkName": "auto-silent.apk",
+        "apkUrl": "https://github.com/its-ash/auto-silent/releases/download/v1.0.8/auto-silent.apk",
+        "apkSize": 19826551,
+        "apkSha256": "d0ae2b9a01841035eb1fafd951eb93303ab5b0bc26c9ef25c1b7451742292bd4",
+        "sha256Url": "https://github.com/its-ash/auto-silent/releases/download/v1.0.8/auto-silent.apk.sha256"
       }
     },
     {
@@ -174,6 +203,35 @@
         "apkSize": 19059595,
         "apkSha256": "4906648bad5568e8486afc3cb5309442614c0d623bb763c93a18113af9588557",
         "sha256Url": "https://github.com/its-ash/phone-cleaner/releases/download/v1.0.9/phone-cleaner.apk.sha256"
+      }
+    },
+    {
+      "repo": "countdown",
+      "branch": "main",
+      "htmlUrl": "https://github.com/its-ash/countdown",
+      "stars": 0,
+      "manifest": {
+        "id": "countdown",
+        "name": "Countdown",
+        "package": "com.itsash.countdown",
+        "tagline": "Count down to birthdays, trips and big days. Days left on your home screen.",
+        "description": "Countdown keeps the dates that matter in one list, sorted by what is coming first. Each event has a title, an emoji, a color, a date and an optional time. Mark it as yearly for birthdays and anniversaries and it rolls over by itself. See the days or hours left in big numbers, a progress bar from the day you added it, and a live days, hours, minutes and seconds clock on the detail page. Dates in the past show how many days have gone by. Get a notification on the day and, if you like, a few days before. Add a small widget for one event or a larger widget with your next events. They refresh at midnight. Everything works offline and stays on your phone.",
+        "category": "Productivity",
+        "icon": "assets/icon/logo-1024.png",
+        "homepage": "https://countdown.itsash.in/",
+        "screenshots": [],
+        "listed": true
+      },
+      "release": {
+        "tag": "v1.0.5",
+        "notes": "**Full Changelog**: https://github.com/its-ash/countdown/compare/v1.0.4...v1.0.5",
+        "publishedAt": "2026-12-28T09:09:48Z",
+        "htmlUrl": "https://github.com/its-ash/countdown/releases/tag/v1.0.5",
+        "apkName": "countdown.apk",
+        "apkUrl": "https://github.com/its-ash/countdown/releases/download/v1.0.5/countdown.apk",
+        "apkSize": 19578239,
+        "apkSha256": "cb7a6da2d8a345b77eecbb33030d91145ccf3181056f40ffd60546df7fe7ea72",
+        "sha256Url": "https://github.com/its-ash/countdown/releases/download/v1.0.5/countdown.apk.sha256"
       }
     },
     {
@@ -351,32 +409,32 @@
       }
     },
     {
-      "repo": "auto-silent",
+      "repo": "icon-pack",
       "branch": "main",
-      "htmlUrl": "https://github.com/its-ash/auto-silent",
+      "htmlUrl": "https://github.com/its-ash/icon-pack",
       "stars": 0,
       "manifest": {
-        "id": "hush",
-        "name": "Hush",
-        "package": "com.itsash.quietly",
-        "tagline": "Automatic phone profiles: when you reach the office, go silent. At night, Do Not Disturb.",
-        "description": "Hush changes your phone's settings for you. Make rules like \"when I'm on the office Wi-Fi, set the ringer to vibrate\", \"from 23:00 to 07:00, turn on Do Not Disturb\" or \"when my car's Bluetooth connects, set media volume to 70%\". Conditions: Wi-Fi network, time and weekdays, headphones, a Bluetooth device, charging and low battery. Actions: ringer mode, Do Not Disturb, media and ring volume, screen brightness, open an app, or show a notification. When two rules clash, the one higher in your list wins, and Hush puts your old settings back when a rule stops. It runs in the background, starts after a reboot, and has a Quick Settings tile to pause everything. Everything stays on your phone.",
-        "category": "Utilities",
+        "id": "icon-pack",
+        "name": "Icon Pack",
+        "package": "com.itsash.iconx",
+        "tagline": "A pixel-art icon pack: every app icon redrawn as two-color pixel tiles.",
+        "description": "Icon Pack turns your home screen into pixel art. Every icon is a two-color tile drawn on a 16 by 16 pixel grid. Hundreds of apps are covered, with a focus on India: UPI apps and banks, shopping and food delivery, IRCTC and travel, OTT, news and cricket, government, telecom and learning apps, plus Google and global apps and the built-in apps of Samsung, Xiaomi, Vivo, Oppo, Realme and Motorola phones. Apply it in Nova, Lawnchair, Smart Launcher, Niagara, Action Launcher and other launchers that support icon packs. Apps without an icon get a matching pixel tile behind their normal icon. The app shows which of your apps are covered and lets you send an icon request for the rest. No account, no ads, no tracking.",
+        "category": "Personalization",
         "icon": "assets/icon/logo-1024.png",
-        "homepage": "https://hush.itsash.in/",
+        "homepage": "https://icon-pack.itsash.in/",
         "screenshots": [],
         "listed": true
       },
       "release": {
-        "tag": "v1.0.8",
-        "notes": "**Full Changelog**: https://github.com/its-ash/auto-silent/compare/v1.0.7...v1.0.8",
-        "publishedAt": "2026-12-28T09:08:09Z",
-        "htmlUrl": "https://github.com/its-ash/auto-silent/releases/tag/v1.0.8",
-        "apkName": "hush.apk",
-        "apkUrl": "https://github.com/its-ash/auto-silent/releases/download/v1.0.8/hush.apk",
-        "apkSize": 19826551,
-        "apkSha256": null,
-        "sha256Url": null
+        "tag": "v1.0.6",
+        "notes": "**Full Changelog**: https://github.com/its-ash/icon-pack/compare/v1.0.5...v1.0.6",
+        "publishedAt": "2026-12-28T09:11:52Z",
+        "htmlUrl": "https://github.com/its-ash/icon-pack/releases/tag/v1.0.6",
+        "apkName": "icon-pack.apk",
+        "apkUrl": "https://github.com/its-ash/icon-pack/releases/download/v1.0.6/icon-pack.apk",
+        "apkSize": 19498597,
+        "apkSha256": "a31346b40e79d4691e5046c76dd012b642b1522c175c4fce73650d627bed5196",
+        "sha256Url": "https://github.com/its-ash/icon-pack/releases/download/v1.0.6/icon-pack.apk.sha256"
       }
     },
     {
@@ -438,35 +496,6 @@
       }
     },
     {
-      "repo": "countdown",
-      "branch": "main",
-      "htmlUrl": "https://github.com/its-ash/countdown",
-      "stars": 0,
-      "manifest": {
-        "id": "milestone",
-        "name": "Milestone",
-        "package": "com.itsash.countdown",
-        "tagline": "Count down to birthdays, trips and big days. Days left on your home screen.",
-        "description": "Milestone keeps the dates that matter in one list, sorted by what is coming first. Each event has a title, an emoji, a color, a date and an optional time. Mark it as yearly for birthdays and anniversaries and it rolls over by itself. See the days or hours left in big numbers, a progress bar from the day you added it, and a live days, hours, minutes and seconds clock on the detail page. Dates in the past show how many days have gone by. Get a notification on the day and, if you like, a few days before. Add a small widget for one event or a larger widget with your next events. They refresh at midnight. Everything works offline and stays on your phone.",
-        "category": "Productivity",
-        "icon": "assets/icon/logo-1024.png",
-        "homepage": "https://milestone.itsash.in/",
-        "screenshots": [],
-        "listed": true
-      },
-      "release": {
-        "tag": "v1.0.5",
-        "notes": "**Full Changelog**: https://github.com/its-ash/countdown/compare/v1.0.4...v1.0.5",
-        "publishedAt": "2026-12-28T09:09:48Z",
-        "htmlUrl": "https://github.com/its-ash/countdown/releases/tag/v1.0.5",
-        "apkName": "milestone.apk",
-        "apkUrl": "https://github.com/its-ash/countdown/releases/download/v1.0.5/milestone.apk",
-        "apkSize": 19578239,
-        "apkSha256": null,
-        "sha256Url": null
-      }
-    },
-    {
       "repo": "moon-finder",
       "branch": "main",
       "htmlUrl": "https://github.com/its-ash/moon-finder",
@@ -493,35 +522,6 @@
         "apkSize": 20795750,
         "apkSha256": "77566ca255ff262981506fec233f2743891fbaa9ecbbd18ffb03fa527d27cc2a",
         "sha256Url": "https://github.com/its-ash/moon-finder/releases/download/v1.0.7/moon-finder.apk.sha256"
-      }
-    },
-    {
-      "repo": "icon-pack",
-      "branch": "main",
-      "htmlUrl": "https://github.com/its-ash/icon-pack",
-      "stars": 0,
-      "manifest": {
-        "id": "mosaic",
-        "name": "Mosaic",
-        "package": "com.itsash.iconx",
-        "tagline": "A pixel-art icon pack: every app icon redrawn as two-color pixel tiles.",
-        "description": "Mosaic turns your home screen into pixel art. Every icon is a two-color tile drawn on a 16 by 16 pixel grid. Hundreds of apps are covered, with a focus on India: UPI apps and banks, shopping and food delivery, IRCTC and travel, OTT, news and cricket, government, telecom and learning apps, plus Google and global apps and the built-in apps of Samsung, Xiaomi, Vivo, Oppo, Realme and Motorola phones. Apply it in Nova, Lawnchair, Smart Launcher, Niagara, Action Launcher and other launchers that support icon packs. Apps without an icon get a matching pixel tile behind their normal icon. The app shows which of your apps are covered and lets you send an icon request for the rest. No account, no ads, no tracking.",
-        "category": "Personalization",
-        "icon": "assets/icon/logo-1024.png",
-        "homepage": "https://mosaic.itsash.in/",
-        "screenshots": [],
-        "listed": true
-      },
-      "release": {
-        "tag": "v1.0.5",
-        "notes": "**Full Changelog**: https://github.com/its-ash/mosaic/compare/v1.0.4...v1.0.5",
-        "publishedAt": "2026-12-27T17:32:02Z",
-        "htmlUrl": "https://github.com/its-ash/icon-pack/releases/tag/v1.0.5",
-        "apkName": "mosaic.apk",
-        "apkUrl": "https://github.com/its-ash/icon-pack/releases/download/v1.0.5/mosaic.apk",
-        "apkSize": 19498589,
-        "apkSha256": "62df9ae9c8cf3c740c966f6142d309cece00d13a3476a8f15ace2af3bc32aa37",
-        "sha256Url": "https://github.com/its-ash/icon-pack/releases/download/v1.0.5/mosaic.apk.sha256"
       }
     },
     {
@@ -554,9 +554,9 @@
       }
     },
     {
-      "repo": "palmistry",
+      "repo": "palm-reader",
       "branch": "main",
-      "htmlUrl": "https://github.com/its-ash/palmistry",
+      "htmlUrl": "https://github.com/its-ash/palm-reader",
       "stars": 0,
       "manifest": {
         "id": "palmistry",
@@ -574,12 +574,12 @@
         "tag": "v1.0.8",
         "notes": "**Full Changelog**: https://github.com/its-ash/palmistry/compare/v1.0.7...v1.0.8",
         "publishedAt": "2026-12-27T16:58:55Z",
-        "htmlUrl": "https://github.com/its-ash/palmistry/releases/tag/v1.0.8",
+        "htmlUrl": "https://github.com/its-ash/palm-reader/releases/tag/v1.0.8",
         "apkName": "palmistry.apk",
-        "apkUrl": "https://github.com/its-ash/palmistry/releases/download/v1.0.8/palmistry.apk",
+        "apkUrl": "https://github.com/its-ash/palm-reader/releases/download/v1.0.8/palmistry.apk",
         "apkSize": 23461884,
         "apkSha256": "15db9a00820b575e3c06a56b02ed99c4ab7ed55c496fb0aed8ab210d1e675399",
-        "sha256Url": "https://github.com/its-ash/palmistry/releases/download/v1.0.8/palmistry.apk.sha256"
+        "sha256Url": "https://github.com/its-ash/palm-reader/releases/download/v1.0.8/palmistry.apk.sha256"
       }
     },
     {
