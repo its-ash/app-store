@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-28T07:49:31Z",
+  "fetchedAt": "2026-12-28T07:53:38Z",
   "apps": [
     {
       "repo": "almanac",
@@ -467,9 +467,9 @@
       }
     },
     {
-      "repo": "ledger",
+      "repo": "udhaar",
       "branch": "main",
-      "htmlUrl": "https://github.com/its-ash/ledger",
+      "htmlUrl": "https://github.com/its-ash/udhaar",
       "stars": 0,
       "manifest": {
         "id": "ledger",
@@ -487,12 +487,12 @@
         "tag": "v1.0.4",
         "notes": "**Full Changelog**: https://github.com/its-ash/ledger/compare/v1.0.3...v1.0.4",
         "publishedAt": "2026-12-27T17:07:35Z",
-        "htmlUrl": "https://github.com/its-ash/ledger/releases/tag/v1.0.4",
+        "htmlUrl": "https://github.com/its-ash/udhaar/releases/tag/v1.0.4",
         "apkName": "ledger.apk",
-        "apkUrl": "https://github.com/its-ash/ledger/releases/download/v1.0.4/ledger.apk",
+        "apkUrl": "https://github.com/its-ash/udhaar/releases/download/v1.0.4/ledger.apk",
         "apkSize": 20137422,
         "apkSha256": "c2dc556c9cfb2b68345cda4f76f2abdbba26b22a37f3347f01e3ad471876985e",
-        "sha256Url": "https://github.com/its-ash/ledger/releases/download/v1.0.4/ledger.apk.sha256"
+        "sha256Url": "https://github.com/its-ash/udhaar/releases/download/v1.0.4/ledger.apk.sha256"
       }
     },
     {
@@ -786,35 +786,6 @@
       }
     },
     {
-      "repo": "workout",
-      "branch": "main",
-      "htmlUrl": "https://github.com/its-ash/workout",
-      "stars": 0,
-      "manifest": {
-        "id": "routine",
-        "name": "Routine",
-        "package": "com.itsash.workout",
-        "tagline": "Evidence-based 4-week progressive gym planner with demos, rest timer, and auto cardio finishers. Offline.",
-        "description": "Routine is an offline evidence-based body recomposition planner in an Obsidian Dark and Electric Volt UI. Defaults to a 4-Day Upper/Lower split with a 4-week progressive rotation (Controlled Full-ROM Foundation, Heavy Tension, Antagonist Supersets, Peak Intensification) plus Week 5 Recovery Deload, alongside 3-Day Full-Body, 5-Day Hybrid ULPPL, and 6-Day PPL splits. Every session automatically ends with a matched cardio finisher (12-3-30 Incline Walk, Zone 2 Walk, Low-Impact HIIT, or Interval Walking). Includes 99 bundled animated exercise and stretch demos with EN/HI instructions, interactive set logging with auto-starting rest countdowns, exit confirmation, and Calendar/PNG summary export. No account, ads, or tracking.",
-        "category": "Health & Fitness",
-        "icon": "assets/icon/logo-1024.png",
-        "homepage": "https://routine.itsash.in/",
-        "screenshots": [],
-        "listed": true
-      },
-      "release": {
-        "tag": "v1.0.8",
-        "notes": "**Full Changelog**: https://github.com/its-ash/routine/compare/v1.0.7...v1.0.8",
-        "publishedAt": "2026-12-27T18:08:56Z",
-        "htmlUrl": "https://github.com/its-ash/workout/releases/tag/v1.0.8",
-        "apkName": "routine.apk",
-        "apkUrl": "https://github.com/its-ash/workout/releases/download/v1.0.8/routine.apk",
-        "apkSize": 30362613,
-        "apkSha256": "2031140825ed6f666157fe826fb8a5781fd4400366269bea564fb7d25773300e",
-        "sha256Url": "https://github.com/its-ash/workout/releases/download/v1.0.8/routine.apk.sha256"
-      }
-    },
-    {
       "repo": "salvage",
       "branch": "main",
       "htmlUrl": "https://github.com/its-ash/salvage",
@@ -1015,6 +986,35 @@
         "apkSize": 19936338,
         "apkSha256": "b86ff719457c74120679e5e76a535f77b11972a40fc449a5668ec870ac4a4ba7",
         "sha256Url": "https://github.com/its-ash/wifi-cam/releases/download/v1.0.7/wifi-cam.apk.sha256"
+      }
+    },
+    {
+      "repo": "workout",
+      "branch": "main",
+      "htmlUrl": "https://github.com/its-ash/workout",
+      "stars": 0,
+      "manifest": {
+        "id": "workout",
+        "name": "Workout",
+        "package": "com.itsash.workout",
+        "tagline": "Evidence-based 4-week progressive gym planner with demos, rest timer, and auto cardio finishers. Offline.",
+        "description": "Workout is an offline evidence-based body recomposition planner in an Obsidian Dark and Electric Volt UI. Defaults to a 4-Day Upper/Lower split with a 4-week progressive rotation (Controlled Full-ROM Foundation, Heavy Tension, Antagonist Supersets, Peak Intensification) plus Week 5 Recovery Deload, alongside 3-Day Full-Body, 5-Day Hybrid ULPPL, and 6-Day PPL splits. Every session automatically ends with a matched cardio finisher (12-3-30 Incline Walk, Zone 2 Walk, Low-Impact HIIT, or Interval Walking). Includes 99 bundled animated exercise and stretch demos with EN/HI instructions, interactive set logging with auto-starting rest countdowns, exit confirmation, and Calendar/PNG summary export. No account, ads, or tracking.",
+        "category": "Health & Fitness",
+        "icon": "assets/icon/logo-1024.png",
+        "homepage": "https://workout.itsash.in/",
+        "screenshots": [],
+        "listed": true
+      },
+      "release": {
+        "tag": "v1.0.9",
+        "notes": "**Full Changelog**: https://github.com/its-ash/workout/compare/v1.0.8...v1.0.9",
+        "publishedAt": "2026-12-28T07:53:10Z",
+        "htmlUrl": "https://github.com/its-ash/workout/releases/tag/v1.0.9",
+        "apkName": "workout.apk",
+        "apkUrl": "https://github.com/its-ash/workout/releases/download/v1.0.9/workout.apk",
+        "apkSize": 30362613,
+        "apkSha256": "a410a340c5e2968a47f54b9ff98e16af0e6a419e9c7c88bc12da65253911efdd",
+        "sha256Url": "https://github.com/its-ash/workout/releases/download/v1.0.9/workout.apk.sha256"
       }
     },
     {
