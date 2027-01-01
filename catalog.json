@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "fetchedAt": "2026-12-28T16:37:25Z",
+  "fetchedAt": "2027-01-01T17:43:17Z",
   "apps": [
     {
       "repo": "ad-blocker",
@@ -1035,15 +1035,15 @@
         "listed": true
       },
       "release": {
-        "tag": "v1.0.9",
-        "notes": "**Full Changelog**: https://github.com/its-ash/workout/compare/v1.0.8...v1.0.9",
-        "publishedAt": "2026-12-28T07:53:10Z",
-        "htmlUrl": "https://github.com/its-ash/workout/releases/tag/v1.0.9",
+        "tag": "v1.0.10",
+        "notes": "**Full Changelog**: https://github.com/its-ash/workout/compare/v1.0.9...v1.0.10",
+        "publishedAt": "2027-01-01T17:43:03Z",
+        "htmlUrl": "https://github.com/its-ash/workout/releases/tag/v1.0.10",
         "apkName": "workout.apk",
-        "apkUrl": "https://github.com/its-ash/workout/releases/download/v1.0.9/workout.apk",
-        "apkSize": 30362613,
-        "apkSha256": "a410a340c5e2968a47f54b9ff98e16af0e6a419e9c7c88bc12da65253911efdd",
-        "sha256Url": "https://github.com/its-ash/workout/releases/download/v1.0.9/workout.apk.sha256"
+        "apkUrl": "https://github.com/its-ash/workout/releases/download/v1.0.10/workout.apk",
+        "apkSize": 30428149,
+        "apkSha256": "3e9f2fb57ea9c96ddc8321a17e4ee3cf72b37379b84c66c5e2c5109a40402e4c",
+        "sha256Url": "https://github.com/its-ash/workout/releases/download/v1.0.10/workout.apk.sha256"
       }
     }
   ]
